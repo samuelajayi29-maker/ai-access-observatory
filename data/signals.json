@@ -1,10 +1,17 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "schema": 1,
  "buckets": {
   "jobs": {
    "label": "Jobs",
    "items": [
+    {
+     "t": "Oyo State's Makinde Foundation opens a one-million-person digital and AI skills drive, with first-cohort applications closing on 3 December",
+     "u": "https://tribuneonlineng.com/makinde-to-train-one-million-nigerians-in-digital-ai-skills/",
+     "s": "Tribune Online",
+     "d": "Nov 29",
+     "dot": "dot-jobs"
+    },
     {
      "t": "Kenya's ICT Ministry plans a joint audit with Labour and KNBS of how AI is changing pay, hours and entry-level hiring",
      "u": "https://www.kenyans.co.ke/news/129749-ict-ministry-proposes-joint-probe-ais-effect-pay-hours-and-jobs",
@@ -2201,6 +2208,20 @@
   "access": {
    "label": "Access & Pricing",
    "items": [
+    {
+     "t": "Africa's smartphone inflation ranked: Nigeria down 47% and Egypt 41% in 3Q26 as sub-$100 phones disappear and buyers fall back to feature phones",
+     "u": "https://afrique.le360.ma/economie/inflation-sur-les-smartphones-qui-du-nigeria-de-legypte-du-kenya-ou-de-lafrique-du-sud-amortit-mieux_MKWIUSMFZRGUTN5TRHLBL2NJJA/",
+     "s": "Le360 Afrique",
+     "d": "Nov 28",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Daily price snapshot logs 11 API price cuts against one increase on 28 November, led by Gemma 3 27B output and DeepSeek V4 Pro input",
+     "u": "https://infkey.com/changes/2026-11-28",
+     "s": "infkey",
+     "d": "Nov 28",
+     "dot": "dot-price"
+    },
     {
      "t": "Week 48 price report logs 146 API moves as Gemini Flash Lite output jumps 525%",
      "u": "https://www.priceper1m.com/digest/2026-w48",
@@ -5271,6 +5292,13 @@
    "label": "Infrastructure",
    "items": [
     {
+     "t": "Ramaphosa says South Africa's AI fund could reach R1bn with World Bank and private capital, alongside a 90-day national AI action plan",
+     "u": "https://www.sundaytimes.timeslive.co.za/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/",
+     "s": "Sunday Times (SA)",
+     "d": "Nov 28",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Vodafone to triple Safaricom's data centre footprint from 9.1MW to 35MW in Kenya and Ethiopia",
      "u": "https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/",
      "s": "DatacenterDynamics",
@@ -5281,6 +5309,13 @@
      "t": "Kenya's tech envoy Philip Thigo pitches an AI Middle Powers bloc at Chatham House to pool sovereignty and bargaining power",
      "u": "https://www.techreviewafrica.com/news/8550/kenya-advances-ai-middle-powers-initiative-to-strengthen-shared-sovereignty-and-trusted-interdependence",
      "s": "Tech Review Africa",
+     "d": "Nov 27",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Huawei releases an AI data centre design and construction white paper for Africa, citing the continent's 0.6% share of global data centre capacity",
+     "u": "https://www.itweb.co.za/article/huawei-unveils-a-blueprint-for-sustainable-ai-data-centres-in-africa/KBpdgvpmVXQ7LEew",
+     "s": "ITWeb",
      "d": "Nov 27",
      "dot": "dot-infra"
     },
@@ -8157,7 +8192,7 @@
    ]
   }
  },
- "tracker_updated": "2026-11-28",
+ "tracker_updated": "2026-11-29",
  "backfill_updated": "2026-10-22",
  "scope": "Combined signal feed: tracker plus reviewed historical additions. Signals are not verified numerical observations."
 }

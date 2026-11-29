@@ -1,14 +1,24 @@
 {
- "generated_at": "2026-11-28",
- "count": 999,
+ "generated_at": "2026-11-29",
+ "count": 1004,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 917,
-  "african_relevance_not_recorded": 364,
+  "african_relevance_not_recorded": 366,
+  "source_review_outstanding": 922,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "Oyo State's Makinde Foundation opens a one-million-person digital and AI skills drive, with first-cohort applications closing on 3 December",
+   "url": "https://tribuneonlineng.com/makinde-to-train-one-million-nigerians-in-digital-ai-skills/",
+   "pillar": "jobs",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "Kenya's ICT Ministry plans a joint audit with Labour and KNBS of how AI is changing pay, hours and entry-level hiring",
    "url": "https://www.kenyans.co.ke/news/129749-ict-ministry-proposes-joint-probe-ais-effect-pay-hours-and-jobs",
@@ -2628,6 +2638,26 @@
    "country": "UGA",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Africa's smartphone inflation ranked: Nigeria down 47% and Egypt 41% in 3Q26 as sub-$100 phones disappear and buyers fall back to feature phones",
+   "url": "https://afrique.le360.ma/economie/inflation-sur-les-smartphones-qui-du-nigeria-de-legypte-du-kenya-ou-de-lafrique-du-sud-amortit-mieux_MKWIUSMFZRGUTN5TRHLBL2NJJA/",
+   "pillar": "access",
+   "current_topic": "Devices and hardware",
+   "suggested_topic": "Devices and hardware",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Daily price snapshot logs 11 API price cuts against one increase on 28 November, led by Gemma 3 27B output and DeepSeek V4 Pro input",
+   "url": "https://infkey.com/changes/2026-11-28",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "Week 48 price report logs 146 API moves as Gemini Flash Lite output jumps 525%",
@@ -6060,6 +6090,16 @@
    "source_checked": true
   },
   {
+   "headline": "Ramaphosa says South Africa's AI fund could reach R1bn with World Bank and private capital, alongside a 90-day national AI action plan",
+   "url": "https://www.sundaytimes.timeslive.co.za/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/",
+   "pillar": "infra",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Vodafone to triple Safaricom's data centre footprint from 9.1MW to 35MW in Kenya and Ethiopia",
    "url": "https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/",
    "pillar": "infra",
@@ -6076,6 +6116,16 @@
    "current_topic": "Policy and regulation",
    "suggested_topic": "Policy and regulation",
    "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Huawei releases an AI data centre design and construction white paper for Africa, citing the continent's 0.6% share of global data centre capacity",
+   "url": "https://www.itweb.co.za/article/huawei-unveils-a-blueprint-for-sustainable-ai-data-centres-in-africa/KBpdgvpmVXQ7LEew",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
