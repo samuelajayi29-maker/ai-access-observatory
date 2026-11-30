@@ -1,10 +1,17 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "schema": 1,
  "buckets": {
   "jobs": {
    "label": "Jobs",
    "items": [
+    {
+     "t": "Moniepoint's Tosin Eniolorunda warns AI could displace millions of white-collar workers, saying the scale of disruption is being underestimated",
+     "u": "https://guardian.ng/news/moniepoint-ceo-warns-of-ai-risk-disruption-to-white-collar-jobs/",
+     "s": "The Guardian Nigeria",
+     "d": "Nov 30",
+     "dot": "dot-jobs"
+    },
     {
      "t": "Oyo State's Makinde Foundation opens a one-million-person digital and AI skills drive, with first-cohort applications closing on 3 December",
      "u": "https://tribuneonlineng.com/makinde-to-train-one-million-nigerians-in-digital-ai-skills/",
@@ -1773,6 +1780,20 @@
      "s": "TechCabal",
      "d": "Nov 25",
      "dot": "dot-price"
+    },
+    {
+     "t": "TrendForce cuts its 2027 memory revenue outlook as Chinese cloud orders fall, but still sees DRAM undersupplied and device prices under upward pressure",
+     "u": "https://www.trendforce.com/presscenter/news/20261125-13321.html",
+     "s": "TrendForce",
+     "d": "Nov 25",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Starlink's November price reset makes Residential Lite the entry tier in 33 markets, leaving Sierra Leone at $26 and Rwanda at $27 the cheapest worldwide",
+     "u": "https://www.starlink-prices.com/blog/starlink-price-update-november-2026",
+     "s": "Starlink Prices",
+     "d": "Nov 25",
+     "dot": "dot-access"
     },
     {
      "t": "Meta launches an AI Impact Hub and sets a $700,000 AMET AI Impact Grant for 2027 across Nigeria, Kenya, South Africa, Egypt, Turkey, Saudi Arabia and the UAE, targeting 5 million people in three years",
@@ -3921,6 +3942,27 @@
   "infra": {
    "label": "Infrastructure",
    "items": [
+    {
+     "t": "INFRAGORA and Lagos Free Zone sign heads of terms for a $650m-$1bn, 100MW AI-ready campus as Nigeria's local-storage deadline nears",
+     "u": "https://guardian.ng/business-services/infragora-lagos-free-zone-move-to-explore-1bn-ai-data-centre-as-cbn-deadline-nears/",
+     "s": "The Guardian Nigeria",
+     "d": "Nov 30",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "South Africa revives the R12.5bn SAEx subsea cable to Singapore, seeking private capital for the 11,750km route",
+     "u": "https://www.businessday.co.za/news/2026-11-30-sa-switched-on-to-revive-r125bn-undersea-cable-link-to-asia/",
+     "s": "BusinessDay",
+     "d": "Nov 30",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Raya Data Center agrees to buy GPX Egypt for $145m, targeting a fifth of the country's data centre market by 2030",
+     "u": "https://enterpriseam.com/egypt/2026/11/30/raya-moves-to-buy-gpx-egypt-for-usd-145-mn-eyeing-a-fifth-of-the-data-center-market-by-2030/",
+     "s": "EnterpriseAM",
+     "d": "Nov 30",
+     "dot": "dot-infra"
+    },
     {
      "t": "Ramaphosa says South Africa's AI fund could reach R1bn with World Bank and private capital, alongside a 90-day national AI action plan",
      "u": "https://www.sundaytimes.timeslive.co.za/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/",
