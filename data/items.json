@@ -1,16 +1,37 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "schema": 1,
  "buckets": {
   "jobs": {
    "label": "Jobs",
    "items": [
     {
+     "t": "AI Could Undermine Emerging Economies",
+     "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
+     "s": "Deric Cheng, AI Frontiers",
+     "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
      "t": "Moniepoint's Tosin Eniolorunda warns AI could displace millions of white-collar workers, saying the scale of disruption is being underestimated",
      "u": "https://guardian.ng/news/moniepoint-ceo-warns-of-ai-risk-disruption-to-white-collar-jobs/",
      "s": "The Guardian Nigeria",
      "d": "Nov 30",
      "dot": "dot-jobs"
+    },
+    {
+     "t": "ALX, Anthropic and Rwanda report first-year results, with Chidi reaching more than 200,000 ALX students",
+     "u": "https://iafrica.com/alx-anthropic-and-rwanda-report-first-year-results-of-ai-learning-partnership/",
+     "s": "iAfrica",
+     "d": "Nov 30",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Position paper argues predicting AI's impact on labour should be a core machine learning problem",
+     "u": "http://arxiv.org/abs/2611.40392v1",
+     "s": "arXiv",
+     "d": "Nov 30",
+     "dot": "dot-arxiv"
     },
     {
      "t": "Oyo State's Makinde Foundation opens a one-million-person digital and AI skills drive, with first-cohort applications closing on 3 December",
@@ -1733,19 +1754,26 @@
      "s": "WeeTracker",
      "d": "Mar 31",
      "dot": "dot-jobs"
-    },
-    {
-     "t": "AI Could Undermine Emerging Economies",
-     "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
-     "s": "Deric Cheng, AI Frontiers",
-     "d": "Dec 25",
-     "dot": "dot-jobs"
     }
    ]
   },
   "access": {
    "label": "Access & Pricing",
    "items": [
+    {
+     "t": "Nigeria signs order taxing foreign AI and digital firms on local revenue from January 2027",
+     "u": "https://punchng.com/fg-unveils-new-tax-measures-implementation-begins-january-1/",
+     "s": "Punch",
+     "d": "Nov 30",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Frontier list prices converge at $8/$40 as Gemini 4 Carbon and Argon double to $4/$20 on 1 December",
+     "u": "https://www.jsonhouse.com/posts/frontier-llm-price-cuts-2026/",
+     "s": "Json House",
+     "d": "Nov 29",
+     "dot": "dot-price"
+    },
     {
      "t": "Africa's smartphone inflation ranked: Nigeria down 47% and Egypt 41% in 3Q26 as sub-$100 phones disappear and buyers fall back to feature phones",
      "u": "https://afrique.le360.ma/economie/inflation-sur-les-smartphones-qui-du-nigeria-de-legypte-du-kenya-ou-de-lafrique-du-sud-amortit-mieux_MKWIUSMFZRGUTN5TRHLBL2NJJA/",
@@ -3943,6 +3971,13 @@
    "label": "Infrastructure",
    "items": [
     {
+     "t": "AI in Nigeria to publish its 2026 Nigeria AI Landscape Report on 5 December",
+     "u": "https://siliconafrica.org/nigeria-ai-landscape-report-2026/",
+     "s": "Silicon Africa",
+     "d": "Dec 1",
+     "dot": "dot-infra"
+    },
+    {
      "t": "INFRAGORA and Lagos Free Zone sign heads of terms for a $650m-$1bn, 100MW AI-ready campus as Nigeria's local-storage deadline nears",
      "u": "https://guardian.ng/business-services/infragora-lagos-free-zone-move-to-explore-1bn-ai-data-centre-as-cbn-deadline-nears/",
      "s": "The Guardian Nigeria",
@@ -3962,6 +3997,20 @@
      "s": "EnterpriseAM",
      "d": "Nov 30",
      "dot": "dot-infra"
+    },
+    {
+     "t": "WIOCC adds the US DFC to AFC and Vision Invest backing, a proposed $155m, as African Capital Alliance exits",
+     "u": "https://www.africa-newsroom.com/press/african-capital-alliance-acas-portfolio-company-wiocc-group-secures-strategic-investment-from-africa-finance-corporation-afc-vision-invest-and-us-international-development-finance-corporation-dfc?lang=en",
+     "s": "APO Group / African Capital Alliance",
+     "d": "Nov 30",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Compute-sovereignty capture: threat model shows authorised agents can jointly defeat civilian control of AI infrastructure",
+     "u": "http://arxiv.org/abs/2611.41026v1",
+     "s": "arXiv",
+     "d": "Nov 30",
+     "dot": "dot-arxiv"
     },
     {
      "t": "Ramaphosa says South Africa's AI fund could reach R1bn with World Bank and private capital, alongside a 90-day national AI action plan",
