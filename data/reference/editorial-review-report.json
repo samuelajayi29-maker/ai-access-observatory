@@ -1,14 +1,44 @@
 {
- "generated_at": "2026-11-29",
- "count": 1004,
+ "generated_at": "2026-12-01",
+ "count": 1017,
  "source_checked": 82,
  "flag_counts": {
-  "african_relevance_not_recorded": 366,
-  "source_review_outstanding": 922,
+  "african_relevance_not_recorded": 371,
+  "source_review_outstanding": 935,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "Moniepoint's Tosin Eniolorunda warns AI could displace millions of white-collar workers, saying the scale of disruption is being underestimated",
+   "url": "https://guardian.ng/news/moniepoint-ceo-warns-of-ai-risk-disruption-to-white-collar-jobs/",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "ALX, Anthropic and Rwanda report first-year results, with Chidi reaching more than 200,000 ALX students",
+   "url": "https://iafrica.com/alx-anthropic-and-rwanda-report-first-year-results-of-ai-learning-partnership/",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "RWA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Position paper argues predicting AI's impact on labour should be a core machine learning problem",
+   "url": "http://arxiv.org/abs/2611.40392v1",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "Oyo State's Makinde Foundation opens a one-million-person digital and AI skills drive, with first-cohort applications closing on 3 December",
    "url": "https://tribuneonlineng.com/makinde-to-train-one-million-nigerians-in-digital-ai-skills/",
@@ -2640,6 +2670,26 @@
    "source_checked": true
   },
   {
+   "headline": "Nigeria signs order taxing foreign AI and digital firms on local revenue from January 2027",
+   "url": "https://punchng.com/fg-unveils-new-tax-measures-implementation-begins-january-1/",
+   "pillar": "access",
+   "current_topic": "Access and affordability",
+   "suggested_topic": "Access and affordability",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Frontier list prices converge at $8/$40 as Gemini 4 Carbon and Argon double to $4/$20 on 1 December",
+   "url": "https://www.jsonhouse.com/posts/frontier-llm-price-cuts-2026/",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Africa's smartphone inflation ranked: Nigeria down 47% and Egypt 41% in 3Q26 as sub-$100 phones disappear and buyers fall back to feature phones",
    "url": "https://afrique.le360.ma/economie/inflation-sur-les-smartphones-qui-du-nigeria-de-legypte-du-kenya-ou-de-lafrique-du-sud-amortit-mieux_MKWIUSMFZRGUTN5TRHLBL2NJJA/",
    "pillar": "access",
@@ -2686,6 +2736,26 @@
    "current_topic": "Access and affordability",
    "suggested_topic": "Access and affordability",
    "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "TrendForce cuts its 2027 memory revenue outlook as Chinese cloud orders fall, but still sees DRAM undersupplied and device prices under upward pressure",
+   "url": "https://www.trendforce.com/presscenter/news/20261125-13321.html",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Starlink's November price reset makes Residential Lite the entry tier in 33 markets, leaving Sierra Leone at $26 and Rwanda at $27 the cheapest worldwide",
+   "url": "https://www.starlink-prices.com/blog/starlink-price-update-november-2026",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "SLE",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
@@ -6088,6 +6158,66 @@
    "country": "TUN",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "AI in Nigeria to publish its 2026 Nigeria AI Landscape Report on 5 December",
+   "url": "https://siliconafrica.org/nigeria-ai-landscape-report-2026/",
+   "pillar": "infra",
+   "current_topic": "Infrastructure and compute",
+   "suggested_topic": "Infrastructure and compute",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "INFRAGORA and Lagos Free Zone sign heads of terms for a $650m-$1bn, 100MW AI-ready campus as Nigeria's local-storage deadline nears",
+   "url": "https://guardian.ng/business-services/infragora-lagos-free-zone-move-to-explore-1bn-ai-data-centre-as-cbn-deadline-nears/",
+   "pillar": "infra",
+   "current_topic": "Infrastructure and compute",
+   "suggested_topic": "Infrastructure and compute",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "South Africa revives the R12.5bn SAEx subsea cable to Singapore, seeking private capital for the 11,750km route",
+   "url": "https://www.businessday.co.za/news/2026-11-30-sa-switched-on-to-revive-r125bn-undersea-cable-link-to-asia/",
+   "pillar": "infra",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Raya Data Center agrees to buy GPX Egypt for $145m, targeting a fifth of the country's data centre market by 2030",
+   "url": "https://enterpriseam.com/egypt/2026/11/30/raya-moves-to-buy-gpx-egypt-for-usd-145-mn-eyeing-a-fifth-of-the-data-center-market-by-2030/",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "EGY",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "WIOCC adds the US DFC to AFC and Vision Invest backing, a proposed $155m, as African Capital Alliance exits",
+   "url": "https://www.africa-newsroom.com/press/african-capital-alliance-acas-portfolio-company-wiocc-group-secures-strategic-investment-from-africa-finance-corporation-afc-vision-invest-and-us-international-development-finance-corporation-dfc?lang=en",
+   "pillar": "infra",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Compute-sovereignty capture: threat model shows authorised agents can jointly defeat civilian control of AI infrastructure",
+   "url": "http://arxiv.org/abs/2611.41026v1",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "Ramaphosa says South Africa's AI fund could reach R1bn with World Bank and private capital, alongside a 90-day national AI action plan",
