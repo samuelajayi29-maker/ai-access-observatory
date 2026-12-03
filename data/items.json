@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -10,6 +10,20 @@
      "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
      "s": "Deric Cheng, AI Frontiers",
      "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Nigeria's 3MTT reports 1,481 active learners and 6,147 certificates from a five-month Universal AI pilot",
+     "u": "https://openlearning.mit.edu/news/building-nigerias-homegrown-ai-workforce",
+     "s": "MIT Open Learning",
+     "d": "Dec 2",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Nation Media Group opens a 150-person voluntary exit scheme as digital shift erodes print revenue",
+     "u": "https://techcabal.com/2026/12/01/nmg-kenya-to-lay-off-150-employees/",
+     "s": "TechCabal",
+     "d": "Dec 1",
      "dot": "dot-jobs"
     },
     {
@@ -1760,6 +1774,20 @@
   "access": {
    "label": "Access & Pricing",
    "items": [
+    {
+     "t": "Kenya's ODPC issues a 60-page AI guidance note that treats an offshore inference request as a cross-border data transfer",
+     "u": "https://itweb.africa/article/kenya-regulator-sets-ai-data-rules/nWJadMbNKAeMbjO1",
+     "s": "ITWeb Africa",
+     "d": "Dec 2",
+     "dot": "dot-access"
+    },
+    {
+     "t": "AI hardware demand lifts factory output in Europe and Asia while South Africa's Absa PMI slips to 46.6",
+     "u": "https://techcentral.co.za/ai-boom-factories-europe-asia-not-south-africa/288933/",
+     "s": "TechCentral",
+     "d": "Dec 2",
+     "dot": "dot-access"
+    },
     {
      "t": "Nigeria signs order taxing foreign AI and digital firms on local revenue from January 2027",
      "u": "https://punchng.com/fg-unveils-new-tax-measures-implementation-begins-january-1/",
@@ -3970,6 +3998,27 @@
   "infra": {
    "label": "Infrastructure",
    "items": [
+    {
+     "t": "Equinix's Cape Town campus faces an appeals-panel challenge over environmental and community objections",
+     "u": "https://www.businessday.co.za/news/2026-12-03-data-centre-boom-meets-first-big-test-in-cape-town/",
+     "s": "BusinessDay",
+     "d": "Dec 3",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Egypt's largest data centre and 'sovereign AI' project put under scrutiny over power and water supply",
+     "u": "https://african.business/2026/12/long-reads/ambitious-data-centre-project-puts-egypts-ai-push-under-spotlight",
+     "s": "African Business",
+     "d": "Dec 3",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Forecast puts African data centre power use at 12.6TWh by 2035, up from 2.55TWh in 2025, with South Africa taking 77% of the increase",
+     "u": "https://energy-news-network.com/industry-news/africa-data-centre-power-demand-2035/",
+     "s": "Energy News Network",
+     "d": "Dec 3",
+     "dot": "dot-infra"
+    },
     {
      "t": "AI in Nigeria to publish its 2026 Nigeria AI Landscape Report on 5 December",
      "u": "https://siliconafrica.org/nigeria-ai-landscape-report-2026/",
