@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -10,6 +10,27 @@
      "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
      "s": "Deric Cheng, AI Frontiers",
      "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Rwanda's global business services sector passes 5,092 jobs across 42 firms, with operators urged to prepare the workforce for AI-enabled services",
+     "u": "https://news.outsourceaccelerator.com/rwanda-global-business-services-5000-jobs/",
+     "s": "Outsource Accelerator",
+     "d": "Dec 4",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "African tech firms cut a record 2,574 jobs in H1 2026 as capital shifts to AI infrastructure; Microsoft's Nairobi centre and Jumia's automation cuts lead the toll",
+     "u": "https://weetracker.com/2026/12/03/african-tech-job-cuts-ai-shakeup-2026/",
+     "s": "WeeTracker",
+     "d": "Dec 3",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Caribou and Genesis Analytics estimate nearly 40% of Africa's BPO/ITES tasks could be automated by 2030, with junior roles held mostly by women most exposed",
+     "u": "https://nextbillion.net/a-key-moment-for-a-growing-sector-how-ai-is-reshaping-africas-outsourcing-opportunity/",
+     "s": "NextBillion",
+     "d": "Dec 3",
      "dot": "dot-jobs"
     },
     {
@@ -1775,6 +1796,13 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "Deloitte expects the AI memory crunch to run to 2028, with memory above a third of hyperscaler capex in 2026 and DRAM supply squeezed for phones and PCs",
+     "u": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-memory-chip-crunch.html",
+     "s": "Deloitte Insights",
+     "d": "Dec 3",
+     "dot": "dot-price"
+    },
+    {
      "t": "Kenya's ODPC issues a 60-page AI guidance note that treats an offshore inference request as a cross-border data transfer",
      "u": "https://itweb.africa/article/kenya-regulator-sets-ai-data-rules/nWJadMbNKAeMbjO1",
      "s": "ITWeb Africa",
@@ -1785,6 +1813,13 @@
      "t": "AI hardware demand lifts factory output in Europe and Asia while South Africa's Absa PMI slips to 46.6",
      "u": "https://techcentral.co.za/ai-boom-factories-europe-asia-not-south-africa/288933/",
      "s": "TechCentral",
+     "d": "Dec 2",
+     "dot": "dot-access"
+    },
+    {
+     "t": "EqualyzAI's VoiceAgent serves AI over an ordinary phone call in Yoruba and Hausa, aimed at the roughly three-quarters of Nigerians without a smartphone",
+     "u": "https://www.howwemadeitinafrica.com/p/the-nigerian-startup-offering-access",
+     "s": "How we made it in Africa",
      "d": "Dec 2",
      "dot": "dot-access"
     },
@@ -3999,6 +4034,20 @@
    "label": "Infrastructure",
    "items": [
     {
+     "t": "EAC countries are set to launch a regional AI strategy, a digital transformation strategy and a Kiswahili LLM at the Tanzania AI Forum on December 7-9",
+     "u": "https://siliconafrica.org/tanzania-ai-forum-eac-ai-strategy/",
+     "s": "Silicon Africa",
+     "d": "Dec 4",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Smart Africa and DIAL launch an AI Leaders Collective tied to the Africa AI Council's six working groups, built around short policy 'sprints'",
+     "u": "https://siliconafrica.org/smart-africa-dial-ai-leaders-collective/",
+     "s": "Silicon Africa",
+     "d": "Dec 4",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Equinix's Cape Town campus faces an appeals-panel challenge over environmental and community objections",
      "u": "https://www.businessday.co.za/news/2026-12-03-data-centre-boom-meets-first-big-test-in-cape-town/",
      "s": "BusinessDay",
@@ -4017,6 +4066,20 @@
      "u": "https://energy-news-network.com/industry-news/africa-data-centre-power-demand-2035/",
      "s": "Energy News Network",
      "d": "Dec 3",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Africa holds 60% of the world's best solar resources but 1% of installed PV, so data centre operators self-generate while grids cannot deliver firm megawatts",
+     "u": "https://techafricanews.com/2026/12/03/ai-data-centre-power-africa-solar-grid-wheeling/",
+     "s": "TechAfrica News",
+     "d": "Dec 3",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Nigeria breaks ground on its $1.6bn, 90,000km fibre project in Katsina, with the first 3,000km built under a build-maintain-transfer deal",
+     "u": "https://techcabal.com/2026/12/02/nigeria-begins-1-6bn-fibre-rollout/",
+     "s": "TechCabal",
+     "d": "Dec 2",
      "dot": "dot-infra"
     },
     {
