@@ -1,14 +1,44 @@
 {
- "generated_at": "2026-12-03",
- "count": 1024,
+ "generated_at": "2026-12-04",
+ "count": 1033,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 942,
-  "african_relevance_not_recorded": 373,
+  "source_review_outstanding": 951,
+  "african_relevance_not_recorded": 374,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "Rwanda's global business services sector passes 5,092 jobs across 42 firms, with operators urged to prepare the workforce for AI-enabled services",
+   "url": "https://news.outsourceaccelerator.com/rwanda-global-business-services-5000-jobs/",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "RWA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "African tech firms cut a record 2,574 jobs in H1 2026 as capital shifts to AI infrastructure; Microsoft's Nairobi centre and Jumia's automation cuts lead the toll",
+   "url": "https://weetracker.com/2026/12/03/african-tech-job-cuts-ai-shakeup-2026/",
+   "pillar": "jobs",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Caribou and Genesis Analytics estimate nearly 40% of Africa's BPO/ITES tasks could be automated by 2030, with junior roles held mostly by women most exposed",
+   "url": "https://nextbillion.net/a-key-moment-for-a-growing-sector-how-ai-is-reshaping-africas-outsourcing-opportunity/",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "Nigeria's 3MTT reports 1,481 active learners and 6,147 certificates from a five-month Universal AI pilot",
    "url": "https://openlearning.mit.edu/news/building-nigerias-homegrown-ai-workforce",
@@ -2690,6 +2720,16 @@
    "source_checked": true
   },
   {
+   "headline": "Deloitte expects the AI memory crunch to run to 2028, with memory above a third of hyperscaler capex in 2026 and DRAM supply squeezed for phones and PCs",
+   "url": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-memory-chip-crunch.html",
+   "pillar": "access",
+   "current_topic": "Devices and hardware",
+   "suggested_topic": "Devices and hardware",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Kenya's ODPC issues a 60-page AI guidance note that treats an offshore inference request as a cross-border data transfer",
    "url": "https://itweb.africa/article/kenya-regulator-sets-ai-data-rules/nWJadMbNKAeMbjO1",
    "pillar": "access",
@@ -2706,6 +2746,16 @@
    "current_topic": "Access and affordability",
    "suggested_topic": "Access and affordability",
    "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "EqualyzAI's VoiceAgent serves AI over an ordinary phone call in Yoruba and Hausa, aimed at the roughly three-quarters of Nigerians without a smartphone",
+   "url": "https://www.howwemadeitinafrica.com/p/the-nigerian-startup-offering-access",
+   "pillar": "access",
+   "current_topic": "Devices and hardware",
+   "suggested_topic": "Devices and hardware",
+   "country": "NGA",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
@@ -6200,6 +6250,26 @@
    "source_checked": true
   },
   {
+   "headline": "EAC countries are set to launch a regional AI strategy, a digital transformation strategy and a Kiswahili LLM at the Tanzania AI Forum on December 7-9",
+   "url": "https://siliconafrica.org/tanzania-ai-forum-eac-ai-strategy/",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "TZA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Smart Africa and DIAL launch an AI Leaders Collective tied to the Africa AI Council's six working groups, built around short policy 'sprints'",
+   "url": "https://siliconafrica.org/smart-africa-dial-ai-leaders-collective/",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Equinix's Cape Town campus faces an appeals-panel challenge over environmental and community objections",
    "url": "https://www.businessday.co.za/news/2026-12-03-data-centre-boom-meets-first-big-test-in-cape-town/",
    "pillar": "infra",
@@ -6226,6 +6296,26 @@
    "current_topic": "Data centres and compute",
    "suggested_topic": "Data centres and compute",
    "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Africa holds 60% of the world's best solar resources but 1% of installed PV, so data centre operators self-generate while grids cannot deliver firm megawatts",
+   "url": "https://techafricanews.com/2026/12/03/ai-data-centre-power-africa-solar-grid-wheeling/",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Nigeria breaks ground on its $1.6bn, 90,000km fibre project in Katsina, with the first 3,000km built under a build-maintain-transfer deal",
+   "url": "https://techcabal.com/2026/12/02/nigeria-begins-1-6bn-fibre-rollout/",
+   "pillar": "infra",
+   "current_topic": "Connectivity and bandwidth",
+   "suggested_topic": "Connectivity and bandwidth",
+   "country": "NGA",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
