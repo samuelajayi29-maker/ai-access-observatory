@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04",
- "count": 1033,
+ "generated_at": "2026-12-05",
+ "count": 1038,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 951,
-  "african_relevance_not_recorded": 374,
+  "source_review_outstanding": 956,
+  "african_relevance_not_recorded": 376,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
@@ -2718,6 +2718,26 @@
    "country": "UGA",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Nigeria AI Landscape Report 2026 finds 88.5% of 261 respondents using or piloting AI, with cost of tools and infrastructure the top barrier for 60.5%",
+   "url": "https://aiinnigeria.com/report-2026/",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "DeepSeek cuts V4 Flash 0731 input price 65% to $0.046 per million tokens while raising output 17% to $0.27, repricing the cheap-inference tier",
+   "url": "https://overfeed.news/news/2026-12-04-deepseek",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "Deloitte expects the AI memory crunch to run to 2028, with memory above a third of hyperscaler capex in 2026 and DRAM supply squeezed for phones and PCs",
@@ -6270,6 +6290,16 @@
    "source_checked": false
   },
   {
+   "headline": "COMESA's 21 member states validate a regional AI strategy, model policy guidelines and regulatory framework in Nairobi, backed by a $10m World Bank-supported programme",
+   "url": "https://www.comesa.int/comesa-member-states-meet-to-validate-a-regional-ai-strategy-policy-guidelines-and-regulatory-framework/",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Equinix's Cape Town campus faces an appeals-panel challenge over environmental and community objections",
    "url": "https://www.businessday.co.za/news/2026-12-03-data-centre-boom-meets-first-big-test-in-cape-town/",
    "pillar": "infra",
@@ -6310,12 +6340,32 @@
    "source_checked": false
   },
   {
+   "headline": "Mascom launches Mascom Cloud from its Tier III Phakalane data centre, giving Botswana an in-country cloud option for business and government workloads",
+   "url": "https://itweb.africa/article/mascom-opens-gaborone-cloud-hub/JBwEr7n3jQgM6Db2",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "BWA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Nigeria breaks ground on its $1.6bn, 90,000km fibre project in Katsina, with the first 3,000km built under a build-maintain-transfer deal",
    "url": "https://techcabal.com/2026/12/02/nigeria-begins-1-6bn-fibre-rollout/",
    "pillar": "infra",
    "current_topic": "Connectivity and bandwidth",
    "suggested_topic": "Connectivity and bandwidth",
    "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Wingu Africa launches Wingu Cloud Exchange, a locally hosted private cloud for East Africa with prices set in local currency, starting in Tanzania",
+   "url": "https://www.cloudinsights.nl/2026/12/02/wingu-africa-launches-wingu-cloud-exchange-a-local-private-cloud-for-east-africa/",
+   "pillar": "infra",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "TZA",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
