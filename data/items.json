@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -1795,6 +1795,20 @@
   "access": {
    "label": "Access & Pricing",
    "items": [
+    {
+     "t": "Nigeria AI Landscape Report 2026 finds 88.5% of 261 respondents using or piloting AI, with cost of tools and infrastructure the top barrier for 60.5%",
+     "u": "https://aiinnigeria.com/report-2026/",
+     "s": "AI in Nigeria",
+     "d": "Dec 5",
+     "dot": "dot-access"
+    },
+    {
+     "t": "DeepSeek cuts V4 Flash 0731 input price 65% to $0.046 per million tokens while raising output 17% to $0.27, repricing the cheap-inference tier",
+     "u": "https://overfeed.news/news/2026-12-04-deepseek",
+     "s": "Overfeed",
+     "d": "Dec 4",
+     "dot": "dot-price"
+    },
     {
      "t": "Deloitte expects the AI memory crunch to run to 2028, with memory above a third of hyperscaler capex in 2026 and DRAM supply squeezed for phones and PCs",
      "u": "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions/2027/ai-memory-chip-crunch.html",
@@ -4048,6 +4062,13 @@
      "dot": "dot-infra"
     },
     {
+     "t": "COMESA's 21 member states validate a regional AI strategy, model policy guidelines and regulatory framework in Nairobi, backed by a $10m World Bank-supported programme",
+     "u": "https://www.comesa.int/comesa-member-states-meet-to-validate-a-regional-ai-strategy-policy-guidelines-and-regulatory-framework/",
+     "s": "COMESA",
+     "d": "Dec 4",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Equinix's Cape Town campus faces an appeals-panel challenge over environmental and community objections",
      "u": "https://www.businessday.co.za/news/2026-12-03-data-centre-boom-meets-first-big-test-in-cape-town/",
      "s": "BusinessDay",
@@ -4076,9 +4097,23 @@
      "dot": "dot-infra"
     },
     {
+     "t": "Mascom launches Mascom Cloud from its Tier III Phakalane data centre, giving Botswana an in-country cloud option for business and government workloads",
+     "u": "https://itweb.africa/article/mascom-opens-gaborone-cloud-hub/JBwEr7n3jQgM6Db2",
+     "s": "ITWeb Africa",
+     "d": "Dec 3",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Nigeria breaks ground on its $1.6bn, 90,000km fibre project in Katsina, with the first 3,000km built under a build-maintain-transfer deal",
      "u": "https://techcabal.com/2026/12/02/nigeria-begins-1-6bn-fibre-rollout/",
      "s": "TechCabal",
+     "d": "Dec 2",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Wingu Africa launches Wingu Cloud Exchange, a locally hosted private cloud for East Africa with prices set in local currency, starting in Tanzania",
+     "u": "https://www.cloudinsights.nl/2026/12/02/wingu-africa-launches-wingu-cloud-exchange-a-local-private-cloud-for-east-africa/",
+     "s": "Cloud Insights",
      "d": "Dec 2",
      "dot": "dot-infra"
     },
