@@ -1,14 +1,24 @@
 {
- "generated_at": "2026-12-05",
- "count": 1038,
+ "generated_at": "2026-12-06",
+ "count": 1045,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 956,
-  "african_relevance_not_recorded": 376,
+  "african_relevance_not_recorded": 378,
+  "source_review_outstanding": 963,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "OECD December outlook: 60-75% of adults use generative AI at least occasionally, but fewer than 10% use it for work daily, and the large-firm adoption gap widened to 35 points",
+   "url": "https://nairametrics.com/2026/12/05/ai-use-at-work-remains-below-10-despite-global-adoption-surge-oecd/",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "Rwanda's global business services sector passes 5,092 jobs across 42 firms, with operators urged to prepare the workforce for AI-enabled services",
    "url": "https://news.outsourceaccelerator.com/rwanda-global-business-services-5000-jobs/",
@@ -2720,6 +2730,16 @@
    "source_checked": true
   },
   {
+   "headline": "Gemini 4 Carbon doubles to $4/$20 from 1 December as Claude Fable 5.2 and GPT-6.2 Astra each list 20% below their predecessors, and Gemini 3.8 Flash is dated to double again on 1 January 2027",
+   "url": "https://aipost.in/news/gemini-4-api-price-doubles-ai-model-prices-india-developers/",
+   "pillar": "access",
+   "current_topic": "Models and capability",
+   "suggested_topic": "Models and capability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Nigeria AI Landscape Report 2026 finds 88.5% of 261 respondents using or piloting AI, with cost of tools and infrastructure the top barrier for 60.5%",
    "url": "https://aiinnigeria.com/report-2026/",
    "pillar": "access",
@@ -2776,6 +2796,16 @@
    "current_topic": "Devices and hardware",
    "suggested_topic": "Devices and hardware",
    "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Zimbabwe's Cabinet approves an inter-ministerial committee on high mobile data prices, with the ICT minister saying it will work with regulators and operators on cost drivers",
+   "url": "https://businesstimes.co.zw/inter-ministerial-committee-to-tackle-zims-costly-data/",
+   "pillar": "access",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "ZWE",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
@@ -6268,6 +6298,46 @@
    "country": "TUN",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Wits School of Governance and IDRC working papers find Microsoft, AWS, Google, Oracle and Huawei hold 80-90% of cloud capacity in South Africa, Kenya, Nigeria and Rwanda",
+   "url": "https://mg.co.za/thought-leader/2026-12-05-the-illusion-of-african-ai-sovereignty/",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "COD",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Ramokgopa pitches South Africa's 6,624MW electricity surplus and East and West Coast cable landings to global data centre investors, saying the surplus needs the load",
+   "url": "https://thenational.co.za/news/2026-12-05-sa-pitches-power-surplus-to-data-centre-investors/",
+   "pillar": "infra",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Ninety One roundtable: the continent is estimated to need more than 700 data centres by 2035, but investors say bankable leases and grid connections, not incentives, decide projects",
+   "url": "https://www.sundaytimes.timeslive.co.za/business/2026-12-05-ai-red-carpet-wont-sway-project-funders-returns-will/",
+   "pillar": "infra",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Tanzania designates the University of Dodoma as its national AI node, tasked with coordinating training and AI adoption in higher education",
+   "url": "https://dailynews.co.tz/udom-selected-as-tanzanias-national-ai-coordination-centre/",
+   "pillar": "infra",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "TZA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "EAC countries are set to launch a regional AI strategy, a digital transformation strategy and a Kiswahili LLM at the Tanzania AI Forum on December 7-9",
