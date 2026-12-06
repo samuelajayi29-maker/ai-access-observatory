@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -10,6 +10,13 @@
      "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
      "s": "Deric Cheng, AI Frontiers",
      "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "OECD December outlook: 60-75% of adults use generative AI at least occasionally, but fewer than 10% use it for work daily, and the large-firm adoption gap widened to 35 points",
+     "u": "https://nairametrics.com/2026/12/05/ai-use-at-work-remains-below-10-despite-global-adoption-surge-oecd/",
+     "s": "Nairametrics",
+     "d": "Dec 5",
      "dot": "dot-jobs"
     },
     {
@@ -1796,6 +1803,13 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "Gemini 4 Carbon doubles to $4/$20 from 1 December as Claude Fable 5.2 and GPT-6.2 Astra each list 20% below their predecessors, and Gemini 3.8 Flash is dated to double again on 1 January 2027",
+     "u": "https://aipost.in/news/gemini-4-api-price-doubles-ai-model-prices-india-developers/",
+     "s": "AI Post India",
+     "d": "Dec 6",
+     "dot": "dot-price"
+    },
+    {
      "t": "Nigeria AI Landscape Report 2026 finds 88.5% of 261 respondents using or piloting AI, with cost of tools and infrastructure the top barrier for 60.5%",
      "u": "https://aiinnigeria.com/report-2026/",
      "s": "AI in Nigeria",
@@ -1834,6 +1848,13 @@
      "t": "EqualyzAI's VoiceAgent serves AI over an ordinary phone call in Yoruba and Hausa, aimed at the roughly three-quarters of Nigerians without a smartphone",
      "u": "https://www.howwemadeitinafrica.com/p/the-nigerian-startup-offering-access",
      "s": "How we made it in Africa",
+     "d": "Dec 2",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Zimbabwe's Cabinet approves an inter-ministerial committee on high mobile data prices, with the ICT minister saying it will work with regulators and operators on cost drivers",
+     "u": "https://businesstimes.co.zw/inter-ministerial-committee-to-tackle-zims-costly-data/",
+     "s": "Business Times Zimbabwe",
      "d": "Dec 2",
      "dot": "dot-access"
     },
@@ -4047,6 +4068,34 @@
   "infra": {
    "label": "Infrastructure",
    "items": [
+    {
+     "t": "Wits School of Governance and IDRC working papers find Microsoft, AWS, Google, Oracle and Huawei hold 80-90% of cloud capacity in South Africa, Kenya, Nigeria and Rwanda",
+     "u": "https://mg.co.za/thought-leader/2026-12-05-the-illusion-of-african-ai-sovereignty/",
+     "s": "Mail & Guardian",
+     "d": "Dec 6",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Ramokgopa pitches South Africa's 6,624MW electricity surplus and East and West Coast cable landings to global data centre investors, saying the surplus needs the load",
+     "u": "https://thenational.co.za/news/2026-12-05-sa-pitches-power-surplus-to-data-centre-investors/",
+     "s": "The National (SA)",
+     "d": "Dec 5",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Ninety One roundtable: the continent is estimated to need more than 700 data centres by 2035, but investors say bankable leases and grid connections, not incentives, decide projects",
+     "u": "https://www.sundaytimes.timeslive.co.za/business/2026-12-05-ai-red-carpet-wont-sway-project-funders-returns-will/",
+     "s": "Sunday Times (SA)",
+     "d": "Dec 5",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Tanzania designates the University of Dodoma as its national AI node, tasked with coordinating training and AI adoption in higher education",
+     "u": "https://dailynews.co.tz/udom-selected-as-tanzanias-national-ai-coordination-centre/",
+     "s": "Daily News (Tanzania)",
+     "d": "Dec 5",
+     "dot": "dot-infra"
+    },
     {
      "t": "EAC countries are set to launch a regional AI strategy, a digital transformation strategy and a Kiswahili LLM at the Tanzania AI Forum on December 7-9",
      "u": "https://siliconafrica.org/tanzania-ai-forum-eac-ai-strategy/",
