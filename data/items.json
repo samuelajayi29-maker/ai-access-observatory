@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -25,6 +25,20 @@
      "s": "Outsource Accelerator",
      "d": "Dec 4",
      "dot": "dot-jobs"
+    },
+    {
+     "t": "Standard Bank says conversational AI cut average call time by 24 seconds and hold time by 17 seconds, with bankers handling 13% more calls a day after all tools went fully live in October",
+     "u": "https://www.itweb.co.za/article/standard-bank-deploys-conversational-ai/KPNG878NA5Xq4mwD",
+     "s": "ITWeb Africa",
+     "d": "Dec 4",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Kenya platform-worker study scores AI task disruption above 0.88 for writing, virtual assistance, transcription and software development, but puts income vulnerability between 0.05 and 0.37, with developers most exposed and writers most fearful",
+     "u": "https://ai4dev.ai/posts/kenyas-ai-task-disruption-vs-livelihood-risk/",
+     "s": "AI4Dev",
+     "d": "Dec 4",
+     "dot": "dot-arxiv"
     },
     {
      "t": "African tech firms cut a record 2,574 jobs in H1 2026 as capital shifts to AI infrastructure; Microsoft's Nairobi centre and Jumia's automation cuts lead the toll",
@@ -1815,6 +1829,13 @@
      "s": "AI in Nigeria",
      "d": "Dec 5",
      "dot": "dot-access"
+    },
+    {
+     "t": "NCC sets ₦302/GB as the benchmark for splitting MVNO data revenue from 1 December, giving host networks and virtual operators 30 days to align, and says the figure is not a retail price cut",
+     "u": "https://www.techcityng.com/ncc-mvno-benchmark-price/",
+     "s": "TechCity",
+     "d": "Dec 5",
+     "dot": "dot-price"
     },
     {
      "t": "DeepSeek cuts V4 Flash 0731 input price 65% to $0.046 per million tokens while raising output 17% to $0.27, repricing the cheap-inference tier",
@@ -4076,6 +4097,20 @@
      "dot": "dot-infra"
     },
     {
+     "t": "Berkshire Partners sells its remaining Teraco stake to Digital Realty, ending a seven-year investment in Africa's largest data centre operator, previously valued near $3.5bn",
+     "u": "https://siliconafrica.org/berkshire-teraco-exit-digital-realty/",
+     "s": "Silicon Africa",
+     "d": "Dec 6",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Chartwell data centre campus in north Johannesburg draws objections from six schools and residents, with the developer's claim of 1,000 permanent IT jobs contested by estimates of 20 to 30 staff",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-06-huge-joburg-data-centre-plan-sparks-opposition-as-residents-fear-infrastructure-strain/",
+     "s": "Daily Maverick",
+     "d": "Dec 6",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Ramokgopa pitches South Africa's 6,624MW electricity surplus and East and West Coast cable landings to global data centre investors, saying the surplus needs the load",
      "u": "https://thenational.co.za/news/2026-12-05-sa-pitches-power-surplus-to-data-centre-investors/",
      "s": "The National (SA)",
@@ -4170,6 +4205,13 @@
      "t": "AI in Nigeria to publish its 2026 Nigeria AI Landscape Report on 5 December",
      "u": "https://siliconafrica.org/nigeria-ai-landscape-report-2026/",
      "s": "Silicon Africa",
+     "d": "Dec 1",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "EU and EIB back Vodafone with €433m, a €350m EIB loan plus an €83m European Commission grant, for around 5,500 mobile sites and fibre across Egypt, Ethiopia, Mozambique, South Africa and Tanzania",
+     "u": "https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa",
+     "s": "European Investment Bank",
      "d": "Dec 1",
      "dot": "dot-infra"
     },
