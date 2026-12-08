@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -10,6 +10,20 @@
      "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
      "s": "Deric Cheng, AI Frontiers",
      "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Vertage Data Shows Over Half of Enterprise Leaders Fear AI-Driven Talent Shortages Within a Decade",
+     "u": "https://www.itweb.co.za/article/vertage-data-shows-over-half-of-enterprise-leaders-fear-ai-driven-talent-shortages-within-a-decade/KBpdgvpmVxX7LEew",
+     "s": "ITWeb",
+     "d": "Dec 7",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "AI and energy shifts test SA jobs",
+     "u": "https://vutivibusiness.co.za/innovation/ai-and-energy-shifts-test-sa-jobs/",
+     "s": "Vutivi Business News",
+     "d": "Dec 7",
      "dot": "dot-jobs"
     },
     {
@@ -1817,6 +1831,34 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "Bottlenecks throttle eSIM advancement in Africa",
+     "u": "https://www.itweb.co.za/article/bottlenecks-throttle-esim-advancement-in-africa/rW1xL75nkx8MRk6m",
+     "s": "ITWeb",
+     "d": "Dec 8",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Salesforce targets SA's AI trust gap",
+     "u": "https://www.itweb.co.za/article/salesforce-targets-sas-ai-trust-gap/8OKdWMDXmlRMbznQ",
+     "s": "ITWeb",
+     "d": "Dec 7",
+     "dot": "dot-access"
+    },
+    {
+     "t": "South African regulators ask how lenders should explain AI loan rejections and handle complaints",
+     "u": "https://techpoint.africa/news/south-africa-ai-lending/",
+     "s": "Techpoint Africa",
+     "d": "Dec 7",
+     "dot": "dot-access"
+    },
+    {
+     "t": "AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure",
+     "u": "https://arxiv.org/abs/2612.10291",
+     "s": "arXiv",
+     "d": "Dec 7",
+     "dot": "dot-arxiv"
+    },
+    {
      "t": "Gemini 4 Carbon doubles to $4/$20 from 1 December as Claude Fable 5.2 and GPT-6.2 Astra each list 20% below their predecessors, and Gemini 3.8 Flash is dated to double again on 1 January 2027",
      "u": "https://aipost.in/news/gemini-4-api-price-doubles-ai-model-prices-india-developers/",
      "s": "AI Post India",
@@ -1843,6 +1885,13 @@
      "s": "Overfeed",
      "d": "Dec 4",
      "dot": "dot-price"
+    },
+    {
+     "t": "Three Types of Cost-Aware LLM Routing",
+     "u": "https://arxiv.org/abs/2612.07500",
+     "s": "arXiv",
+     "d": "Dec 4",
+     "dot": "dot-arxiv"
     },
     {
      "t": "Deloitte expects the AI memory crunch to run to 2028, with memory above a third of hyperscaler capex in 2026 and DRAM supply squeezed for phones and PCs",
@@ -4089,6 +4138,20 @@
   "infra": {
    "label": "Infrastructure",
    "items": [
+    {
+     "t": "2026: The year Africa's two telecoms giants went shopping",
+     "u": "https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026/",
+     "s": "TechCabal",
+     "d": "Dec 8",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "African ministers call for faster delivery of PIDA digital infrastructure projects",
+     "u": "https://techtrendske.co.ke/2026/12/07/african-ministers-call-for-faster-delivery-of-pida-digital-infrastructure-projects/",
+     "s": "TechTrendsKE",
+     "d": "Dec 7",
+     "dot": "dot-infra"
+    },
     {
      "t": "Wits School of Governance and IDRC working papers find Microsoft, AWS, Google, Oracle and Huawei hold 80-90% of cloud capacity in South Africa, Kenya, Nigeria and Rwanda",
      "u": "https://mg.co.za/thought-leader/2026-12-05-the-illusion-of-african-ai-sovereignty/",
