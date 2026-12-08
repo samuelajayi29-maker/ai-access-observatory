@@ -1,10 +1,24 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-08",
  "schema": 1,
  "buckets": {
   "jobs": {
    "label": "Jobs",
    "items": [
+    {
+     "t": "Vertage Data Shows Over Half of Enterprise Leaders Fear AI-Driven Talent Shortages Within a Decade",
+     "u": "https://www.itweb.co.za/article/vertage-data-shows-over-half-of-enterprise-leaders-fear-ai-driven-talent-shortages-within-a-decade/KBpdgvpmVxX7LEew",
+     "s": "ITWeb",
+     "d": "Dec 7",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "AI and energy shifts test SA jobs",
+     "u": "https://vutivibusiness.co.za/innovation/ai-and-energy-shifts-test-sa-jobs/",
+     "s": "Vutivi Business News",
+     "d": "Dec 7",
+     "dot": "dot-jobs"
+    },
     {
      "t": "OECD December outlook: 60-75% of adults use generative AI at least occasionally, but fewer than 10% use it for work daily, and the large-firm adoption gap widened to 35 points",
      "u": "https://nairametrics.com/2026/12/05/ai-use-at-work-remains-below-10-despite-global-adoption-surge-oecd/",
@@ -18,6 +32,20 @@
      "s": "Outsource Accelerator",
      "d": "Dec 4",
      "dot": "dot-jobs"
+    },
+    {
+     "t": "Standard Bank says conversational AI cut average call time by 24 seconds and hold time by 17 seconds, with bankers handling 13% more calls a day after all tools went fully live in October",
+     "u": "https://www.itweb.co.za/article/standard-bank-deploys-conversational-ai/KPNG878NA5Xq4mwD",
+     "s": "ITWeb Africa",
+     "d": "Dec 4",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Kenya platform-worker study scores AI task disruption above 0.88 for writing, virtual assistance, transcription and software development, but puts income vulnerability between 0.05 and 0.37, with developers most exposed and writers most fearful",
+     "u": "https://ai4dev.ai/posts/kenyas-ai-task-disruption-vs-livelihood-risk/",
+     "s": "AI4Dev",
+     "d": "Dec 4",
+     "dot": "dot-arxiv"
     },
     {
      "t": "African tech firms cut a record 2,574 jobs in H1 2026 as capital shifts to AI infrastructure; Microsoft's Nairobi centre and Jumia's automation cuts lead the toll",
@@ -2272,6 +2300,34 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "Bottlenecks throttle eSIM advancement in Africa",
+     "u": "https://www.itweb.co.za/article/bottlenecks-throttle-esim-advancement-in-africa/rW1xL75nkx8MRk6m",
+     "s": "ITWeb",
+     "d": "Dec 8",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Salesforce targets SA's AI trust gap",
+     "u": "https://www.itweb.co.za/article/salesforce-targets-sas-ai-trust-gap/8OKdWMDXmlRMbznQ",
+     "s": "ITWeb",
+     "d": "Dec 7",
+     "dot": "dot-access"
+    },
+    {
+     "t": "South African regulators ask how lenders should explain AI loan rejections and handle complaints",
+     "u": "https://techpoint.africa/news/south-africa-ai-lending/",
+     "s": "Techpoint Africa",
+     "d": "Dec 7",
+     "dot": "dot-access"
+    },
+    {
+     "t": "AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure",
+     "u": "https://arxiv.org/abs/2612.10291",
+     "s": "arXiv",
+     "d": "Dec 7",
+     "dot": "dot-arxiv"
+    },
+    {
      "t": "Gemini 4 Carbon doubles to $4/$20 from 1 December as Claude Fable 5.2 and GPT-6.2 Astra each list 20% below their predecessors, and Gemini 3.8 Flash is dated to double again on 1 January 2027",
      "u": "https://aipost.in/news/gemini-4-api-price-doubles-ai-model-prices-india-developers/",
      "s": "AI Post India",
@@ -2286,11 +2342,25 @@
      "dot": "dot-access"
     },
     {
+     "t": "NCC sets ₦302/GB as the benchmark for splitting MVNO data revenue from 1 December, giving host networks and virtual operators 30 days to align, and says the figure is not a retail price cut",
+     "u": "https://www.techcityng.com/ncc-mvno-benchmark-price/",
+     "s": "TechCity",
+     "d": "Dec 5",
+     "dot": "dot-price"
+    },
+    {
      "t": "DeepSeek cuts V4 Flash 0731 input price 65% to $0.046 per million tokens while raising output 17% to $0.27, repricing the cheap-inference tier",
      "u": "https://overfeed.news/news/2026-12-04-deepseek",
      "s": "Overfeed",
      "d": "Dec 4",
      "dot": "dot-price"
+    },
+    {
+     "t": "Three Types of Cost-Aware LLM Routing",
+     "u": "https://arxiv.org/abs/2612.07500",
+     "s": "arXiv",
+     "d": "Dec 4",
+     "dot": "dot-arxiv"
     },
     {
      "t": "Deloitte expects the AI memory crunch to run to 2028, with memory above a third of hyperscaler capex in 2026 and DRAM supply squeezed for phones and PCs",
@@ -5439,9 +5509,37 @@
    "label": "Infrastructure",
    "items": [
     {
+     "t": "2026: The year Africa's two telecoms giants went shopping",
+     "u": "https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026/",
+     "s": "TechCabal",
+     "d": "Dec 8",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "African ministers call for faster delivery of PIDA digital infrastructure projects",
+     "u": "https://techtrendske.co.ke/2026/12/07/african-ministers-call-for-faster-delivery-of-pida-digital-infrastructure-projects/",
+     "s": "TechTrendsKE",
+     "d": "Dec 7",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Wits School of Governance and IDRC working papers find Microsoft, AWS, Google, Oracle and Huawei hold 80-90% of cloud capacity in South Africa, Kenya, Nigeria and Rwanda",
      "u": "https://mg.co.za/thought-leader/2026-12-05-the-illusion-of-african-ai-sovereignty/",
      "s": "Mail & Guardian",
+     "d": "Dec 6",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Berkshire Partners sells its remaining Teraco stake to Digital Realty, ending a seven-year investment in Africa's largest data centre operator, previously valued near $3.5bn",
+     "u": "https://siliconafrica.org/berkshire-teraco-exit-digital-realty/",
+     "s": "Silicon Africa",
+     "d": "Dec 6",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Chartwell data centre campus in north Johannesburg draws objections from six schools and residents, with the developer's claim of 1,000 permanent IT jobs contested by estimates of 20 to 30 staff",
+     "u": "https://www.dailymaverick.co.za/article/2026-12-06-huge-joburg-data-centre-plan-sparks-opposition-as-residents-fear-infrastructure-strain/",
+     "s": "Daily Maverick",
      "d": "Dec 6",
      "dot": "dot-infra"
     },
@@ -5540,6 +5638,13 @@
      "t": "AI in Nigeria to publish its 2026 Nigeria AI Landscape Report on 5 December",
      "u": "https://siliconafrica.org/nigeria-ai-landscape-report-2026/",
      "s": "Silicon Africa",
+     "d": "Dec 1",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "EU and EIB back Vodafone with €433m, a €350m EIB loan plus an €83m European Commission grant, for around 5,500 mobile sites and fibre across Egypt, Ethiopia, Mozambique, South Africa and Tanzania",
+     "u": "https://www.eib.org/en/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa",
+     "s": "European Investment Bank",
      "d": "Dec 1",
      "dot": "dot-infra"
     },
@@ -8479,7 +8584,7 @@
    ]
   }
  },
- "tracker_updated": "2026-12-06",
+ "tracker_updated": "2026-12-08",
  "backfill_updated": "2026-10-22",
  "scope": "Combined signal feed: tracker plus reviewed historical additions. Signals are not verified numerical observations."
 }
