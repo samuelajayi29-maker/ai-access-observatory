@@ -1,14 +1,24 @@
 {
- "generated_at": "2026-12-08",
- "count": 1060,
+ "generated_at": "2026-12-09",
+ "count": 1067,
  "source_checked": 82,
  "flag_counts": {
-  "african_relevance_not_recorded": 386,
-  "source_review_outstanding": 978,
+  "source_review_outstanding": 985,
+  "african_relevance_not_recorded": 388,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "PIC-commissioned 'Work Rewired: AI, Skills & Society in South Africa' finds AI will reshape tasks rather than erase occupations, but warns the first casualty is the entry-level job never advertised, across ten sectors",
+   "url": "https://www.engineeringnews.co.za/article/south-africa-focused-study-outlines-conditions-for-translating-ai-into-growth-and-jobs-2026-12-08",
+   "pillar": "jobs",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "Vertage Data Shows Over Half of Enterprise Leaders Fear AI-Driven Talent Shortages Within a Decade",
    "url": "https://www.itweb.co.za/article/vertage-data-shows-over-half-of-enterprise-leaders-fear-ai-driven-talent-shortages-within-a-decade/KBpdgvpmVxX7LEew",
@@ -2770,11 +2780,41 @@
    "source_checked": true
   },
   {
+   "headline": "African Youth Survey 2026 finds 35% of 18-24 year-olds in 16 countries use AI daily, ranging from 57% in Rwanda to 13% in Congo-Brazzaville, and 46% say it makes finding a job harder",
+   "url": "https://www.socialnetlink.org/2026/12/09/african-youth-survey-2026-ai-young-africans-divide/",
+   "pillar": "access",
+   "current_topic": "Access and affordability",
+   "suggested_topic": "Access and affordability",
+   "country": "RWA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Bottlenecks throttle eSIM advancement in Africa",
    "url": "https://www.itweb.co.za/article/bottlenecks-throttle-esim-advancement-in-africa/rW1xL75nkx8MRk6m",
    "pillar": "access",
    "current_topic": "Access and affordability",
    "suggested_topic": "Access and affordability",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Meta cuts Muse Ember 1.1 to $0.07 per million input and $0.35 per million output tokens, 30% below the previous version, with no long-context surcharge",
+   "url": "https://research.meta.ai/blog/muse-ember-1-1",
+   "pillar": "access",
+   "current_topic": "Access and affordability",
+   "suggested_topic": "Access and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "ReCAT recalibrates LLM confidence for African-language tasks across 65 language codes on AfroBench, cutting Brier scores 60.3-92.2% against self-evaluation",
+   "url": "https://arxiv.org/abs/2612.12449",
+   "pillar": "access",
+   "current_topic": "Models and capability",
+   "suggested_topic": "Models and capability",
    "country": "",
    "flags": "source_review_outstanding",
    "source_checked": false
@@ -6410,6 +6450,26 @@
    "source_checked": false
   },
   {
+   "headline": "Liquid C2 and Graphiant target South Africa, Zimbabwe, Kenya, Nigeria and Egypt for enterprise AI adoption through cloud access and quantum-secure networking",
+   "url": "https://itweb.africa/article/liquid-c2-targets-africas-ai-growth/Pero3qZ3NorvQb6m",
+   "pillar": "infra",
+   "current_topic": "Infrastructure and compute",
+   "suggested_topic": "Infrastructure and compute",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "F5 plans to own and operate its own Egypt data centre in 2028, serving banks and government rather than relying on third-party cloud providers",
+   "url": "https://www.egypt-business.com/web/details/2650-f5-plans-egypt-data-centre-in-2028-to-serve-regulated-sectors-african-market/441521",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "EGY",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "African ministers call for faster delivery of PIDA digital infrastructure projects",
    "url": "https://techtrendske.co.ke/2026/12/07/african-ministers-call-for-faster-delivery-of-pida-digital-infrastructure-projects/",
    "pillar": "infra",
@@ -6417,6 +6477,16 @@
    "suggested_topic": "Infrastructure and compute",
    "country": "",
    "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "DigitalBridge CEO Marc Ganzi tells GITEX that $42 trillion of AI infrastructure capex hinges on power availability, as Teraco commits R3.5 billion to self-built renewables",
+   "url": "https://itweb.africa/article/power-bottlenecks-threaten-ai-buildout/G98YdMLGpX97X2PD",
+   "pillar": "infra",
+   "current_topic": "Energy and power",
+   "suggested_topic": "Energy and power",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
    "source_checked": false
   },
   {

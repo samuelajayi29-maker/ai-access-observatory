@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "schema": 1,
  "buckets": {
   "jobs": {
    "label": "Jobs",
    "items": [
+    {
+     "t": "PIC-commissioned 'Work Rewired: AI, Skills & Society in South Africa' finds AI will reshape tasks rather than erase occupations, but warns the first casualty is the entry-level job never advertised, across ten sectors",
+     "u": "https://www.engineeringnews.co.za/article/south-africa-focused-study-outlines-conditions-for-translating-ai-into-growth-and-jobs-2026-12-08",
+     "s": "Engineering News",
+     "d": "Dec 8",
+     "dot": "dot-jobs"
+    },
     {
      "t": "Vertage Data Shows Over Half of Enterprise Leaders Fear AI-Driven Talent Shortages Within a Decade",
      "u": "https://www.itweb.co.za/article/vertage-data-shows-over-half-of-enterprise-leaders-fear-ai-driven-talent-shortages-within-a-decade/KBpdgvpmVxX7LEew",
@@ -2300,11 +2307,32 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "African Youth Survey 2026 finds 35% of 18-24 year-olds in 16 countries use AI daily, ranging from 57% in Rwanda to 13% in Congo-Brazzaville, and 46% say it makes finding a job harder",
+     "u": "https://www.socialnetlink.org/2026/12/09/african-youth-survey-2026-ai-young-africans-divide/",
+     "s": "Socialnetlink",
+     "d": "Dec 9",
+     "dot": "dot-access"
+    },
+    {
      "t": "Bottlenecks throttle eSIM advancement in Africa",
      "u": "https://www.itweb.co.za/article/bottlenecks-throttle-esim-advancement-in-africa/rW1xL75nkx8MRk6m",
      "s": "ITWeb",
      "d": "Dec 8",
      "dot": "dot-access"
+    },
+    {
+     "t": "Meta cuts Muse Ember 1.1 to $0.07 per million input and $0.35 per million output tokens, 30% below the previous version, with no long-context surcharge",
+     "u": "https://research.meta.ai/blog/muse-ember-1-1",
+     "s": "Meta AI Research",
+     "d": "Dec 8",
+     "dot": "dot-price"
+    },
+    {
+     "t": "ReCAT recalibrates LLM confidence for African-language tasks across 65 language codes on AfroBench, cutting Brier scores 60.3-92.2% against self-evaluation",
+     "u": "https://arxiv.org/abs/2612.12449",
+     "s": "arXiv",
+     "d": "Dec 8",
+     "dot": "dot-arxiv"
     },
     {
      "t": "Salesforce targets SA's AI trust gap",
@@ -5516,9 +5544,30 @@
      "dot": "dot-infra"
     },
     {
+     "t": "Liquid C2 and Graphiant target South Africa, Zimbabwe, Kenya, Nigeria and Egypt for enterprise AI adoption through cloud access and quantum-secure networking",
+     "u": "https://itweb.africa/article/liquid-c2-targets-africas-ai-growth/Pero3qZ3NorvQb6m",
+     "s": "ITWeb Africa",
+     "d": "Dec 8",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "F5 plans to own and operate its own Egypt data centre in 2028, serving banks and government rather than relying on third-party cloud providers",
+     "u": "https://www.egypt-business.com/web/details/2650-f5-plans-egypt-data-centre-in-2028-to-serve-regulated-sectors-african-market/441521",
+     "s": "Egypt Business (Ahram Online)",
+     "d": "Dec 8",
+     "dot": "dot-infra"
+    },
+    {
      "t": "African ministers call for faster delivery of PIDA digital infrastructure projects",
      "u": "https://techtrendske.co.ke/2026/12/07/african-ministers-call-for-faster-delivery-of-pida-digital-infrastructure-projects/",
      "s": "TechTrendsKE",
+     "d": "Dec 7",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "DigitalBridge CEO Marc Ganzi tells GITEX that $42 trillion of AI infrastructure capex hinges on power availability, as Teraco commits R3.5 billion to self-built renewables",
+     "u": "https://itweb.africa/article/power-bottlenecks-threaten-ai-buildout/G98YdMLGpX97X2PD",
+     "s": "ITWeb Africa",
      "d": "Dec 7",
      "dot": "dot-infra"
     },
@@ -8584,7 +8633,7 @@
    ]
   }
  },
- "tracker_updated": "2026-12-08",
+ "tracker_updated": "2026-12-09",
  "backfill_updated": "2026-10-22",
  "scope": "Combined signal feed: tracker plus reviewed historical additions. Signals are not verified numerical observations."
 }
