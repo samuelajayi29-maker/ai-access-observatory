@@ -1,14 +1,34 @@
 {
- "generated_at": "2026-12-09",
- "count": 1067,
+ "generated_at": "2026-12-10",
+ "count": 1074,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 985,
-  "african_relevance_not_recorded": 388,
+  "source_review_outstanding": 992,
+  "african_relevance_not_recorded": 390,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "Nigeria Communications Week tallies 225,000 global tech job cuts in 2026, with Kuda, Zap Africa, Quidax, Jumia and Moniepoint all shrinking Nigerian headcount",
+   "url": "https://www.nigeriacommunicationsweek.com.ng/2026/12/09/angst-over-massive-job-losses-in-nigerias-tech-space",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Call-centre paradox: South Africa's outsourcing sector added 26,346 international seats in 2025, then an Australian bank's chatbot cut hundreds of Johannesburg roles",
+   "url": "https://www.aiforbusiness.net/post/end-of-year-series-looking-back-and-looking-forward-no-7-of-20-the-call-centre-paradox",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "PIC-commissioned 'Work Rewired: AI, Skills & Society in South Africa' finds AI will reshape tasks rather than erase occupations, but warns the first casualty is the entry-level job never advertised, across ten sectors",
    "url": "https://www.engineeringnews.co.za/article/south-africa-focused-study-outlines-conditions-for-translating-ai-into-growth-and-jobs-2026-12-08",
@@ -2790,6 +2810,16 @@
    "source_checked": false
   },
   {
+   "headline": "Daily price log for 9 December records 7 API price drops against 10 increases and 9 new model listings",
+   "url": "https://infkey.com/changes/2026-12-09",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Bottlenecks throttle eSIM advancement in Africa",
    "url": "https://www.itweb.co.za/article/bottlenecks-throttle-esim-advancement-in-africa/rW1xL75nkx8MRk6m",
    "pillar": "access",
@@ -2845,6 +2875,16 @@
    "pillar": "access",
    "current_topic": "Pricing and affordability",
    "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Cross-layer model derives cost per token from capital, operating expense and utilisation, matching DeepSeek-V3/R1 production cost within 7% and finding utilisation matters as much as hardware levers",
+   "url": "http://arxiv.org/abs/2612.10291v1",
+   "pillar": "access",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
    "country": "",
    "flags": "african_relevance_not_recorded; source_review_outstanding",
    "source_checked": false
@@ -6440,6 +6480,26 @@
    "source_checked": true
   },
   {
+   "headline": "AIIM's IDEAS Fund buys Vantage's 16MW JNB11 hyperscale data centre in Johannesburg, its first direct South African data centre deal, and launches the Nodara platform",
+   "url": "https://techfinancials.co.za/2026/12/09/african-infrastructure-investment-managers-buys-jozis-hyperscale-data-centre-amid-growing-demand-for-ai-infrastructure/",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Kenya's ICT minister says advanced talks are under way with East African Community peers on shared data centres and Kenyan-owned 'data embassies' abroad from 2027",
+   "url": "https://www.semafor.com/article/12/09/2026/kenya-in-talks-to-share-east-africa-digital-infrastructure",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "2026: The year Africa's two telecoms giants went shopping",
    "url": "https://techcabal.com/2026/12/08/mtn-and-vodacom-reshaped-telecoms-in-2026/",
    "pillar": "infra",
@@ -6465,6 +6525,16 @@
    "pillar": "infra",
    "current_topic": "Data centres and compute",
    "suggested_topic": "Data centres and compute",
+   "country": "EGY",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Hassan Allam's data centre unit signs an MoU with Egypt's state grid operator to study supplying up to 100MW to a planned data centre",
+   "url": "https://www.billionaires.africa/2026/12/07/egyptian-tycoon-hassan-allams-company-plans-100-megawatt-data-centre-in-egypt/",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
    "country": "EGY",
    "flags": "source_review_outstanding",
    "source_checked": false
