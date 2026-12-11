@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-10",
- "count": 1074,
+ "generated_at": "2026-12-11",
+ "count": 1082,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 992,
-  "african_relevance_not_recorded": 390,
+  "source_review_outstanding": 1000,
+  "african_relevance_not_recorded": 393,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
@@ -17,6 +17,16 @@
    "suggested_topic": "Employment and outsourcing",
    "country": "NGA",
    "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "OECD survey of 8,000 employers in 13 countries finds 39% of AI adopters added staff against 11% that cut, and just 1% cite AI as a major factor in reductions",
+   "url": "https://news.outsourceaccelerator.com/oecd-ai-adopters-add-staff/",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
    "source_checked": false
   },
   {
@@ -55,6 +65,16 @@
    "pillar": "jobs",
    "current_topic": "Energy and power",
    "suggested_topic": "Energy and power",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Former Sama workers recount harassment and unpaid overtime at a Nairobi screening of Ghost in the Machine, as 184 ex-moderators pursue a $1.6bn claim against Sama and Meta",
+   "url": "https://radiogeneration.co.ke/the-human-cost-of-kenyas-artificial-intelligence-industry-50219",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
    "country": "",
    "flags": "african_relevance_not_recorded; source_review_outstanding",
    "source_checked": false
@@ -2798,6 +2818,36 @@
    "country": "UGA",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Omdia forecasts global smartphone shipments below 1bn in 2027 as average selling price reaches $636, with African prices up 31% and sub-$200 phones falling to 25.1% of shipments",
+   "url": "https://www.itweb.co.za/article/global-smartphone-shipments-to-dip-below-1bn-in-2027/DZQ58MV8WWyvzXy2",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Daily price log for 11 December records 9 API price drops against 1 increase, led by DeepSeek V4.1 Flash down 58% to $0.05 per million input tokens",
+   "url": "https://infkey.com/changes/2026-12-11",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Opera's State of the Mobile Web: Africa 2026, from 68,000 respondents in five countries, finds 67% of surveyed Kenyan, Nigerian and South African internet users use AI daily and 63% expect it to raise their earnings",
+   "url": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+   "pillar": "access",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "African Youth Survey 2026 finds 35% of 18-24 year-olds in 16 countries use AI daily, ranging from 57% in Rwanda to 13% in Congo-Brazzaville, and 46% say it makes finding a job harder",
@@ -6478,6 +6528,36 @@
    "country": "TUN",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Emtel and Mauritius Telecom take 50% each in the Mauritius Africa-Asia Cable, linking the island to Google's America-India Connect network to host cloud and AI services",
+   "url": "https://www.datacenterdynamics.com/en/news/emtel-and-mauritius-telecom-partner-on-subsea-cable-project/",
+   "pillar": "infra",
+   "current_topic": "Connectivity and bandwidth",
+   "suggested_topic": "Connectivity and bandwidth",
+   "country": "MUS",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Telecom Egypt lands its 200km Sharm El Sheikh-Ras Ghareb subsea cable, opening a new Red Sea landing station and adding route diversity to its international network",
+   "url": "https://www.datacenterdynamics.com/en/news/telecom-egypt-launches-new-domestic-subsea-cable-and-cable-landing-station/",
+   "pillar": "infra",
+   "current_topic": "Connectivity and bandwidth",
+   "suggested_topic": "Connectivity and bandwidth",
+   "country": "EGY",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Kenya Engineer argues Africa's data centre build-out must learn from water, power and land planning failures in established markets before AI demand locks in the same mistakes",
+   "url": "https://www.kenyaengineer.co.ke/africas-data-centre-race-the-environmental-lessons-we-must-learn-before-it-is-too-late/",
+   "pillar": "infra",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "AIIM's IDEAS Fund buys Vantage's 16MW JNB11 hyperscale data centre in Johannesburg, its first direct South African data centre deal, and launches the Nodara platform",
