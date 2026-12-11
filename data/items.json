@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -16,6 +16,13 @@
      "t": "Nigeria Communications Week tallies 225,000 global tech job cuts in 2026, with Kuda, Zap Africa, Quidax, Jumia and Moniepoint all shrinking Nigerian headcount",
      "u": "https://www.nigeriacommunicationsweek.com.ng/2026/12/09/angst-over-massive-job-losses-in-nigerias-tech-space",
      "s": "Nigeria Communications Week",
+     "d": "Dec 10",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "OECD survey of 8,000 employers in 13 countries finds 39% of AI adopters added staff against 11% that cut, and just 1% cite AI as a major factor in reductions",
+     "u": "https://news.outsourceaccelerator.com/oecd-ai-adopters-add-staff/",
+     "s": "Outsource Accelerator",
      "d": "Dec 10",
      "dot": "dot-jobs"
     },
@@ -44,6 +51,13 @@
      "t": "AI and energy shifts test SA jobs",
      "u": "https://vutivibusiness.co.za/innovation/ai-and-energy-shifts-test-sa-jobs/",
      "s": "Vutivi Business News",
+     "d": "Dec 7",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Former Sama workers recount harassment and unpaid overtime at a Nairobi screening of Ghost in the Machine, as 184 ex-moderators pursue a $1.6bn claim against Sama and Meta",
+     "u": "https://radiogeneration.co.ke/the-human-cost-of-kenyas-artificial-intelligence-industry-50219",
+     "s": "Radio Generation",
      "d": "Dec 7",
      "dot": "dot-jobs"
     },
@@ -1851,6 +1865,27 @@
   "access": {
    "label": "Access & Pricing",
    "items": [
+    {
+     "t": "Omdia forecasts global smartphone shipments below 1bn in 2027 as average selling price reaches $636, with African prices up 31% and sub-$200 phones falling to 25.1% of shipments",
+     "u": "https://www.itweb.co.za/article/global-smartphone-shipments-to-dip-below-1bn-in-2027/DZQ58MV8WWyvzXy2",
+     "s": "ITWeb",
+     "d": "Dec 11",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Daily price log for 11 December records 9 API price drops against 1 increase, led by DeepSeek V4.1 Flash down 58% to $0.05 per million input tokens",
+     "u": "https://infkey.com/changes/2026-12-11",
+     "s": "INFKey",
+     "d": "Dec 11",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Opera's State of the Mobile Web: Africa 2026, from 68,000 respondents in five countries, finds 67% of surveyed Kenyan, Nigerian and South African internet users use AI daily and 63% expect it to raise their earnings",
+     "u": "https://press.opera.com/2026/12/10/state-of-mobile-web-africa-2026/",
+     "s": "Opera",
+     "d": "Dec 10",
+     "dot": "dot-access"
+    },
     {
      "t": "African Youth Survey 2026 finds 35% of 18-24 year-olds in 16 countries use AI daily, ranging from 57% in Rwanda to 13% in Congo-Brazzaville, and 46% say it makes finding a job harder",
      "u": "https://www.socialnetlink.org/2026/12/09/african-youth-survey-2026-ai-young-africans-divide/",
@@ -4194,6 +4229,27 @@
   "infra": {
    "label": "Infrastructure",
    "items": [
+    {
+     "t": "Emtel and Mauritius Telecom take 50% each in the Mauritius Africa-Asia Cable, linking the island to Google's America-India Connect network to host cloud and AI services",
+     "u": "https://www.datacenterdynamics.com/en/news/emtel-and-mauritius-telecom-partner-on-subsea-cable-project/",
+     "s": "DCD",
+     "d": "Dec 11",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Telecom Egypt lands its 200km Sharm El Sheikh-Ras Ghareb subsea cable, opening a new Red Sea landing station and adding route diversity to its international network",
+     "u": "https://www.datacenterdynamics.com/en/news/telecom-egypt-launches-new-domestic-subsea-cable-and-cable-landing-station/",
+     "s": "DCD",
+     "d": "Dec 11",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Kenya Engineer argues Africa's data centre build-out must learn from water, power and land planning failures in established markets before AI demand locks in the same mistakes",
+     "u": "https://www.kenyaengineer.co.ke/africas-data-centre-race-the-environmental-lessons-we-must-learn-before-it-is-too-late/",
+     "s": "Kenya Engineer",
+     "d": "Dec 10",
+     "dot": "dot-infra"
+    },
     {
      "t": "AIIM's IDEAS Fund buys Vantage's 16MW JNB11 hyperscale data centre in Johannesburg, its first direct South African data centre deal, and launches the Nodara platform",
      "u": "https://techfinancials.co.za/2026/12/09/african-infrastructure-investment-managers-buys-jozis-hyperscale-data-centre-amid-growing-demand-for-ai-infrastructure/",
