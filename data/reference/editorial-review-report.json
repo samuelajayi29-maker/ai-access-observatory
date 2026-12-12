@@ -1,14 +1,24 @@
 {
- "generated_at": "2026-12-11",
- "count": 1082,
+ "generated_at": "2026-12-12",
+ "count": 1089,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1000,
-  "african_relevance_not_recorded": 393,
+  "source_review_outstanding": 1007,
+  "african_relevance_not_recorded": 395,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "Kenya seeks more outsourcing contracts to create 63,000 jobs by 2030",
+   "url": "https://www.capitalfm.co.ke/news/2026/12/kenya-seeks-more-outsourcing-contracts-to-create-63000-jobs-by-2030/",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "Nigeria Communications Week tallies 225,000 global tech job cuts in 2026, with Kuda, Zap Africa, Quidax, Jumia and Moniepoint all shrinking Nigerian headcount",
    "url": "https://www.nigeriacommunicationsweek.com.ng/2026/12/09/angst-over-massive-job-losses-in-nigerias-tech-space",
@@ -37,6 +47,16 @@
    "suggested_topic": "Employment and outsourcing",
    "country": "ZAF",
    "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Unlocking AI usage data for labour market research: eight limits on platform usage studies",
+   "url": "https://arxiv.org/abs/2612.15240",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
    "source_checked": false
   },
   {
@@ -2820,6 +2840,16 @@
    "source_checked": true
   },
   {
+   "headline": "Nigerian businesses want AI video. The dollar keeps getting in the way",
+   "url": "https://techcabal.com/2026/12/12/nigerian-businesses-want-ai-video-the-dollar-keeps-getting-in-the-way/",
+   "pillar": "access",
+   "current_topic": "Access and affordability",
+   "suggested_topic": "Access and affordability",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Omdia forecasts global smartphone shipments below 1bn in 2027 as average selling price reaches $636, with African prices up 31% and sub-$200 phones falling to 25.1% of shipments",
    "url": "https://www.itweb.co.za/article/global-smartphone-shipments-to-dip-below-1bn-in-2027/DZQ58MV8WWyvzXy2",
    "pillar": "access",
@@ -2837,6 +2867,26 @@
    "suggested_topic": "Pricing and affordability",
    "country": "",
    "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "OpenAI's GPT-6.3 Astra ships with API prices held at $8 per million input and $40 per million output tokens",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Valuemaxxing: African AI leaders must measure outcomes, not tokens",
+   "url": "https://www.itweb.co.za/article/valuemaxxing-african-ai-leaders-must-measure-outcomes-not-tokens/rW1xL75nkkJMRk6m",
+   "pillar": "access",
+   "current_topic": "Access and affordability",
+   "suggested_topic": "Access and affordability",
+   "country": "",
+   "flags": "source_review_outstanding",
    "source_checked": false
   },
   {
@@ -2867,6 +2917,16 @@
    "suggested_topic": "Pricing and affordability",
    "country": "",
    "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Inclusive governance for language as digital public infrastructure: Kenya's proposed national language corpus",
+   "url": "https://arxiv.org/abs/2612.15297",
+   "pillar": "access",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
    "source_checked": false
   },
   {
@@ -6546,6 +6606,16 @@
    "current_topic": "Connectivity and bandwidth",
    "suggested_topic": "Connectivity and bandwidth",
    "country": "EGY",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Ramaphosa meets OpenAI's Sam Altman on positioning South Africa as Africa's AI infrastructure hub",
+   "url": "https://www.presidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai",
+   "pillar": "infra",
+   "current_topic": "Infrastructure and compute",
+   "suggested_topic": "Infrastructure and compute",
+   "country": "ZAF",
    "flags": "source_review_outstanding",
    "source_checked": false
   },

@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "schema": 1,
  "buckets": {
   "jobs": {
    "label": "Jobs",
    "items": [
+    {
+     "t": "Kenya seeks more outsourcing contracts to create 63,000 jobs by 2030",
+     "u": "https://www.capitalfm.co.ke/news/2026/12/kenya-seeks-more-outsourcing-contracts-to-create-63000-jobs-by-2030/",
+     "s": "Capital FM",
+     "d": "Dec 11",
+     "dot": "dot-jobs"
+    },
     {
      "t": "Nigeria Communications Week tallies 225,000 global tech job cuts in 2026, with Kuda, Zap Africa, Quidax, Jumia and Moniepoint all shrinking Nigerian headcount",
      "u": "https://www.nigeriacommunicationsweek.com.ng/2026/12/09/angst-over-massive-job-losses-in-nigerias-tech-space",
@@ -25,6 +32,13 @@
      "s": "AI for Business (Johan Steyn)",
      "d": "Dec 9",
      "dot": "dot-jobs"
+    },
+    {
+     "t": "Unlocking AI usage data for labour market research: eight limits on platform usage studies",
+     "u": "https://arxiv.org/abs/2612.15240",
+     "s": "arXiv",
+     "d": "Dec 9",
+     "dot": "dot-arxiv"
     },
     {
      "t": "PIC-commissioned 'Work Rewired: AI, Skills & Society in South Africa' finds AI will reshape tasks rather than erase occupations, but warns the first casualty is the entry-level job never advertised, across ten sectors",
@@ -2335,6 +2349,13 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "Nigerian businesses want AI video. The dollar keeps getting in the way",
+     "u": "https://techcabal.com/2026/12/12/nigerian-businesses-want-ai-video-the-dollar-keeps-getting-in-the-way/",
+     "s": "TechCabal",
+     "d": "Dec 12",
+     "dot": "dot-price"
+    },
+    {
      "t": "Omdia forecasts global smartphone shipments below 1bn in 2027 as average selling price reaches $636, with African prices up 31% and sub-$200 phones falling to 25.1% of shipments",
      "u": "https://www.itweb.co.za/article/global-smartphone-shipments-to-dip-below-1bn-in-2027/DZQ58MV8WWyvzXy2",
      "s": "ITWeb",
@@ -2345,6 +2366,20 @@
      "t": "Daily price log for 11 December records 9 API price drops against 1 increase, led by DeepSeek V4.1 Flash down 58% to $0.05 per million input tokens",
      "u": "https://infkey.com/changes/2026-12-11",
      "s": "INFKey",
+     "d": "Dec 11",
+     "dot": "dot-price"
+    },
+    {
+     "t": "OpenAI's GPT-6.3 Astra ships with API prices held at $8 per million input and $40 per million output tokens",
+     "u": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "s": "OpenAI",
+     "d": "Dec 11",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Valuemaxxing: African AI leaders must measure outcomes, not tokens",
+     "u": "https://www.itweb.co.za/article/valuemaxxing-african-ai-leaders-must-measure-outcomes-not-tokens/rW1xL75nkkJMRk6m",
+     "s": "ITWeb",
      "d": "Dec 11",
      "dot": "dot-price"
     },
@@ -2368,6 +2403,13 @@
      "s": "infkey",
      "d": "Dec 9",
      "dot": "dot-price"
+    },
+    {
+     "t": "Inclusive governance for language as digital public infrastructure: Kenya's proposed national language corpus",
+     "u": "https://arxiv.org/abs/2612.15297",
+     "s": "arXiv",
+     "d": "Dec 9",
+     "dot": "dot-arxiv"
     },
     {
      "t": "Bottlenecks throttle eSIM advancement in Africa",
@@ -5614,6 +5656,13 @@
      "dot": "dot-infra"
     },
     {
+     "t": "Ramaphosa meets OpenAI's Sam Altman on positioning South Africa as Africa's AI infrastructure hub",
+     "u": "https://www.presidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai",
+     "s": "The Presidency (SA)",
+     "d": "Dec 11",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Kenya Engineer argues Africa's data centre build-out must learn from water, power and land planning failures in established markets before AI demand locks in the same mistakes",
      "u": "https://www.kenyaengineer.co.ke/africas-data-centre-race-the-environmental-lessons-we-must-learn-before-it-is-too-late/",
      "s": "Kenya Engineer",
@@ -8738,7 +8787,7 @@
    ]
   }
  },
- "tracker_updated": "2026-12-11",
+ "tracker_updated": "2026-12-12",
  "backfill_updated": "2026-10-22",
  "scope": "Combined signal feed: tracker plus reviewed historical additions. Signals are not verified numerical observations."
 }
