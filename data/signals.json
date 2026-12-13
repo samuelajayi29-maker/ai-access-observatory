@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -9,6 +9,13 @@
      "t": "Kenya seeks more outsourcing contracts to create 63,000 jobs by 2030",
      "u": "https://www.capitalfm.co.ke/news/2026/12/kenya-seeks-more-outsourcing-contracts-to-create-63000-jobs-by-2030/",
      "s": "Capital FM",
+     "d": "Dec 11",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Africa adopts the Windhoek Declaration, with 18 commitments on harnessing AI for decent work and an implementation plan due to the ILO Governing Body in March 2027",
+     "u": "https://dig.watch/updates/africa-windhoek-declaration-future-of-work",
+     "s": "Digital Watch Observatory",
      "d": "Dec 11",
      "dot": "dot-jobs"
     },
@@ -2348,6 +2355,13 @@
   "access": {
    "label": "Access & Pricing",
    "items": [
+    {
+     "t": "Daily price log for 13 December records 5 API price drops against 4 increases, led by a 49% output cut on Qwen3 VL 235B and a 29% rise for DeepSeek V4 Pro",
+     "u": "https://infkey.com/changes/2026-12-13",
+     "s": "infkey",
+     "d": "Dec 13",
+     "dot": "dot-price"
+    },
     {
      "t": "Nigerian businesses want AI video. The dollar keeps getting in the way",
      "u": "https://techcabal.com/2026/12/12/nigerian-businesses-want-ai-video-the-dollar-keeps-getting-in-the-way/",
@@ -5642,6 +5656,41 @@
    "label": "Infrastructure",
    "items": [
     {
+     "t": "Google and South Africa's Presidency build Policy Compass to test policy claims against public data, and open a Soweto centre training 2,280 lecturers, students and residents in AI skills",
+     "u": "https://iafrica.com/google-partners-with-sa-presidency-on-ai-policy-tool-opens-ai-skills-centre-in-soweto/",
+     "s": "iAfrica",
+     "d": "Dec 13",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Mauritius proposes a voluntary African joint statement on data and AI sovereignty covering six areas of cooperation, and signs a Google MoU offering 5,000 career certificates",
+     "u": "https://africamonitoring.com/news/africa/1320",
+     "s": "Africa Monitoring (GIS)",
+     "d": "Dec 13",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Uganda's national data centre runs at 99% capacity as the ICT ministry faces a sh88 billion funding gap and its AI and emerging technologies strategy awaits final approval",
+     "u": "https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026",
+     "s": "New Vision",
+     "d": "Dec 13",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "MTN Ghana's Accra data centre rose above 60°C after an HVAC failure, forcing a manual shutdown that cut voice, data, SMS and fibre for about 2.8 million customers",
+     "u": "https://theghanareport.com/mtn-data-centre-overheated-beyond-60c-before-network-shutdown-sam-george/",
+     "s": "The Ghana Report",
+     "d": "Dec 12",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "News24 asks whether South Africa can convert retired coal-power sites into AI and data centre hubs",
+     "u": "https://www.news24.com/business/tech/can-south-africa-turn-old-coal-power-sites-into-ai-hubs-20261212/",
+     "s": "News24",
+     "d": "Dec 12",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Emtel and Mauritius Telecom take 50% each in the Mauritius Africa-Asia Cable, linking the island to Google's America-India Connect network to host cloud and AI services",
      "u": "https://www.datacenterdynamics.com/en/news/emtel-and-mauritius-telecom-partner-on-subsea-cable-project/",
      "s": "DCD",
@@ -8787,7 +8836,7 @@
    ]
   }
  },
- "tracker_updated": "2026-12-12",
+ "tracker_updated": "2026-12-13",
  "backfill_updated": "2026-10-22",
  "scope": "Combined signal feed: tracker plus reviewed historical additions. Signals are not verified numerical observations."
 }

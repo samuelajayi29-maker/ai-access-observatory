@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12",
- "count": 1089,
+ "generated_at": "2026-12-13",
+ "count": 1096,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1007,
-  "african_relevance_not_recorded": 395,
+  "source_review_outstanding": 1014,
+  "african_relevance_not_recorded": 396,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
@@ -16,6 +16,16 @@
    "current_topic": "Employment and outsourcing",
    "suggested_topic": "Employment and outsourcing",
    "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Africa adopts the Windhoek Declaration, with 18 commitments on harnessing AI for decent work and an implementation plan due to the ILO Governing Body in March 2027",
+   "url": "https://dig.watch/updates/africa-windhoek-declaration-future-of-work",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
@@ -2838,6 +2848,16 @@
    "country": "UGA",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Daily price log for 13 December records 5 API price drops against 4 increases, led by a 49% output cut on Qwen3 VL 235B and a 29% rise for DeepSeek V4 Pro",
+   "url": "https://infkey.com/changes/2026-12-13",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "Nigerian businesses want AI video. The dollar keeps getting in the way",
@@ -6588,6 +6608,56 @@
    "country": "TUN",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Google and South Africa's Presidency build Policy Compass to test policy claims against public data, and open a Soweto centre training 2,280 lecturers, students and residents in AI skills",
+   "url": "https://iafrica.com/google-partners-with-sa-presidency-on-ai-policy-tool-opens-ai-skills-centre-in-soweto/",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Mauritius proposes a voluntary African joint statement on data and AI sovereignty covering six areas of cooperation, and signs a Google MoU offering 5,000 career certificates",
+   "url": "https://africamonitoring.com/news/africa/1320",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "MUS",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Uganda's national data centre runs at 99% capacity as the ICT ministry faces a sh88 billion funding gap and its AI and emerging technologies strategy awaits final approval",
+   "url": "https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "UGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "MTN Ghana's Accra data centre rose above 60°C after an HVAC failure, forcing a manual shutdown that cut voice, data, SMS and fibre for about 2.8 million customers",
+   "url": "https://theghanareport.com/mtn-data-centre-overheated-beyond-60c-before-network-shutdown-sam-george/",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "GHA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "News24 asks whether South Africa can convert retired coal-power sites into AI and data centre hubs",
+   "url": "https://www.news24.com/business/tech/can-south-africa-turn-old-coal-power-sites-into-ai-hubs-20261212/",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "Emtel and Mauritius Telecom take 50% each in the Mauritius Africa-Asia Cable, linking the island to Google's America-India Connect network to host cloud and AI services",
