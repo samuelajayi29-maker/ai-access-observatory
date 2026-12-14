@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -10,6 +10,13 @@
      "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
      "s": "Deric Cheng, AI Frontiers",
      "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Nigeria targets 95% student digital literacy by 2030, starting with 3,000 NDSTEP devices handed to Ondo students",
+     "u": "https://businessday.ng/education/article/fg-targets-95-student-digital-literacy-by-2030-in-bold-education-push/",
+     "s": "BusinessDay NG",
+     "d": "Dec 14",
      "dot": "dot-jobs"
     },
     {
@@ -1887,9 +1894,23 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "Safaricom adds tokenised prepaid Wi-Fi and cheaper packages as Kenya's fixed fibre base rises 30% to 1.56 million connections",
+     "u": "https://techtrendske.co.ke/2026/12/14/safaricom-broadband-strategy/",
+     "s": "TechTrendsKE",
+     "d": "Dec 14",
+     "dot": "dot-access"
+    },
+    {
      "t": "Daily price log for 13 December records 5 API price drops against 4 increases, led by a 49% output cut on Qwen3 VL 235B and a 29% rise for DeepSeek V4 Pro",
      "u": "https://infkey.com/changes/2026-12-13",
      "s": "infkey",
+     "d": "Dec 13",
+     "dot": "dot-price"
+    },
+    {
+     "t": "OpenRouter's State of AI 2026 finds paid token prices fell 84%, from $0.88 to $0.14 per million, as caching and open-weight models spread",
+     "u": "https://cryptobriefing.com/openrouter-paid-token-prices-drop-84/",
+     "s": "Crypto Briefing",
      "d": "Dec 13",
      "dot": "dot-price"
     },
@@ -1899,6 +1920,13 @@
      "s": "TechCabal",
      "d": "Dec 12",
      "dot": "dot-price"
+    },
+    {
+     "t": "Audit of 29 models on 180 African service tasks finds unsafe Amharic, Yoruba and Kinyarwanda replies that passed automated checks, and only Gemini 4 Neon above 80% on its weakest channel",
+     "u": "https://ai4dev.ai/posts/no-ai-model-clears-every-test-for-african-services/",
+     "s": "AI4Dev",
+     "d": "Dec 12",
+     "dot": "dot-access"
     },
     {
      "t": "Omdia forecasts global smartphone shipments below 1bn in 2027 as average selling price reaches $636, with African prices up 31% and sub-$200 phones falling to 25.1% of shipments",
@@ -1927,6 +1955,13 @@
      "s": "ITWeb",
      "d": "Dec 11",
      "dot": "dot-price"
+    },
+    {
+     "t": "25-year simulation finds AI growth widens the rich-poor income gap by at least 40% in half of scenarios, and that subsidising AI access returns 11 cents per dollar",
+     "u": "https://ai4dev.ai/posts/ai-growth-may-not-reach-the-developing-world/",
+     "s": "AI4Dev",
+     "d": "Dec 11",
+     "dot": "dot-access"
     },
     {
      "t": "Opera's State of the Mobile Web: Africa 2026, from 68,000 respondents in five countries, finds 67% of surveyed Kenyan, Nigerian and South African internet users use AI daily and 63% expect it to raise their earnings",
@@ -4286,6 +4321,13 @@
    "label": "Infrastructure",
    "items": [
     {
+     "t": "Medusa lands its cable in Misrata with LITC, extending Libya's international connectivity and Mediterranean route resilience",
+     "u": "https://techafricanews.com/2026/12/14/medusa-submarine-cable-lands-libya-international-connectivity/",
+     "s": "TechAfrica News",
+     "d": "Dec 14",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Google and South Africa's Presidency build Policy Compass to test policy claims against public data, and open a Soweto centre training 2,280 lecturers, students and residents in AI skills",
      "u": "https://iafrica.com/google-partners-with-sa-presidency-on-ai-policy-tool-opens-ai-skills-centre-in-soweto/",
      "s": "iAfrica",
@@ -4338,6 +4380,20 @@
      "t": "Ramaphosa meets OpenAI's Sam Altman on positioning South Africa as Africa's AI infrastructure hub",
      "u": "https://www.presidency.gov.za/president-ramaphosa-meets-sam-altman-chief-executive-officer-openai",
      "s": "The Presidency (SA)",
+     "d": "Dec 11",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Nvidia stops selling GPUs to some regional cloud providers, supplying integrated systems instead to stop chips reaching China",
+     "u": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+     "s": "DCD",
+     "d": "Dec 11",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "EAC launches regional digital transformation and AI strategies backed by 28 million euros from the EU, Germany, France and Estonia",
+     "u": "https://techtrendske.co.ke/2026/12/11/eac-digital-transformation-ai-strategies-european-funding/",
+     "s": "TechTrendsKE",
      "d": "Dec 11",
      "dot": "dot-infra"
     },
