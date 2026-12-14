@@ -1,14 +1,24 @@
 {
- "generated_at": "2026-12-13",
- "count": 1096,
+ "generated_at": "2026-12-14",
+ "count": 1104,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1014,
-  "african_relevance_not_recorded": 396,
+  "source_review_outstanding": 1022,
+  "african_relevance_not_recorded": 400,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "Nigeria targets 95% student digital literacy by 2030, starting with 3,000 NDSTEP devices handed to Ondo students",
+   "url": "https://businessday.ng/education/article/fg-targets-95-student-digital-literacy-by-2030-in-bold-education-push/",
+   "pillar": "jobs",
+   "current_topic": "Devices and hardware",
+   "suggested_topic": "Devices and hardware",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "Kenya seeks more outsourcing contracts to create 63,000 jobs by 2030",
    "url": "https://www.capitalfm.co.ke/news/2026/12/kenya-seeks-more-outsourcing-contracts-to-create-63000-jobs-by-2030/",
@@ -2850,8 +2860,28 @@
    "source_checked": true
   },
   {
+   "headline": "Safaricom adds tokenised prepaid Wi-Fi and cheaper packages as Kenya's fixed fibre base rises 30% to 1.56 million connections",
+   "url": "https://techtrendske.co.ke/2026/12/14/safaricom-broadband-strategy/",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Daily price log for 13 December records 5 API price drops against 4 increases, led by a 49% output cut on Qwen3 VL 235B and a 29% rise for DeepSeek V4 Pro",
    "url": "https://infkey.com/changes/2026-12-13",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "OpenRouter's State of AI 2026 finds paid token prices fell 84%, from $0.88 to $0.14 per million, as caching and open-weight models spread",
+   "url": "https://cryptobriefing.com/openrouter-paid-token-prices-drop-84/",
    "pillar": "access",
    "current_topic": "Pricing and affordability",
    "suggested_topic": "Pricing and affordability",
@@ -2866,6 +2896,16 @@
    "current_topic": "Access and affordability",
    "suggested_topic": "Access and affordability",
    "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Audit of 29 models on 180 African service tasks finds unsafe Amharic, Yoruba and Kinyarwanda replies that passed automated checks, and only Gemini 4 Neon above 80% on its weakest channel",
+   "url": "https://ai4dev.ai/posts/no-ai-model-clears-every-test-for-african-services/",
+   "pillar": "access",
+   "current_topic": "Models and capability",
+   "suggested_topic": "Models and capability",
+   "country": "RWA",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
@@ -2907,6 +2947,16 @@
    "suggested_topic": "Access and affordability",
    "country": "",
    "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "25-year simulation finds AI growth widens the rich-poor income gap by at least 40% in half of scenarios, and that subsidising AI access returns 11 cents per dollar",
+   "url": "https://ai4dev.ai/posts/ai-growth-may-not-reach-the-developing-world/",
+   "pillar": "access",
+   "current_topic": "Access and affordability",
+   "suggested_topic": "Access and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
    "source_checked": false
   },
   {
@@ -6610,6 +6660,16 @@
    "source_checked": true
   },
   {
+   "headline": "Medusa lands its cable in Misrata with LITC, extending Libya's international connectivity and Mediterranean route resilience",
+   "url": "https://techafricanews.com/2026/12/14/medusa-submarine-cable-lands-libya-international-connectivity/",
+   "pillar": "infra",
+   "current_topic": "Connectivity and bandwidth",
+   "suggested_topic": "Connectivity and bandwidth",
+   "country": "LBY",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Google and South Africa's Presidency build Policy Compass to test policy claims against public data, and open a Soweto centre training 2,280 lecturers, students and residents in AI skills",
    "url": "https://iafrica.com/google-partners-with-sa-presidency-on-ai-policy-tool-opens-ai-skills-centre-in-soweto/",
    "pillar": "infra",
@@ -6687,6 +6747,26 @@
    "suggested_topic": "Infrastructure and compute",
    "country": "ZAF",
    "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Nvidia stops selling GPUs to some regional cloud providers, supplying integrated systems instead to stop chips reaching China",
+   "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+   "pillar": "infra",
+   "current_topic": "Devices and hardware",
+   "suggested_topic": "Devices and hardware",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "EAC launches regional digital transformation and AI strategies backed by 28 million euros from the EU, Germany, France and Estonia",
+   "url": "https://techtrendske.co.ke/2026/12/11/eac-digital-transformation-ai-strategies-european-funding/",
+   "pillar": "infra",
+   "current_topic": "Infrastructure and compute",
+   "suggested_topic": "Infrastructure and compute",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
    "source_checked": false
   },
   {
