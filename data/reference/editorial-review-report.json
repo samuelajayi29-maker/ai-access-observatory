@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-15",
- "count": 1109,
+ "generated_at": "2026-12-16",
+ "count": 1121,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1027,
-  "african_relevance_not_recorded": 402,
+  "source_review_outstanding": 1039,
+  "african_relevance_not_recorded": 405,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
@@ -37,6 +37,16 @@
    "suggested_topic": "Employment and outsourcing",
    "country": "NGA",
    "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "TechLabari profiles Nairobi's data labelling workforce: who annotates AI training data, what they earn and a typical day",
+   "url": "https://techlabari.com/inside-nairobis-ai-data-labeling-industry-who-the-workers-are-what-they-earn-and-what-a-typical-day-looks-like/",
+   "pillar": "jobs",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
    "source_checked": false
   },
   {
@@ -2880,8 +2890,48 @@
    "source_checked": true
   },
   {
+   "headline": "Daily price log for 16 December records 8 API price drops against 7 increases and 5 new models",
+   "url": "https://infkey.com/changes/2026-12-16",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Daily price log for 15 December records 6 API price drops against 5 increases and 2 new models, led by a 56% cut on Qwen3.8 27B and a 29% cut on DeepSeek V4.1 Flash 1017",
    "url": "https://infkey.com/changes/2026-12-15",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "AI boom is pricing smartphones further out of reach in Africa as the UN Internet Governance Forum opens in Nairobi",
+   "url": "https://iafrica.com/ai-boom-is-making-smartphones-less-affordable-in-africa-as-internet-governance-forum-meets-in-nairobi/",
+   "pillar": "access",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "UN internet talks open in Nairobi with more than half of sub-Saharan Africa still offline, device and data costs among the barriers",
+   "url": "https://www.rfi.fr/en/africa/20261215-un-internet-talks-open-in-kenya-with-most-africans-still-offline-nairobi",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Omdia sees DRAM prices falling 12% in 2028 and 30% in 2029 after a 322% rise in 2026, with the chip shortage peaking in 2027",
+   "url": "https://www.theglobeandmail.com/business/international-business/article-memory-chip-prices-expected-to-fall-from-2028-ai-supply-demand/",
    "pillar": "access",
    "current_topic": "Pricing and affordability",
    "suggested_topic": "Pricing and affordability",
@@ -2927,6 +2977,16 @@
    "suggested_topic": "Pricing and affordability",
    "country": "",
    "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Mistral and Morocco release Voxtral Mini 4B Realtime Arabic under Apache 2.0 to transcribe Darija live, including mid-conversation switches",
+   "url": "https://iafrica.com/mistral-and-morocco-release-open-source-ai-model-that-transcribes-darija-in-real-time/",
+   "pillar": "access",
+   "current_topic": "Access and affordability",
+   "suggested_topic": "Access and affordability",
+   "country": "MAR",
+   "flags": "source_review_outstanding",
    "source_checked": false
   },
   {
@@ -6710,12 +6770,72 @@
    "source_checked": false
   },
   {
+   "headline": "Kabogo and UN open IGF 2026 in Nairobi with a call for Africa to shape global AI rules, not just consume the technology",
+   "url": "https://capitalfm.africa/kenyaun-demand-bigger-african-role-in-shaping-global-ai-rules/",
+   "pillar": "infra",
+   "current_topic": "Infrastructure and compute",
+   "suggested_topic": "Infrastructure and compute",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Kenya's draft AI and emerging technologies policy would require consent and benefit-sharing when AI systems use community-held knowledge",
+   "url": "https://itweb.africa/article/kenya-puts-community-rights-into-ai/mYZRX79gBJwqOgA8",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Morocco's Dakhla green data centre campus advances with a 500MW target as ministers review demand and investment conditions",
+   "url": "https://afreeque.com/en/news/dakhla-studies-500-mw-data-centre-campus",
+   "pillar": "infra",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "MAR",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Africa runs 360-500MW of live data centre load, with full hyperscaler cloud regions in only two countries",
+   "url": "https://www.africanexponent.com/the-data-centres-and-cloud-market-in-africa-size-players-rules-and-outlook-in-2026/",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Medusa lands its cable in Misrata with LITC, extending Libya's international connectivity and Mediterranean route resilience",
    "url": "https://techafricanews.com/2026/12/14/medusa-submarine-cable-lands-libya-international-connectivity/",
    "pillar": "infra",
    "current_topic": "Connectivity and bandwidth",
    "suggested_topic": "Connectivity and bandwidth",
    "country": "LBY",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Algeria targets a Medusa cable landing by mid-2027, adding a 20Tbps-per-fibre-pair route to Europe from Algiers and Collo",
+   "url": "https://www.ecofinagency.com/news-digital/1412-61831-algeria-new-submarine-cable-to-open-additional-internet-route-to-europe-by-2027",
+   "pillar": "infra",
+   "current_topic": "Connectivity and bandwidth",
+   "suggested_topic": "Connectivity and bandwidth",
+   "country": "DZA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "AWS's Jyoti Ball says a second African cloud region needs harmonised regulation, with $1.5bn committed to 2029 on top of $819m spent",
+   "url": "https://www.itweb.co.za/article/what-it-will-take-to-scale-africas-cloud-adoption/lwrKxq3YpGK7mg1o",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "",
    "flags": "source_review_outstanding",
    "source_checked": false
   },

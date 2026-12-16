@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -23,6 +23,13 @@
      "t": "Nigeria's Federal Government and Google to distribute 100,000 Google Career Certificate scholarships through 3MTT Cohort 5, starting January 2027, with AI Essentials and prompting tracks",
      "u": "https://businessday.ng/technology/article/fg-google-roll-out-100000-free-tech-scholarships-for-nigerians-under-3mtt-cohort-5/",
      "s": "BusinessDay NG",
+     "d": "Dec 14",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "TechLabari profiles Nairobi's data labelling workforce: who annotates AI training data, what they earn and a typical day",
+     "u": "https://techlabari.com/inside-nairobis-ai-data-labeling-industry-who-the-workers-are-what-they-earn-and-what-a-typical-day-looks-like/",
+     "s": "TechLabari",
      "d": "Dec 14",
      "dot": "dot-jobs"
     },
@@ -2377,9 +2384,37 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "Daily price log for 16 December records 8 API price drops against 7 increases and 5 new models",
+     "u": "https://infkey.com/changes/2026-12-16",
+     "s": "InfKey",
+     "d": "Dec 16",
+     "dot": "dot-price"
+    },
+    {
      "t": "Daily price log for 15 December records 6 API price drops against 5 increases and 2 new models, led by a 56% cut on Qwen3.8 27B and a 29% cut on DeepSeek V4.1 Flash 1017",
      "u": "https://infkey.com/changes/2026-12-15",
      "s": "InfKey",
+     "d": "Dec 15",
+     "dot": "dot-price"
+    },
+    {
+     "t": "AI boom is pricing smartphones further out of reach in Africa as the UN Internet Governance Forum opens in Nairobi",
+     "u": "https://iafrica.com/ai-boom-is-making-smartphones-less-affordable-in-africa-as-internet-governance-forum-meets-in-nairobi/",
+     "s": "iAFRICA",
+     "d": "Dec 15",
+     "dot": "dot-access"
+    },
+    {
+     "t": "UN internet talks open in Nairobi with more than half of sub-Saharan Africa still offline, device and data costs among the barriers",
+     "u": "https://www.rfi.fr/en/africa/20261215-un-internet-talks-open-in-kenya-with-most-africans-still-offline-nairobi",
+     "s": "RFI",
+     "d": "Dec 15",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Omdia sees DRAM prices falling 12% in 2028 and 30% in 2029 after a 322% rise in 2026, with the chip shortage peaking in 2027",
+     "u": "https://www.theglobeandmail.com/business/international-business/article-memory-chip-prices-expected-to-fall-from-2028-ai-supply-demand/",
+     "s": "Reuters (Globe and Mail)",
      "d": "Dec 15",
      "dot": "dot-price"
     },
@@ -2410,6 +2445,13 @@
      "s": "arXiv",
      "d": "Dec 13",
      "dot": "dot-arxiv"
+    },
+    {
+     "t": "Mistral and Morocco release Voxtral Mini 4B Realtime Arabic under Apache 2.0 to transcribe Darija live, including mid-conversation switches",
+     "u": "https://iafrica.com/mistral-and-morocco-release-open-source-ai-model-that-transcribes-darija-in-real-time/",
+     "s": "iAFRICA",
+     "d": "Dec 13",
+     "dot": "dot-access"
     },
     {
      "t": "Nigerian businesses want AI video. The dollar keeps getting in the way",
@@ -5726,9 +5768,51 @@
      "dot": "dot-infra"
     },
     {
+     "t": "Kabogo and UN open IGF 2026 in Nairobi with a call for Africa to shape global AI rules, not just consume the technology",
+     "u": "https://capitalfm.africa/kenyaun-demand-bigger-african-role-in-shaping-global-ai-rules/",
+     "s": "Capital FM",
+     "d": "Dec 15",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Kenya's draft AI and emerging technologies policy would require consent and benefit-sharing when AI systems use community-held knowledge",
+     "u": "https://itweb.africa/article/kenya-puts-community-rights-into-ai/mYZRX79gBJwqOgA8",
+     "s": "ITWeb Africa",
+     "d": "Dec 15",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Morocco's Dakhla green data centre campus advances with a 500MW target as ministers review demand and investment conditions",
+     "u": "https://afreeque.com/en/news/dakhla-studies-500-mw-data-centre-campus",
+     "s": "AFREEQUE",
+     "d": "Dec 15",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Africa runs 360-500MW of live data centre load, with full hyperscaler cloud regions in only two countries",
+     "u": "https://www.africanexponent.com/the-data-centres-and-cloud-market-in-africa-size-players-rules-and-outlook-in-2026/",
+     "s": "African Exponent",
+     "d": "Dec 15",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Medusa lands its cable in Misrata with LITC, extending Libya's international connectivity and Mediterranean route resilience",
      "u": "https://techafricanews.com/2026/12/14/medusa-submarine-cable-lands-libya-international-connectivity/",
      "s": "TechAfrica News",
+     "d": "Dec 14",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Algeria targets a Medusa cable landing by mid-2027, adding a 20Tbps-per-fibre-pair route to Europe from Algiers and Collo",
+     "u": "https://www.ecofinagency.com/news-digital/1412-61831-algeria-new-submarine-cable-to-open-additional-internet-route-to-europe-by-2027",
+     "s": "Ecofin Agency",
+     "d": "Dec 14",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "AWS's Jyoti Ball says a second African cloud region needs harmonised regulation, with $1.5bn committed to 2029 on top of $819m spent",
+     "u": "https://www.itweb.co.za/article/what-it-will-take-to-scale-africas-cloud-adoption/lwrKxq3YpGK7mg1o",
+     "s": "ITWeb",
      "d": "Dec 14",
      "dot": "dot-infra"
     },
@@ -8927,7 +9011,7 @@
    ]
   }
  },
- "tracker_updated": "2026-12-15",
+ "tracker_updated": "2026-12-16",
  "backfill_updated": "2026-10-22",
  "scope": "Combined signal feed: tracker plus reviewed historical additions. Signals are not verified numerical observations."
 }
