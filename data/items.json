@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -10,6 +10,20 @@
      "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
      "s": "Deric Cheng, AI Frontiers",
      "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "World Employment Confederation Q3 report finds agency job postings up 5% worldwide year on year, with Africa and Asia leading growth",
+     "u": "https://www.staffingindustry.com/news/global-daily-news/staffing-agency-job-postings-rise-5-globally-africa-and-asia-lead-growth",
+     "s": "Staffing Industry Analysts",
+     "d": "Dec 16",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Morocco's Intelcia says AI is taking over routine tasks rather than jobs, as outsourcing employs 148,000 people and targets 270,000 by 2030",
+     "u": "https://www.africanews.com/2026/12/15/moroccan-outsourcing-giants-sees-ai-as-an-opportunity/",
+     "s": "Africanews",
+     "d": "Dec 15",
      "dot": "dot-jobs"
     },
     {
@@ -1915,11 +1929,46 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "Nigeria's NCC favours local smartphone assembly over tax cuts to bring down 5G handset prices, as 4G capacity runs tight",
+     "u": "https://nairametrics.com/2026/12/17/ncc-moves-to-lower-cost-of-5g-phones-in-nigeria-to-boost-adoption/",
+     "s": "Nairametrics",
+     "d": "Dec 17",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Daily price log for 17 December records 8 API price drops against 5 increases and 1 new model",
+     "u": "https://infkey.com/changes/2026-12-17",
+     "s": "InfKey",
+     "d": "Dec 17",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Google.org and the Gates Foundation put $6 million into testing small offline AI models on teachers' phones in Ghana, Kenya and South Africa",
+     "u": "https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082",
+     "s": "Devex",
+     "d": "Dec 17",
+     "dot": "dot-access"
+    },
+    {
      "t": "Daily price log for 16 December records 8 API price drops against 7 increases and 5 new models",
      "u": "https://infkey.com/changes/2026-12-16",
      "s": "InfKey",
      "d": "Dec 16",
      "dot": "dot-price"
+    },
+    {
+     "t": "Africa's smartphone shipments fall 40% to 13.7 million in Q3, with sub-$100 models down nearly 70% as memory costs and Kenya's 25% import duty bite",
+     "u": "https://cioafrica.co/kenya-hosts-internet-talks-while-still-taxing-the-phone/",
+     "s": "CIO Africa",
+     "d": "Dec 16",
+     "dot": "dot-access"
+    },
+    {
+     "t": "PlotWeaver's STORM ASR 2.0 claims 31% fewer word errors than Meta's MMS-1B across six Nigerian language groups, on a vendor-run benchmark of 22,921 recordings, at $0.003 a minute",
+     "u": "https://techeconomy.ng/african-speech-ai-startup-just-beat-meta-at-nigerian-languages",
+     "s": "Techeconomy",
+     "d": "Dec 16",
+     "dot": "dot-access"
     },
     {
      "t": "Daily price log for 15 December records 6 API price drops against 5 increases and 2 new models, led by a 56% cut on Qwen3.8 27B and a 29% cut on DeepSeek V4.1 Flash 1017",
@@ -4391,6 +4440,13 @@
    "label": "Infrastructure",
    "items": [
     {
+     "t": "Orange raises capacity on its Djoliba West African terrestrial fibre network sixfold, from 400 Gbit/s to 2.4 Tbit/s across eight countries, for subsea outage resilience",
+     "u": "https://newsroom.orange.com/orange-increases-the-capacity-of-its-terrestrial-djoliba-network-sixfold-to-strengthen-connectivity-in-west-africa/?lang=eng",
+     "s": "Orange",
+     "d": "Dec 16",
+     "dot": "dot-infra"
+    },
+    {
      "t": "TechCabal maps Africa's data centre buildout across South Africa, Nigeria, Kenya and Egypt against a specialised workforce it says is not being trained fast enough to run it",
      "u": "https://techcabal.com/2026/12/15/african-data-centres-talent-gap/",
      "s": "TechCabal",
@@ -4422,6 +4478,13 @@
      "t": "Africa runs 360-500MW of live data centre load, with full hyperscaler cloud regions in only two countries",
      "u": "https://www.africanexponent.com/the-data-centres-and-cloud-market-in-africa-size-players-rules-and-outlook-in-2026/",
      "s": "African Exponent",
+     "d": "Dec 15",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "UNDP's timbuktoo begins refurbishing the UNZA AI UniPod in Zambia, one of only three AI-focused University Innovation Pods in Africa",
+     "u": "https://www.undp.org/zambia/news/timbuktoo-brings-one-africas-three-ai-unipods-zambia",
+     "s": "UNDP",
      "d": "Dec 15",
      "dot": "dot-infra"
     },
