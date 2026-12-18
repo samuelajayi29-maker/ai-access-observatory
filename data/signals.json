@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -16,6 +16,13 @@
      "t": "Morocco's Intelcia says AI is taking over routine tasks rather than jobs, as outsourcing employs 148,000 people and targets 270,000 by 2030",
      "u": "https://www.africanews.com/2026/12/15/moroccan-outsourcing-giants-sees-ai-as-an-opportunity/",
      "s": "Africanews",
+     "d": "Dec 15",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Alliance Media audit of 1,657 English-language LinkedIn marketing job ads across 22 African markets finds 15.6% require AI skills and 17.9% require or prefer them, rising to 52.2% of SEO roles against 8.8% for brand managers and 7.5% for communications",
+     "u": "https://www.financialcontent.com/article/marketersmedia-2026-12-15-156-258-of-1657-of-sampled-marketing-job-ads-require-or-expect-ai-skills",
+     "s": "FinancialContent (Alliance Media)",
      "d": "Dec 15",
      "dot": "dot-jobs"
     },
@@ -2398,6 +2405,13 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "Daily price log for 18 December records 8 API price drops against 13 increases and 3 new models, led by a 67% cut on Inkling 2 Mini, 58% on Beam 1.0 and 50% on Gemma 4 26B A4B",
+     "u": "https://infkey.com/changes/2026-12-18",
+     "s": "infkey",
+     "d": "Dec 18",
+     "dot": "dot-price"
+    },
+    {
      "t": "Nigeria's NCC favours local smartphone assembly over tax cuts to bring down 5G handset prices, as 4G capacity runs tight",
      "u": "https://nairametrics.com/2026/12/17/ncc-moves-to-lower-cost-of-5g-phones-in-nigeria-to-boost-adoption/",
      "s": "Nairametrics",
@@ -2415,6 +2429,13 @@
      "t": "Google.org and the Gates Foundation put $6 million into testing small offline AI models on teachers' phones in Ghana, Kenya and South Africa",
      "u": "https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082",
      "s": "Devex",
+     "d": "Dec 17",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Nigerian phone dealers say the NCC told them to collect ₦3,750 per IMEI on high-end handsets and ₦600+ on low-end ones, up to ₦11,250 for a three-IMEI phone, as the commission denies imposing the charge and says talks with dealers continue",
+     "u": "https://technext24.com/news/ncc-denies-imposing-imei-tax-new-phone-buyers/",
+     "s": "Technext",
      "d": "Dec 17",
      "dot": "dot-access"
     },
@@ -2466,6 +2487,13 @@
      "s": "Reuters (Globe and Mail)",
      "d": "Dec 15",
      "dot": "dot-price"
+    },
+    {
+     "t": "South Africa's ICASA pushes the start of data rollover and bundle transfer rules back six months to July 2027, pending MTN and Vodacom's review application against regulation 8A",
+     "u": "https://www.itweb.co.za/article/icasa-defers-start-of-data-bundle-rules/G98YdMLGeo67X2PD",
+     "s": "ITWeb",
+     "d": "Dec 15",
+     "dot": "dot-access"
     },
     {
      "t": "Safaricom adds tokenised prepaid Wi-Fi and cheaper packages as Kenya's fixed fibre base rises 30% to 1.56 million connections",
@@ -5810,6 +5838,20 @@
    "label": "Infrastructure",
    "items": [
     {
+     "t": "Safaricom Ethiopia partners with Wingu Africa to sell locally hosted cloud services in Ethiopia, pairing its connectivity and market reach with Wingu's data centre capacity",
+     "u": "https://techafricanews.com/2026/12/17/safaricom-ethiopia-wingu-africa-expand-local-cloud-services/",
+     "s": "TechAfrica News",
+     "d": "Dec 17",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Africa-Taiwan Semiconductor Initiatives signs an MoU with National Taipei University of Technology for chip skills transfer, with a semiconductor programme planned at Babcock University and a proposed AI city in Epe, Lagos",
+     "u": "https://techeconomy.ng/africa-taiwan-semiconductor-skills-transfer-deal",
+     "s": "Techeconomy",
+     "d": "Dec 17",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Orange raises capacity on its Djoliba West African terrestrial fibre network sixfold, from 400 Gbit/s to 2.4 Tbit/s across eight countries, for subsea outage resilience",
      "u": "https://newsroom.orange.com/orange-increases-the-capacity-of-its-terrestrial-djoliba-network-sixfold-to-strengthen-connectivity-in-west-africa/?lang=eng",
      "s": "Orange",
@@ -9074,7 +9116,7 @@
    ]
   }
  },
- "tracker_updated": "2026-12-17",
+ "tracker_updated": "2026-12-18",
  "backfill_updated": "2026-10-22",
  "scope": "Combined signal feed: tracker plus reviewed historical additions. Signals are not verified numerical observations."
 }

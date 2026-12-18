@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17",
- "count": 1130,
+ "generated_at": "2026-12-18",
+ "count": 1136,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1048,
-  "african_relevance_not_recorded": 406,
+  "source_review_outstanding": 1054,
+  "african_relevance_not_recorded": 407,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
@@ -26,6 +26,16 @@
    "current_topic": "Employment and outsourcing",
    "suggested_topic": "Employment and outsourcing",
    "country": "MAR",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Alliance Media audit of 1,657 English-language LinkedIn marketing job ads across 22 African markets finds 15.6% require AI skills and 17.9% require or prefer them, rising to 52.2% of SEO roles against 8.8% for brand managers and 7.5% for communications",
+   "url": "https://www.financialcontent.com/article/marketersmedia-2026-12-15-156-258-of-1657-of-sampled-marketing-job-ads-require-or-expect-ai-skills",
+   "pillar": "jobs",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
@@ -2910,6 +2920,16 @@
    "source_checked": true
   },
   {
+   "headline": "Daily price log for 18 December records 8 API price drops against 13 increases and 3 new models, led by a 67% cut on Inkling 2 Mini, 58% on Beam 1.0 and 50% on Gemma 4 26B A4B",
+   "url": "https://infkey.com/changes/2026-12-18",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Nigeria's NCC favours local smartphone assembly over tax cuts to bring down 5G handset prices, as 4G capacity runs tight",
    "url": "https://nairametrics.com/2026/12/17/ncc-moves-to-lower-cost-of-5g-phones-in-nigeria-to-boost-adoption/",
    "pillar": "access",
@@ -2936,6 +2956,16 @@
    "current_topic": "Devices and hardware",
    "suggested_topic": "Devices and hardware",
    "country": "GHA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Nigerian phone dealers say the NCC told them to collect ₦3,750 per IMEI on high-end handsets and ₦600+ on low-end ones, up to ₦11,250 for a three-IMEI phone, as the commission denies imposing the charge and says talks with dealers continue",
+   "url": "https://technext24.com/news/ncc-denies-imposing-imei-tax-new-phone-buyers/",
+   "pillar": "access",
+   "current_topic": "Devices and hardware",
+   "suggested_topic": "Devices and hardware",
+   "country": "NGA",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
@@ -3007,6 +3037,16 @@
    "suggested_topic": "Pricing and affordability",
    "country": "",
    "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "South Africa's ICASA pushes the start of data rollover and bundle transfer rules back six months to July 2027, pending MTN and Vodacom's review application against regulation 8A",
+   "url": "https://www.itweb.co.za/article/icasa-defers-start-of-data-bundle-rules/G98YdMLGeo67X2PD",
+   "pillar": "access",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
    "source_checked": false
   },
   {
@@ -6828,6 +6868,26 @@
    "country": "TUN",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Safaricom Ethiopia partners with Wingu Africa to sell locally hosted cloud services in Ethiopia, pairing its connectivity and market reach with Wingu's data centre capacity",
+   "url": "https://techafricanews.com/2026/12/17/safaricom-ethiopia-wingu-africa-expand-local-cloud-services/",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "ETH",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Africa-Taiwan Semiconductor Initiatives signs an MoU with National Taipei University of Technology for chip skills transfer, with a semiconductor programme planned at Babcock University and a proposed AI city in Epe, Lagos",
+   "url": "https://techeconomy.ng/africa-taiwan-semiconductor-skills-transfer-deal",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "Orange raises capacity on its Djoliba West African terrestrial fibre network sixfold, from 400 Gbit/s to 2.4 Tbit/s across eight countries, for subsea outage resilience",
