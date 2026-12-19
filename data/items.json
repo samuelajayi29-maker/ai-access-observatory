@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -10,6 +10,13 @@
      "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
      "s": "Deric Cheng, AI Frontiers",
      "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Madagascar launches MANAMPY, free digital and AI training with 2,000 computers, Starlink kits and Pix certification, after a national survey found 41% had never had formal digital training",
+     "u": "https://www.ecofinagency.com/news-services/1712-61969-madagascar-offers-free-digital-skills-training-and-certification-to-help-young-people-find-jobs",
+     "s": "Ecofin Agency",
+     "d": "Dec 17",
      "dot": "dot-jobs"
     },
     {
@@ -1935,6 +1942,13 @@
   "access": {
    "label": "Access & Pricing",
    "items": [
+    {
+     "t": "Daily price log for 19 December records 12 API price drops against 8 increases and 7 new models",
+     "u": "https://infkey.com/changes/2026-12-19",
+     "s": "InfKey",
+     "d": "Dec 19",
+     "dot": "dot-price"
+    },
     {
      "t": "Daily price log for 18 December records 8 API price drops against 13 increases and 3 new models, led by a 67% cut on Inkling 2 Mini, 58% on Beam 1.0 and 50% on Gemma 4 26B A4B",
      "u": "https://infkey.com/changes/2026-12-18",
@@ -4467,6 +4481,27 @@
   "infra": {
    "label": "Infrastructure",
    "items": [
+    {
+     "t": "Kasi Cloud's $250m, 100MW Lagos campus enters phased commissioning with 5.2-5.4MW live in its first hall, backed by NSIA, and first customers due in January 2027",
+     "u": "https://technext24.com/reviews/kasi-cloud-100mw-lagos-data-centre/",
+     "s": "Technext",
+     "d": "Dec 18",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Census counts 669 African data centre facilities in 54 countries, 477 operational: African owners hold 73% of facilities but 40% of running capacity, US owners 7% of facilities and 40% of capacity",
+     "u": "https://data-landscapers.io/2026/12/18/data-centres-update/",
+     "s": "Data Landscapers",
+     "d": "Dec 18",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Gabon puts a draft national AI strategy for 2026-2030 to validation in Libreville, alongside a 2026-2030 roadmap and a draft AI framework law, with the digital economy ministry and UNDP",
+     "u": "https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-soumise-a-validation/",
+     "s": "Agence Gabonaise de Presse",
+     "d": "Dec 18",
+     "dot": "dot-infra"
+    },
     {
      "t": "Safaricom Ethiopia partners with Wingu Africa to sell locally hosted cloud services in Ethiopia, pairing its connectivity and market reach with Wingu's data centre capacity",
      "u": "https://techafricanews.com/2026/12/17/safaricom-ethiopia-wingu-africa-expand-local-cloud-services/",
