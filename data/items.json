@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -10,6 +10,27 @@
      "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
      "s": "Deric Cheng, AI Frontiers",
      "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Microsoft's Nairobi engineers mark their last days on LinkedIn two months after the Africa Development Centre wind-down",
+     "u": "https://tech-ish.com/2026/12/20/microsoft-nairobi-engineers-last-days/",
+     "s": "Techish",
+     "d": "Dec 20",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "UK grant puts Africa's Telecommunications Union to work on standards for AI-delivered digital skills training at scale in Kenya",
+     "u": "https://iafrica.com/uk-funds-african-telecoms-union-to-set-standards-for-ai-delivered-digital-skills-training-in-kenya/",
+     "s": "iAfrica",
+     "d": "Dec 20",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Young people fear AI is taking their jobs, and entry-level hiring data from the US, France and South Korea suggests they are right",
+     "u": "https://www.news24.com/business/economy/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-20261219/",
+     "s": "News24 (Reuters)",
+     "d": "Dec 19",
      "dot": "dot-jobs"
     },
     {
@@ -1943,6 +1964,13 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "Daily price log for 20 December records 2 API price drops against 3 increases and 2 new models",
+     "u": "https://infkey.com/changes/2026-12-20",
+     "s": "InfKey",
+     "d": "Dec 20",
+     "dot": "dot-price"
+    },
+    {
      "t": "Daily price log for 19 December records 12 API price drops against 8 increases and 7 new models",
      "u": "https://infkey.com/changes/2026-12-19",
      "s": "InfKey",
@@ -1953,6 +1981,13 @@
      "t": "Daily price log for 18 December records 8 API price drops against 13 increases and 3 new models, led by a 67% cut on Inkling 2 Mini, 58% on Beam 1.0 and 50% on Gemma 4 26B A4B",
      "u": "https://infkey.com/changes/2026-12-18",
      "s": "infkey",
+     "d": "Dec 18",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Google launches Gemini Helium at $1.50 per million input tokens, priced 25% below comparable OpenAI and Anthropic models",
+     "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "s": "Google",
      "d": "Dec 18",
      "dot": "dot-price"
     },
@@ -4481,6 +4516,27 @@
   "infra": {
    "label": "Infrastructure",
    "items": [
+    {
+     "t": "Kenya takes four AI asks, skills, computing power, standards and public services, to China-led WAICO's first council meeting",
+     "u": "https://iafrica.com/kenya-takes-four-ai-requests-to-china-led-waicos-first-council-meeting/",
+     "s": "iAfrica",
+     "d": "Dec 20",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Ghana begins live test of its 5G network, with full deployment targeted for early 2027",
+     "u": "https://technext24.com/news/ghana-begins-live-test-of-5g-network/",
+     "s": "Technext",
+     "d": "Dec 20",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Nairobi has spoken on AI, but nobody is bound to listen as the first permanent UN internet forum closes with a review due in 2027",
+     "u": "https://cioafrica.co/nairobi-has-spoken-on-ai-nobody-is-bound-to-listen/",
+     "s": "CIO Africa",
+     "d": "Dec 19",
+     "dot": "dot-infra"
+    },
     {
      "t": "Kasi Cloud's $250m, 100MW Lagos campus enters phased commissioning with 5.2-5.4MW live in its first hall, backed by NSIA, and first customers due in January 2027",
      "u": "https://technext24.com/reviews/kasi-cloud-100mw-lagos-data-centre/",
