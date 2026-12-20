@@ -1,14 +1,44 @@
 {
- "generated_at": "2026-12-19",
- "count": 1141,
+ "generated_at": "2026-12-20",
+ "count": 1149,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1059,
-  "african_relevance_not_recorded": 409,
+  "source_review_outstanding": 1067,
+  "african_relevance_not_recorded": 413,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "Microsoft's Nairobi engineers mark their last days on LinkedIn two months after the Africa Development Centre wind-down",
+   "url": "https://tech-ish.com/2026/12/20/microsoft-nairobi-engineers-last-days/",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "UK grant puts Africa's Telecommunications Union to work on standards for AI-delivered digital skills training at scale in Kenya",
+   "url": "https://iafrica.com/uk-funds-african-telecoms-union-to-set-standards-for-ai-delivered-digital-skills-training-in-kenya/",
+   "pillar": "jobs",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Young people fear AI is taking their jobs, and entry-level hiring data from the US, France and South Korea suggests they are right",
+   "url": "https://www.news24.com/business/economy/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-20261219/",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "Madagascar launches MANAMPY, free digital and AI training with 2,000 computers, Starlink kits and Pix certification, after a national survey found 41% had never had formal digital training",
    "url": "https://www.ecofinagency.com/news-services/1712-61969-madagascar-offers-free-digital-skills-training-and-certification-to-help-young-people-find-jobs",
@@ -2930,6 +2960,16 @@
    "source_checked": true
   },
   {
+   "headline": "Daily price log for 20 December records 2 API price drops against 3 increases and 2 new models",
+   "url": "https://infkey.com/changes/2026-12-20",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Daily price log for 19 December records 12 API price drops against 8 increases and 7 new models",
    "url": "https://infkey.com/changes/2026-12-19",
    "pillar": "access",
@@ -2942,6 +2982,16 @@
   {
    "headline": "Daily price log for 18 December records 8 API price drops against 13 increases and 3 new models, led by a 67% cut on Inkling 2 Mini, 58% on Beam 1.0 and 50% on Gemma 4 26B A4B",
    "url": "https://infkey.com/changes/2026-12-18",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Google launches Gemini Helium at $1.50 per million input tokens, priced 25% below comparable OpenAI and Anthropic models",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
    "pillar": "access",
    "current_topic": "Pricing and affordability",
    "suggested_topic": "Pricing and affordability",
@@ -6888,6 +6938,36 @@
    "country": "TUN",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Kenya takes four AI asks, skills, computing power, standards and public services, to China-led WAICO's first council meeting",
+   "url": "https://iafrica.com/kenya-takes-four-ai-requests-to-china-led-waicos-first-council-meeting/",
+   "pillar": "infra",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Ghana begins live test of its 5G network, with full deployment targeted for early 2027",
+   "url": "https://technext24.com/news/ghana-begins-live-test-of-5g-network/",
+   "pillar": "infra",
+   "current_topic": "Connectivity and bandwidth",
+   "suggested_topic": "Connectivity and bandwidth",
+   "country": "GHA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Nairobi has spoken on AI, but nobody is bound to listen as the first permanent UN internet forum closes with a review due in 2027",
+   "url": "https://cioafrica.co/nairobi-has-spoken-on-ai-nobody-is-bound-to-listen/",
+   "pillar": "infra",
+   "current_topic": "Infrastructure and compute",
+   "suggested_topic": "Infrastructure and compute",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "Kasi Cloud's $250m, 100MW Lagos campus enters phased commissioning with 5.2-5.4MW live in its first hall, backed by NSIA, and first customers due in January 2027",
