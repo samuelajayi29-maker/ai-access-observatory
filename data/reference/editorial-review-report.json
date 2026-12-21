@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20",
- "count": 1149,
+ "generated_at": "2026-12-21",
+ "count": 1157,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1067,
-  "african_relevance_not_recorded": 413,
+  "source_review_outstanding": 1075,
+  "african_relevance_not_recorded": 417,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
@@ -30,6 +30,16 @@
    "source_checked": false
   },
   {
+   "headline": "CBN deputy governor Lamido Yuguda says AI and cybersecurity risk are raising demand for new skills and continuous learning across financial services, as the FITC sets up AI, Technology and Future of Work academies",
+   "url": "https://nairametrics.com/2026/12/20/cbn-says-ai-cyber-security-risks-are-raising-demand-for-new-skills-in-financial-sector/",
+   "pillar": "jobs",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Young people fear AI is taking their jobs, and entry-level hiring data from the US, France and South Korea suggests they are right",
    "url": "https://www.news24.com/business/economy/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-20261219/",
    "pillar": "jobs",
@@ -37,6 +47,16 @@
    "suggested_topic": "Employment and outsourcing",
    "country": "",
    "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Central Bank of Kenya CEO survey finds 56.5% of firms use AI but only 6.4% have it embedded across most functions, 12.9% are still piloting, a fifth have no plans to adopt within 12 months and 80.8% spend under 10% of business expenditure, with staff AI skills named a leading barrier",
+   "url": "https://www.the-star.co.ke/news/2026-12-19-cbk-report-only-6-of-kenyan-firms-have-fully-integrated-ai",
+   "pillar": "jobs",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
    "source_checked": false
   },
   {
@@ -2960,6 +2980,26 @@
    "source_checked": true
   },
   {
+   "headline": "NCC says more than nine million devices have been onboarded to its verification database at no cost, disowning phone dealers who told buyers the regulator had imposed a ₦3,750 per-IMEI levy",
+   "url": "https://businessday.ng/technology/article/ncc-onboards-nine-million-phones-free-disowns-vendors-over-viral-n3750-imei-levy/",
+   "pillar": "access",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Daily price log for 21 December records 6 API price drops against 8 increases and 1 new model",
+   "url": "https://infkey.com/changes/2026-12-21",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Daily price log for 20 December records 2 API price drops against 3 increases and 2 new models",
    "url": "https://infkey.com/changes/2026-12-20",
    "pillar": "access",
@@ -2977,6 +3017,16 @@
    "suggested_topic": "Pricing and affordability",
    "country": "",
    "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Starlink adds 1,064 subscriptions in Kenya to reach 28,680, about 1.0% of the country's 2,999,438 fixed internet connections, as wired broadband rises 6.1% to 1,889,467",
+   "url": "https://techtrendske.co.ke/2026/12/19/starlink-subscriptions-in-kenya-q1-fy-2026-2027/",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
    "source_checked": false
   },
   {
@@ -3035,6 +3085,16 @@
    "pillar": "access",
    "current_topic": "Devices and hardware",
    "suggested_topic": "Devices and hardware",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Opera's State of the Mobile Web Africa 2026 finds 67% of connected users in Nigeria, Kenya and South Africa use AI daily against 54% in the US, but data costs, power cuts and device prices limit how far adoption spreads",
+   "url": "https://weetracker.com/2026/12/17/africa-ai-adoption-data-costs-old-phones/",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
    "country": "NGA",
    "flags": "source_review_outstanding",
    "source_checked": false
@@ -6970,6 +7030,16 @@
    "source_checked": false
   },
   {
+   "headline": "Kenya's utilised international internet bandwidth rises 10.2% to 21,417 Gbps while available capacity grows 4.2% to 30,162 Gbps, lifting utilisation to about 71% as undersea cable capacity is added",
+   "url": "https://techtrendske.co.ke/2026/12/19/kenya-international-internet-bandwidth-q1-fy-2026-2027/",
+   "pillar": "infra",
+   "current_topic": "Connectivity and bandwidth",
+   "suggested_topic": "Connectivity and bandwidth",
+   "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Kasi Cloud's $250m, 100MW Lagos campus enters phased commissioning with 5.2-5.4MW live in its first hall, backed by NSIA, and first customers due in January 2027",
    "url": "https://technext24.com/reviews/kasi-cloud-100mw-lagos-data-centre/",
    "pillar": "infra",
@@ -6997,6 +7067,16 @@
    "suggested_topic": "Policy and regulation",
    "country": "GAB",
    "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Nvidia begins laying out terms for leasing Vera Rubin compute systems to regional cloud providers outside the US, taking the first $5 per hour of customer revenue with providers charging up to $8, after it stopped selling GPUs to them",
+   "url": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/",
+   "pillar": "infra",
+   "current_topic": "Devices and hardware",
+   "suggested_topic": "Devices and hardware",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
    "source_checked": false
   },
   {

@@ -1931,7 +1931,7 @@
   },
   {
    "version": "v2026.11",
-   "compiled": "2026-12-20",
+   "compiled": "2026-12-21",
    "base_url": "https://inferenceafrica.com",
    "schema_version": "2026.10.3",
    "licence": "CC BY 4.0. Credit reads: InferenceAfrica",
@@ -1951,11 +1951,11 @@
      "bytes": 1541
     },
     "access.html": {
-     "sha256": "d757eac58930e4129dd0e59fb12c01ab011955fedb0a3022760d3b193ea91c28",
+     "sha256": "ba5982194e2a484d8d8963f859f3113b330744d5375631b5a51b5055fd5111d7",
      "bytes": 4131
     },
     "analysis.html": {
-     "sha256": "f3c78adc0d0b5b33b88be7ec4d5a72e92bd7cbf69e15d1ad553f8fe47c13c9d7",
+     "sha256": "feff39fc583c88908dcd994a5bb5320ce51636416f6e872455442e10835aa976",
      "bytes": 4137
     },
     "apple-touch-icon.png": {
@@ -1967,11 +1967,11 @@
      "bytes": 6922
     },
     "charts/access-affordability.png": {
-     "sha256": "435743a7b31dc31be0a9d3c36b3b02e78fa23512e1e0e6554bb2fd1f1b5fa2f5",
-     "bytes": 405084
+     "sha256": "0d1862ea3f17e96b3de1193b20019b444a3f3a8b282a28dc32f9afdcffba934d",
+     "bytes": 404827
     },
     "charts/access-affordability.svg": {
-     "sha256": "f950be6124192809c960bc3295d3b4a857023e7903bd7d58ed6ba8a7b5c8c299",
+     "sha256": "c1d832c15d43ac2fbdd0ef23e4f8d13e84a28357d1513d75f3c415fdaea10d56",
      "bytes": 50524
     },
     "charts/access-capability-vs-cost.csv": {
@@ -1979,11 +1979,11 @@
      "bytes": 380
     },
     "charts/access-capability-vs-cost.png": {
-     "sha256": "c23c48c9e67f5794017f349d66e453c27a7a6da069a81218408c2bba85e00aa9",
-     "bytes": 435459
+     "sha256": "28bcec3aec4761ae1d48fca450fb758e2ea74f68896051ae70b93ef17a710bcc",
+     "bytes": 435182
     },
     "charts/access-capability-vs-cost.svg": {
-     "sha256": "c8555bea60ba6961a1f586402f9ec1d7b4aaeb27799e23ae97a789090a8523ad",
+     "sha256": "df0177b8635b51484295621e1a215a84705153b38d50fd056007b3ee963f6193",
      "bytes": 15934
     },
     "charts/access-device-prices.csv": {
@@ -1991,11 +1991,11 @@
      "bytes": 572
     },
     "charts/access-device-prices.png": {
-     "sha256": "3d5a4c93c53b97d8349184b9da45b602a32a27bfb39044583ee577110e23e25d",
-     "bytes": 326553
+     "sha256": "9c068af9bacfc347f8beb55994ddc8885da0e0b561645bb0eb138270a62c3e65",
+     "bytes": 326340
     },
     "charts/access-device-prices.svg": {
-     "sha256": "a9767eeeb2bc64a4cced586225330a43f80148c5b148d1a55c03c8a7cb0bde2f",
+     "sha256": "019adf16ed3e53e57efe81b308ab56c807501b2812a53d3e7c4f5b7fc6f9f821",
      "bytes": 8778
     },
     "charts/access-fx-decomposition.csv": {
@@ -2003,11 +2003,11 @@
      "bytes": 1155
     },
     "charts/access-fx-decomposition.png": {
-     "sha256": "f201afd76e18ee277f034e1b6c2bfc2afd0e0c9467933a00913bca0a7be7fb6d",
-     "bytes": 243835
+     "sha256": "d6e6df63f9d3089f805ca4135ebe761e01b688467a1f2b5ee4c188aef24cdebe",
+     "bytes": 243618
     },
     "charts/access-fx-decomposition.svg": {
-     "sha256": "8637a787cc9859b48964e5739061f988ec9ac8d2ebadbcdd0db43e8367cf2913",
+     "sha256": "7b0e433dc21092b9e130948fef5e5fbb0d913569a02055bb5e76a868d6a46e6c",
      "bytes": 7061
     },
     "charts/access-shipments.csv": {
@@ -2015,11 +2015,11 @@
      "bytes": 539
     },
     "charts/access-shipments.png": {
-     "sha256": "2297cef6a0cea9451fcb00c750b88d7fc2da2e149020612d795e4cc78f1a3863",
-     "bytes": 317074
+     "sha256": "a70eec6d6f3f3d0b65e9ec46b7b138476503fff487d38577cf2e8935499cd083",
+     "bytes": 316885
     },
     "charts/access-shipments.svg": {
-     "sha256": "9ce59a0724988af57c9bd72d1e04c17b7b6f2ab9b374c291400c9df10343e992",
+     "sha256": "c6fcfb7609cc086f90692e05eef7ee4d5410dbd0df3a0269264a65bc8bd352a6",
      "bytes": 8597
     },
     "charts/access-subscription-share.csv": {
@@ -2027,11 +2027,11 @@
      "bytes": 15150
     },
     "charts/access-subscription-share.png": {
-     "sha256": "e0231860bb13daa9c99fb7fd716095f0500c13b72df77880847e147638dff607",
-     "bytes": 353975
+     "sha256": "f40e83a5ff85f7a024c57a22d90317b5dffcf4913aa5fe9f5cff56ba344291f1",
+     "bytes": 353750
     },
     "charts/access-subscription-share.svg": {
-     "sha256": "8ce039b6e84ecffa390024190ecfea284faecf559751e162490bd3aeaf092b3f",
+     "sha256": "3ce7f0a2da6a44d204339621c006bbcb4344542ab222ec989909a365b7bf90d7",
      "bytes": 37668
     },
     "charts/countries/ago.csv": {
@@ -2039,7 +2039,7 @@
      "bytes": 5036
     },
     "charts/countries/ago.svg": {
-     "sha256": "dd716aa13f2cf822df8c7e57b884936f783855cdd38e569b3216124d33bc5835",
+     "sha256": "222822f016c4d073952da94ea13456259da229012464ed5d22549a3c8e30139e",
      "bytes": 7604
     },
     "charts/countries/bdi.csv": {
@@ -2047,7 +2047,7 @@
      "bytes": 4724
     },
     "charts/countries/bdi.svg": {
-     "sha256": "af894e698eee3fa8f073d6de235d01ee2eb12a74973a86ef496dcf7539fc4f7c",
+     "sha256": "ec6e62a95b748e786d74232dd77a034a8b2d1ffda9f736a4a9131040adfa2820",
      "bytes": 7602
     },
     "charts/countries/ben.csv": {
@@ -2055,7 +2055,7 @@
      "bytes": 4746
     },
     "charts/countries/ben.svg": {
-     "sha256": "e94687817b6dbe039fed50b1b8b32bfccbbe837597d5df1526d19a95994b6e77",
+     "sha256": "c162c1d24703a3bfccd36186297ba803c4df3697fc983c2591f8e34ae48f3f44",
      "bytes": 7596
     },
     "charts/countries/bfa.csv": {
@@ -2063,7 +2063,7 @@
      "bytes": 4790
     },
     "charts/countries/bfa.svg": {
-     "sha256": "a02d4687744ef063497f785aa83686c295dbcbe4e456b5fab3fba196a77a9547",
+     "sha256": "68064036b8dc96e76236b44f4c6fd423d33e6601ccc843d901cf89e71ae85c85",
      "bytes": 7624
     },
     "charts/countries/bwa.csv": {
@@ -2071,7 +2071,7 @@
      "bytes": 4504
     },
     "charts/countries/bwa.svg": {
-     "sha256": "62ee786573490c2ecd0a99bf74e971531b2378ab1a1a1809cead3b59459a71f5",
+     "sha256": "b09e1c696a0aa79e40796510354769a3f088ab1781e26ca9e960d858b65b4615",
      "bytes": 7644
     },
     "charts/countries/caf.csv": {
@@ -2079,7 +2079,7 @@
      "bytes": 4164
     },
     "charts/countries/caf.svg": {
-     "sha256": "489daf78f5a2d34914e7ff82fe61367ef134735f0fc9cdcf1de94aa502a6650f",
+     "sha256": "15cbc169bb92d35b1ea98e1d1e41b8e16319990989dbe8a90022e8c06e663eaa",
      "bytes": 7734
     },
     "charts/countries/civ.csv": {
@@ -2087,7 +2087,7 @@
      "bytes": 5057
     },
     "charts/countries/civ.svg": {
-     "sha256": "688e141ecbabd9b89f4a3c237213b19754f6195ee4ef0e590e0cafc6c1cc7759",
+     "sha256": "a189e40ae6808e59930e660296231ad59e3dfdb6ed1067b7b494a06fa0941b41",
      "bytes": 7643
     },
     "charts/countries/cmr.csv": {
@@ -2095,7 +2095,7 @@
      "bytes": 4606
     },
     "charts/countries/cmr.svg": {
-     "sha256": "49e5b288c10dd2551b2f44363115d28d9b4132f7693712e7cfe7ed0c9d9ba3ca",
+     "sha256": "ba46daadbf8a3c41895f6f47b1298728aeac8cbb80ef9d3bd0f241646a1d2319",
      "bytes": 7634
     },
     "charts/countries/cod.csv": {
@@ -2103,7 +2103,7 @@
      "bytes": 4769
     },
     "charts/countries/cod.svg": {
-     "sha256": "bfc27b82fa8348daea0a466ff14cb189fd07383f8d1d17dd0cc6d1013ff5ea2a",
+     "sha256": "c5e8af2c99f31c8174596b15e56bb310932ffa60d1693822aab7b981533972dd",
      "bytes": 7759
     },
     "charts/countries/cog.csv": {
@@ -2111,7 +2111,7 @@
      "bytes": 4539
     },
     "charts/countries/cog.svg": {
-     "sha256": "061204ad2116dfaeb6190da5dad6506f8018f03806c8cb02c49326a8c2712871",
+     "sha256": "feaefdf0899178e904075bf4fc528ef650fb863b630199c60f37370ade090759",
      "bytes": 7685
     },
     "charts/countries/com.csv": {
@@ -2119,7 +2119,7 @@
      "bytes": 3890
     },
     "charts/countries/com.svg": {
-     "sha256": "6e8017e29e8234612cf1f5fd6ace305baa961e17939e60eafece2c43b13f674c",
+     "sha256": "a28431cdebe594b18f5d05dba3a60a768aff6797d8ce7754b05ae222dd986867",
      "bytes": 7679
     },
     "charts/countries/cpv.csv": {
@@ -2127,7 +2127,7 @@
      "bytes": 4184
     },
     "charts/countries/cpv.svg": {
-     "sha256": "b1144e789e1e6be27fcbefca9d7fcf0cc1eb8926f1212e03cfd1505d9a81fd3e",
+     "sha256": "07e75e4c8daffcb89e1113cd5d2877939ca47737067edcec7a2b127b727ea09b",
      "bytes": 7665
     },
     "charts/countries/dji.csv": {
@@ -2135,7 +2135,7 @@
      "bytes": 3935
     },
     "charts/countries/dji.svg": {
-     "sha256": "0af6cb6e0c3f96e652901fb1269fcda1bc27595c6647de870d94a0329ba3ad92",
+     "sha256": "9fe3e77cb72f4b34dfdb5736e83c91a1a0cf5be2b492a1a05bbe95ce92538ba9",
      "bytes": 7684
     },
     "charts/countries/dza.csv": {
@@ -2143,7 +2143,7 @@
      "bytes": 4806
     },
     "charts/countries/dza.svg": {
-     "sha256": "4cd69c12a79c90445bb753f6467f2ac4bd2e3adf4f0e1da0242258478d538bf1",
+     "sha256": "a8d57101e10faf507791d2a9b92dcd4c0974fd72b8a2f988fb1855dbc8ee2277",
      "bytes": 7632
     },
     "charts/countries/egy.csv": {
@@ -2151,7 +2151,7 @@
      "bytes": 5739
     },
     "charts/countries/egy.svg": {
-     "sha256": "2c1ccd6e21873a56573e66d716ff5f7e544e847a3c369ca2ebb05ddc2d2d321d",
+     "sha256": "393d52c7aaea68e3a9903d0d178307a6b10f8a6bf834049f25d421c4c3416c9a",
      "bytes": 7599
     },
     "charts/countries/eri.csv": {
@@ -2159,7 +2159,7 @@
      "bytes": 3852
     },
     "charts/countries/eri.svg": {
-     "sha256": "63d78762204fb0e7dd6515675e4e61f0f9c85660b11716a194f6bd574d70a984",
+     "sha256": "5606f486b8c700fa23cf92c44432942d94eef31195d79e734508c619d19388c0",
      "bytes": 7666
     },
     "charts/countries/eth.csv": {
@@ -2167,7 +2167,7 @@
      "bytes": 5101
     },
     "charts/countries/eth.svg": {
-     "sha256": "01747172ec6e588a5c8cfd1b25a95ccde9784d1764c47536ac653ff84de2a998",
+     "sha256": "58f1fd8c4ced0cbd6d311b83775b989073c8fd9e5bad1a381dfe3ba9a3421607",
      "bytes": 7609
     },
     "charts/countries/gab.csv": {
@@ -2175,7 +2175,7 @@
      "bytes": 4210
     },
     "charts/countries/gab.svg": {
-     "sha256": "daf9ffaa4e549aa6b15398a43b03c927fc66c3c4ca1a01225315ea039f637c97",
+     "sha256": "5fa9e8921bee69f2dbe915b1c75a478eb017cfb5030ec7ce4c0fc68019e7aee0",
      "bytes": 7660
     },
     "charts/countries/gha.csv": {
@@ -2183,7 +2183,7 @@
      "bytes": 5034
     },
     "charts/countries/gha.svg": {
-     "sha256": "f468700283edfdc99b6ed969edc60865c19340fff8a72e4682d9c84d0e7f1498",
+     "sha256": "15e41b23c0ec2682a620a80a7decc0092b74b6c9e99ca899e8e4315485b1d20a",
      "bytes": 7598
     },
     "charts/countries/gin.csv": {
@@ -2191,7 +2191,7 @@
      "bytes": 4682
     },
     "charts/countries/gin.svg": {
-     "sha256": "69968739096def31d8c10311305aebf7e16183579e3e9767fea171101a9663d1",
+     "sha256": "b14e562277fadc7bbe6b3e871eff63555b9facdc993767454020bf84c88f0939",
      "bytes": 7602
     },
     "charts/countries/gmb.csv": {
@@ -2199,7 +2199,7 @@
      "bytes": 4414
     },
     "charts/countries/gmb.svg": {
-     "sha256": "bbcdf904e02c5d529894a16d16d57fcb5345713601865951a6a10ce493669fc0",
+     "sha256": "58525892702378a1f0f5f949a9db1288eb635a89aad3f6ffd3c605ee5b0e760a",
      "bytes": 7636
     },
     "charts/countries/gnb.csv": {
@@ -2207,7 +2207,7 @@
      "bytes": 4394
     },
     "charts/countries/gnb.svg": {
-     "sha256": "eab4692e70063d2ec4114c0c3041811c6d96807a741bbbf15bd278831bedbd0d",
+     "sha256": "f7395861868339bd2f05f10c6f2b11e6c3cc495505103d27d5eaed19c403a22b",
      "bytes": 7666
     },
     "charts/countries/gnq.csv": {
@@ -2215,7 +2215,7 @@
      "bytes": 3644
     },
     "charts/countries/gnq.svg": {
-     "sha256": "c869fcf41fe6d4ebff8689bf15259b51410de5c69457e4481ce7b29ba1720b68",
+     "sha256": "b29c7f73c27398351e85aeeaa7713f8b2c9a891179c801e96eb00451fa2aaefd",
      "bytes": 7721
     },
     "charts/countries/ken.csv": {
@@ -2223,7 +2223,7 @@
      "bytes": 5275
     },
     "charts/countries/ken.svg": {
-     "sha256": "f25edaecfad6d222910e3a1e76a789f552f5d58ee5e193924ff1cd8fe70628c2",
+     "sha256": "395aaa0bc9eccb9b33c055f360c2a5a55d74d9e4c4f094f1e6b148061482e419",
      "bytes": 7595
     },
     "charts/countries/lbr.csv": {
@@ -2231,7 +2231,7 @@
      "bytes": 4274
     },
     "charts/countries/lbr.svg": {
-     "sha256": "1bc1cb9b51f1fa75a85ad1b94b942f7d72448d708d08b1fb0d85fe79449129a8",
+     "sha256": "908ba12e9170803d74fffeb87d15ee272bb83a8d99881efb3ecbcd71f50d5ab2",
      "bytes": 7664
     },
     "charts/countries/lby.csv": {
@@ -2239,7 +2239,7 @@
      "bytes": 4608
     },
     "charts/countries/lby.svg": {
-     "sha256": "ef72151f1e03a5ded0eed478ebcc6fba83126b9a3a9e25ea8ad26af9e55e3824",
+     "sha256": "2eb014c1e7302c44afc8507d0890c04facb0cf83a72f9979d9a82b881a872959",
      "bytes": 7622
     },
     "charts/countries/lso.csv": {
@@ -2247,7 +2247,7 @@
      "bytes": 4458
     },
     "charts/countries/lso.svg": {
-     "sha256": "7bd314055c4dd32468e2ddc7f97516d00d124772a950b1f52d36d973aeeb363e",
+     "sha256": "fe16d20992cdc8576cfdd6ebb894f68ff59c2d1741242edeceb6d2e39628c354",
      "bytes": 7638
     },
     "charts/countries/mar.csv": {
@@ -2255,7 +2255,7 @@
      "bytes": 5158
     },
     "charts/countries/mar.svg": {
-     "sha256": "0ed42bddfa7c1a3745a3462a7e8c03a85614ba875057a3bdac9698d46a94d116",
+     "sha256": "47a6b5d71f54e0e98d6789210ea882e938f57484ae226321ca5dc755a252166e",
      "bytes": 7630
     },
     "charts/countries/mdg.csv": {
@@ -2263,7 +2263,7 @@
      "bytes": 4748
     },
     "charts/countries/mdg.svg": {
-     "sha256": "14ac79d203a5ad5860f62b3e11f4958405fdb583d6cd9393235ef68e8520c63a",
+     "sha256": "ce03c11009989f154c3e33a06f32ec347cea30f74af611c4a848a025e092a70f",
      "bytes": 7618
     },
     "charts/countries/mli.csv": {
@@ -2271,7 +2271,7 @@
      "bytes": 4680
     },
     "charts/countries/mli.svg": {
-     "sha256": "ebe713f332c5a32ebf1f4f743946dd01612440df63c6d89d51e351eef8ed25a5",
+     "sha256": "5989525e65b802048c0e2f86acc09f757fe762d6567dddfe3e73c556d42deb3e",
      "bytes": 7590
     },
     "charts/countries/moz.csv": {
@@ -2279,7 +2279,7 @@
      "bytes": 4837
     },
     "charts/countries/moz.svg": {
-     "sha256": "3bb7269014245e70d3330a35e9c19cec898c43c7f59d05a5728773561dcdd130",
+     "sha256": "51143220519acec787ed200b88dbf99bdbc06bce1862b9feeec539bd8eb194ac",
      "bytes": 7619
     },
     "charts/countries/mrt.csv": {
@@ -2287,7 +2287,7 @@
      "bytes": 4121
     },
     "charts/countries/mrt.svg": {
-     "sha256": "6e5822e302605ea33e3e6e7b0fd025ab1ac9d551a20e13ef0c7e4a17c11471b2",
+     "sha256": "72c6795700c1a3e44d9371217dac3e976b6f4b03079d72b5427b6689d5106451",
      "bytes": 7679
     },
     "charts/countries/mus.csv": {
@@ -2295,7 +2295,7 @@
      "bytes": 4384
     },
     "charts/countries/mus.svg": {
-     "sha256": "d07da20bbba6537c78c2f818e91cc9102761bc79784a039b64f541478b046efc",
+     "sha256": "51f6a84314685086a79002bb21261c78284f608db0c41d052c783656b921a78b",
      "bytes": 7663
     },
     "charts/countries/mwi.csv": {
@@ -2303,7 +2303,7 @@
      "bytes": 4748
     },
     "charts/countries/mwi.svg": {
-     "sha256": "6070316fdfa118fef0d475ab2387fccdeac1f6e15cc1d57b614cff323f9a79d3",
+     "sha256": "157d872d2fe1466643bfc194305118b92a8bbf0467cb9c95d68637489d45f3d0",
      "bytes": 7602
     },
     "charts/countries/nam.csv": {
@@ -2311,7 +2311,7 @@
      "bytes": 4230
     },
     "charts/countries/nam.svg": {
-     "sha256": "43586a66137144be1b877c4c1f4cee124f35df41a61a117a1237801917532ad4",
+     "sha256": "930a5d3d4867e93c2af324aaa2a7a2e14fb9e5901f36bd6800e5a07a6c9414aa",
      "bytes": 7666
     },
     "charts/countries/ner.csv": {
@@ -2319,7 +2319,7 @@
      "bytes": 4681
     },
     "charts/countries/ner.svg": {
-     "sha256": "84b6572ada8fcfa3f5303c83cfc0556e8d3b98a8023cbd1fad19f7597d565e43",
+     "sha256": "2039562de87240aef0c89954d38f4012dcba3e26e004bdfd62b08b4643220978",
      "bytes": 7597
     },
     "charts/countries/nga.csv": {
@@ -2327,7 +2327,7 @@
      "bytes": 5313
     },
     "charts/countries/nga.svg": {
-     "sha256": "8800c9df9253bf8a6b87b27792eb6ba1d226c3e8d274f9aac9aaa8fe93c151ae",
+     "sha256": "3fa20d6b8b9a726cf795f2d2ad23929f05ab7f3225fb98ed5329886168c1ec85",
      "bytes": 7633
     },
     "charts/countries/rwa.csv": {
@@ -2335,7 +2335,7 @@
      "bytes": 4767
     },
     "charts/countries/rwa.svg": {
-     "sha256": "c8ec8003e807f78f949aa6399ee33ff602cb9b45724672e6b40a51cb2692cd74",
+     "sha256": "6c40f3bec6b52bc69211fea0cb9db5a754a7e27def0df044687fa022b719885b",
      "bytes": 7599
     },
     "charts/countries/sdn.csv": {
@@ -2343,7 +2343,7 @@
      "bytes": 4789
     },
     "charts/countries/sdn.svg": {
-     "sha256": "25db397c39edc70848595d4a35383637101831b8f4554aa7e62ec100e8874033",
+     "sha256": "52c493e16c49102ac0fbf16d1104133d7f6e9c799955673f37f27bf54200be4e",
      "bytes": 7593
     },
     "charts/countries/sen.csv": {
@@ -2351,7 +2351,7 @@
      "bytes": 4631
     },
     "charts/countries/sen.svg": {
-     "sha256": "f6004c1413a477a220b20a75e64cead798f1d25ea22287f95ab29e479cbe10ec",
+     "sha256": "828bf445788dc0d6406d7632b0d3201fa481c6e3bd9cccd83694c8bb6f337877",
      "bytes": 7633
     },
     "charts/countries/sle.csv": {
@@ -2359,7 +2359,7 @@
      "bytes": 4770
     },
     "charts/countries/sle.svg": {
-     "sha256": "14ffc3e5107cd606ba32f6a38155311d31caec9bbf8b235131c290eb0c8f9459",
+     "sha256": "c6fb48e8951797c3c282a8141c5efc6aecde3a9da1921228f96ada20f12db4d5",
      "bytes": 7626
     },
     "charts/countries/som.csv": {
@@ -2367,7 +2367,7 @@
      "bytes": 4724
     },
     "charts/countries/som.svg": {
-     "sha256": "02781a1fb83506e076ac14c1a2d6ff521cfd1b09647f6c423d8744f9cc86ab28",
+     "sha256": "250ac80552dab48f4f7b77b28ce67a6dccc18bd66894baa8831fcbf2eb23e8c3",
      "bytes": 7600
     },
     "charts/countries/ssd.csv": {
@@ -2375,7 +2375,7 @@
      "bytes": 4428
     },
     "charts/countries/ssd.svg": {
-     "sha256": "441d8c28ac0eb5d233d3b571e16e3f4ced808178eb3ab0938126019de8376359",
+     "sha256": "9252985159ae23a141bcbb2a395222a6145ab7b1546f79b95ff2ca5641589ab9",
      "bytes": 7642
     },
     "charts/countries/stp.csv": {
@@ -2383,7 +2383,7 @@
      "bytes": 4141
     },
     "charts/countries/stp.svg": {
-     "sha256": "196a39dfd3e2fbda658b1ba57ddc8bd4088e40a2da57dfee606ec47996206807",
+     "sha256": "56aafb7cc045adef4c98fffecd6e3e0d7be45ca08f1e50235671a64fc84f78ad",
      "bytes": 7716
     },
     "charts/countries/swz.csv": {
@@ -2391,7 +2391,7 @@
      "bytes": 4164
     },
     "charts/countries/swz.svg": {
-     "sha256": "82644c7307c079135f201c24b89f8d3eb25dd677d4daffcd0001f166a2910fcd",
+     "sha256": "45c7edee17576d885d2ae05a0fc09c05a410786d74ce1e44015add499fa629aa",
      "bytes": 7659
     },
     "charts/countries/syc.csv": {
@@ -2399,7 +2399,7 @@
      "bytes": 3890
     },
     "charts/countries/syc.svg": {
-     "sha256": "849ad8823c31cb271b8f81fae6955f6a6d33b4ba0a9f6ade3d226b65206c9187",
+     "sha256": "c794329ca87a7e9272d72214f7a5e41009729f048761d9c949aaee981f3622f8",
      "bytes": 7691
     },
     "charts/countries/tcd.csv": {
@@ -2407,7 +2407,7 @@
      "bytes": 4385
     },
     "charts/countries/tcd.svg": {
-     "sha256": "3d48cec5343a8ae30ce5f6f3f37548b1e0223a9583981ddd546eed698e66fd34",
+     "sha256": "354c9f5b3ab989f76a8a706fe437627b55cbe3eb49130ebed4745c5b08e71853",
      "bytes": 7617
     },
     "charts/countries/tgo.csv": {
@@ -2415,7 +2415,7 @@
      "bytes": 4638
     },
     "charts/countries/tgo.svg": {
-     "sha256": "2519e8ade053a54302e23cbacd6ba1febc8400fa9171fe774371f0013ea839de",
+     "sha256": "602670a926cf673f28f8f905ad2263ebded2f8deb8c3d9b6c800444e2735f64b",
      "bytes": 7594
     },
     "charts/countries/tun.csv": {
@@ -2423,7 +2423,7 @@
      "bytes": 4881
     },
     "charts/countries/tun.svg": {
-     "sha256": "86032ce9bc4664f373a7bb7a81f727fad5b7bf1fe808f90e8878b7b399a062ce",
+     "sha256": "47c13d5833c4e30ed52a4a6f93430b421c9c3947009e8ba545430241b770f5d8",
      "bytes": 7607
     },
     "charts/countries/tza.csv": {
@@ -2431,7 +2431,7 @@
      "bytes": 5057
     },
     "charts/countries/tza.svg": {
-     "sha256": "320e857b0e8479353f81f4f52d522d34e16d819f453abb5cb43e00f5b8f0d3ec",
+     "sha256": "1861cf85e7d4b62eb5d1d38b8043838248234c717b1c00e9af1d220805f11b7b",
      "bytes": 7609
     },
     "charts/countries/uga.csv": {
@@ -2439,7 +2439,7 @@
      "bytes": 4947
     },
     "charts/countries/uga.svg": {
-     "sha256": "40eb777d94d7cdc75328caa133afc5d686296809bf18dbe87f4a550cf8d70f6a",
+     "sha256": "1445f983ad0b757ae2de736aa5de322df1267176d2c6fa41765dbf57eb6979bf",
      "bytes": 7601
     },
     "charts/countries/zaf.csv": {
@@ -2447,7 +2447,7 @@
      "bytes": 5775
     },
     "charts/countries/zaf.svg": {
-     "sha256": "bba9aa68099f362a5e38c8af9cacbf7da92da273a16700a6d17911b9667c96d0",
+     "sha256": "dda5a36ab32caee96b6d309b8ed6f08a63d3dfcacbf05343f800875469902f51",
      "bytes": 7651
     },
     "charts/countries/zmb.csv": {
@@ -2455,7 +2455,7 @@
      "bytes": 4792
     },
     "charts/countries/zmb.svg": {
-     "sha256": "669987c5395f6c3551d91ecd9c8f8fe4ae8b956d3deb1d23f948d6709ee6a28a",
+     "sha256": "b81d1be7128f0d2a57e5411883d1c7f002818eede39b67e30bd7550dad875df7",
      "bytes": 7602
     },
     "charts/countries/zwe.csv": {
@@ -2463,7 +2463,7 @@
      "bytes": 4633
     },
     "charts/countries/zwe.svg": {
-     "sha256": "31fac49d2a4887e1e7547d80d53a16f7fa9fdbe895f14f28d55cbffffd539312",
+     "sha256": "b3cc955039c4dbbbe19c2d575d7385eb20feaa82dc645d011eb1920907165c8e",
      "bytes": 7611
     },
     "charts/infra-capacity-by-status.csv": {
@@ -2471,11 +2471,11 @@
      "bytes": 174
     },
     "charts/infra-capacity-by-status.png": {
-     "sha256": "ec17b15bcc0d9e5f7a1a95dab97f39d54fb0ee7629cf1e2dcbb00e076c8a1074",
-     "bytes": 218096
+     "sha256": "816b306103065dd3b9c0f35b0d0fb5797306e905051e0924110681efe0a7902e",
+     "bytes": 217888
     },
     "charts/infra-capacity-by-status.svg": {
-     "sha256": "6134167dfed9275b6a367660ac14a3b50529e208c290d8f5471ed0135d1295d8",
+     "sha256": "ceefaf998dbf259a7a77b770386ac60bd9c4854b83e12ab6a961bb11ec5c1ea7",
      "bytes": 5486
     },
     "charts/infra-capital-by-country.csv": {
@@ -2483,11 +2483,11 @@
      "bytes": 238
     },
     "charts/infra-capital-by-country.png": {
-     "sha256": "ec56f9ab7f3e53eee9d9009bd79a26b5ca9893bb0237ef4dd82d82a19fdc4637",
-     "bytes": 183096
+     "sha256": "e5da25001d783fb0dba875fb46ba564eadc271b92d30efd479e7dd456de0159e",
+     "bytes": 182889
     },
     "charts/infra-capital-by-country.svg": {
-     "sha256": "63c7532b0d7aa3697d1fb3f6f9a2aea2c75830522b08600eb689586e58b44a46",
+     "sha256": "76d6d3b25c432803fe9b114a31a74a6978f52d35dfb2bb56f7e3a824145e8bc6",
      "bytes": 7215
     },
     "charts/jobs-atlas-exposure.csv": {
@@ -2495,11 +2495,11 @@
      "bytes": 841
     },
     "charts/jobs-atlas-exposure.png": {
-     "sha256": "d48c2665178be674d3409d99f4c2d23718666da3432b82fcd61ca9cb24effc18",
-     "bytes": 537388
+     "sha256": "06f6fad4c4732da0f771003957c74f1335cc51257532e609d8c193e175e53bbc",
+     "bytes": 537177
     },
     "charts/jobs-atlas-exposure.svg": {
-     "sha256": "0f4fab8c2912cc07f4c4f8d38233b655db37a55eb49e4f6694d2600a8e50b95e",
+     "sha256": "545911de3def6b724755b9944aa36cbc3f565ab33e63b29e7057cc388b4246e3",
      "bytes": 34345
     },
     "charts/jobs-exposure.csv": {
@@ -2507,243 +2507,243 @@
      "bytes": 618
     },
     "charts/jobs-exposure.png": {
-     "sha256": "d1c9c748642fbd6fd987a09bfa4fcda4d9cc157bff0c3ecf90c22c01a9890e5e",
-     "bytes": 512105
+     "sha256": "99cd41a97f26a07f1fb405d24431013d4f8cd97005f7010c5bbb944195ac3d6c",
+     "bytes": 511879
     },
     "charts/jobs-exposure.svg": {
-     "sha256": "0a0699356c38cffb692340e26d17ef22d37c9da0ec2482e3028be3d9c0907782",
+     "sha256": "507af121bfe30304b19d83f20de451689c3d0403bc2460d0e8962a9dad69ff99",
      "bytes": 31529
     },
     "charts/record-activity.csv": {
-     "sha256": "7278bd66099d4876544c622ba344cf4dada75ecde37b7429b366b4c751d1267e",
+     "sha256": "38c5c090eef739a1d2e8ab343b821e0d6888bacb60c900931eb4e5bef3391200",
      "bytes": 138
     },
     "charts/record-activity.png": {
-     "sha256": "ef571b0aa0465f1e70ffeaa65a763bb3350252ce27d5d1bb559332ad41264392",
-     "bytes": 190119
+     "sha256": "8b538ef5eb4c58d4d66fd20a5b4c02db757f19b1c620d36122f5e1f8eece3fd6",
+     "bytes": 189750
     },
     "charts/record-activity.svg": {
-     "sha256": "1fccb947b92e347815f10694cf5e09c896aed9ed235d5fb375973028022b9baf",
+     "sha256": "abe8bd9442284d6f38ef7c9637e8a9f841657b0e381192d1ed15d0b660509f61",
      "bytes": 10366
     },
     "countries.html": {
-     "sha256": "46fa6ca4137c75329a9a095bab19bb156d8f6624922a25e97fa0c4e7c180c444",
+     "sha256": "e9360fd7252f15613ef864dfcef09b3e1bd1ba14c4731e3ab4a49ca28eeb6c69",
      "bytes": 4146
     },
     "country-algeria.html": {
-     "sha256": "03243d25762253dd0860906f3827bae70dedf08279ca24575ddda1a60044e255",
+     "sha256": "c2831bbb326f78e4a09b389f33b104afce3f83790a81fe68b016f6fa719ca6a1",
      "bytes": 4155
     },
     "country-angola.html": {
-     "sha256": "fd6df82674ce96b469801d9305f9500318101c8885c0c1a8d910a0e7ead4fc61",
+     "sha256": "244efbbb23014d6f44787b9eee877a7ec3bff925238b7f3adc16aa5a173d6bc6",
      "bytes": 4151
     },
     "country-benin.html": {
-     "sha256": "687dff6ffac65845342f6c89e73c1e0a16ba0f167de5fa5fdbf0e6a5c3f97f5f",
+     "sha256": "b31f007f35848b4f1fee5ed80fdcf4e628ec1363f3401bbbad1d1d182ceb5f91",
      "bytes": 4147
     },
     "country-botswana.html": {
-     "sha256": "0bc495b3366ea65b3652ac9bb8eb7762f05cf3554aebe512a372aa42b338a104",
+     "sha256": "8d7b7acef6ce399680f53ef0ed7676557d72d0eefe139e681c13a98214442f6d",
      "bytes": 4159
     },
     "country-burkina-faso.html": {
-     "sha256": "a39d9958b154346bf88a2c0dc89cf956c0e0ddf4867db8b17d40de23fa843966",
+     "sha256": "c5357cbd660937a020738529e3a70052ae6ad2e4bc5df81f0657a0c89f5f529c",
      "bytes": 4175
     },
     "country-burundi.html": {
-     "sha256": "cc3ed227f6c41cf64222b5f300da8aac233296a885928f028d440e17f7c63022",
+     "sha256": "6ac555958718202ebb916783c855759f2e8236473001ceb59dc1a46047f4b277",
      "bytes": 4155
     },
     "country-cabo-verde.html": {
-     "sha256": "d8e6850f556ffc26c8c410a66c24123db22f34c78683f03fc6956901faf6634b",
+     "sha256": "09a39e2e7261e1918a6f620302b0f87351f81f6604db5dfa1fb94ed67c6c6576",
      "bytes": 4167
     },
     "country-cameroon.html": {
-     "sha256": "f9e51111f8a85116140c30eba142b4ff1f9b5d9cbb5d71898e1cc6bad4f6d5b5",
+     "sha256": "769d01265bef7f026b236009120e3cfc02b56ddee381a746381a9dfa25190523",
      "bytes": 4159
     },
     "country-central-african-republic.html": {
-     "sha256": "8eebb9121275b9f3675279e8e1e7caf9c73d6eca73dd1e66007986054714d29c",
+     "sha256": "622d66fc0dd099b82ad3b8324385410cbe1202aaa495498e4763e2bc3245594b",
      "bytes": 4223
     },
     "country-chad.html": {
-     "sha256": "1e256af3777cc6811e66dd34aee0cd7fba1a44bb90b1495c23a4e439f7621315",
+     "sha256": "e51d9ab63fa65c6163563039b2b7a87301060855a3adaf93295cc2ede15d27ce",
      "bytes": 4143
     },
     "country-comoros.html": {
-     "sha256": "154de38030c71546561a770d54ec3b126a324e0bc5e106b7e731c7d0b5afd106",
+     "sha256": "8a84d87571e1e3fea4ced95c91fcaaa7267b3b384a28c949eaeab57a94b6da25",
      "bytes": 4155
     },
     "country-cote-d-ivoire.html": {
-     "sha256": "bea856e37ac80811b04be6d1d5960e31d451d4d54341218465a68f4edf7625e7",
+     "sha256": "dd6c77949ac31c3a7e77432d17a5d26e5ca2712725af4df267957c3cbd421612",
      "bytes": 4191
     },
     "country-djibouti.html": {
-     "sha256": "e86f757ce8cf7b6467f83ed821ffe522c8f6d638d503a682a003daae23f078bb",
+     "sha256": "8acaf4fccc82fe5923ba7283e002a9462038ee9266db02512750dd99df918a54",
      "bytes": 4159
     },
     "country-dr-congo.html": {
-     "sha256": "1839d56c3fa13959f76a6fc72bca3fb524f713744e56c98f9ce068dab15ae20a",
+     "sha256": "6e15c96ad90a5bfbabdaba89f00370d553d8e770a73ca4b5c7b2b3a16e426be6",
      "bytes": 4207
     },
     "country-egypt.html": {
-     "sha256": "f058422dc76034ffe1791a80285e21b60f336c4dda86932c5f291fe941bf414a",
+     "sha256": "2efb26ef6ceaa2cbfcbe24bc217ff8f7acd289ace740e3d9a9916e9bc17fdda0",
      "bytes": 4147
     },
     "country-equatorial-guinea.html": {
-     "sha256": "aa0f47803566e51062938a22509743017eeda2494611725c562a1a24ad017dbf",
+     "sha256": "a030d34572cb097fa9f8d94c0b902d94df67cf027322c44495f93584571aca76",
      "bytes": 4195
     },
     "country-eritrea.html": {
-     "sha256": "843ae854cdf57c60185e7c3fdfa5a7404753948d1c6933a21eec2052740ae7de",
+     "sha256": "6b274988125284ccafcca4a1202afa659916d1b7599b0c464f0badcedd71eef1",
      "bytes": 4155
     },
     "country-eswatini.html": {
-     "sha256": "b8da886b154d4d5410b74f890e9d9d308b8021a6eb027792e5ca2032ac08515e",
+     "sha256": "44447cb65ab2f851c2b76308857ae92b6abff4f1dbc9ef52e32320a805a7b938",
      "bytes": 4159
     },
     "country-ethiopia.html": {
-     "sha256": "3c93535518c1e19fad64dff907d624adf21d0111e71e6bd0c78f7e14d018546c",
+     "sha256": "593931820a3e415563fad8b9bfbad79a77327541ccce81bb79839ed56f7693a5",
      "bytes": 4159
     },
     "country-gabon.html": {
-     "sha256": "78299a55451760d3ff0a212140eba0e226ffb3827be9a8a5ab4cbb7883f9b541",
+     "sha256": "c4ba59f04625005a3ee927da5db9b22e8e3741c139f38803d6dffadeb0544d6e",
      "bytes": 4147
     },
     "country-gambia.html": {
-     "sha256": "64ad7c8ec21c6d84eec98de54ec6748494d6f5633bdf527283d9abf8e638e130",
+     "sha256": "67618271b8fc182b00d1cad24d8006c4488d738b78a91b8dd1bc4224ee3786c4",
      "bytes": 4151
     },
     "country-ghana.html": {
-     "sha256": "b55d362c65c55fac4158402f71dc3daa10cde618caba5cc3d037126ad85ae0b5",
+     "sha256": "221188613487fa69c4d309988af4d7d3132e917c1beee4af4fdec846cf14fc6b",
      "bytes": 4147
     },
     "country-guinea-bissau.html": {
-     "sha256": "40f5965741160180d3078f64aa535c805d6fd909699cc462134b1b7af28dc7ba",
+     "sha256": "acc9bea9bcbcedb7911e5b9ca4a89df3de450a41bef85bb71c13a5703f4447e1",
      "bytes": 4179
     },
     "country-guinea.html": {
-     "sha256": "dce57fccd16b4a867f998056df09a77ebb9bad3ce0b1224abb6105daeb4dd32f",
+     "sha256": "14c42f49321c248cfb8c9e73ff66443a0124399736d5698e596552318758f899",
      "bytes": 4151
     },
     "country-kenya.html": {
-     "sha256": "7cf6176e94321c5fff1856db0854d67e16843463c1655b03904dc4a639200d53",
+     "sha256": "a2fe8c6c32e3941856501d1ab6d6937fb6fb206d07e8f1246fcd81e2fd20b563",
      "bytes": 4147
     },
     "country-lesotho.html": {
-     "sha256": "9711c7b86aeeef62e114792c3f36c05f6ab3e7d0d4415fade8816f7ac24ed88a",
+     "sha256": "114e47c58ce37c24cb3bbc0ae1ba7fd3c30a3224517a8b4ba6ad91ffe707b014",
      "bytes": 4155
     },
     "country-liberia.html": {
-     "sha256": "93f6248c84d6a9a1ddc90fe23798c695ace24b8dd7b0d6aaf7af4deea3927b98",
+     "sha256": "95c4f1fd0d358d17941813a597581efa0bd9581aedfd116ef2fe812b99998b7f",
      "bytes": 4155
     },
     "country-libya.html": {
-     "sha256": "afa4b7ac6a8ea3f28c8bd9ad2d2fe931c0153f69ef772c215218474687558386",
+     "sha256": "b986a3785bfa971a23d3686c737a50087002b5218e309cd64da4f48425690efd",
      "bytes": 4147
     },
     "country-madagascar.html": {
-     "sha256": "4f75021cfa068bc1e55188350403450009e9d706bfb98a8e84524a79412183b8",
+     "sha256": "ec5aea3943c80e06e7ca191f46b352ece390fc43418067e9e19d043679343623",
      "bytes": 4167
     },
     "country-malawi.html": {
-     "sha256": "b81745c3d3050c981626c5fcc3658217efc1bc18acc2b5c145322689aa31d590",
+     "sha256": "c4beb1cde5f4d4286a755b4404b838484e24b2d860c6c6df427120fe8d6a5931",
      "bytes": 4151
     },
     "country-mali.html": {
-     "sha256": "8972b98c1537859ffb5eec7a864027fa27e829145ba7a361335a50cf5db0936a",
+     "sha256": "874138f932ad7b549e211a844e2e08243210f9512dbb989b5b3e5131f5525596",
      "bytes": 4143
     },
     "country-mauritania.html": {
-     "sha256": "b1e868b4d19fca0e2ff39dad392141d80af4bbcb062a7274dea411ff9a372931",
+     "sha256": "ac9ea232f006519d926b6c14d9b19eb4b554bb1e695c6a2d1f313f7cc5c22ccd",
      "bytes": 4167
     },
     "country-mauritius.html": {
-     "sha256": "d57dfa7144ea3e5849e5c872996a913e84b99b0db0ac88854bb2b76add020106",
+     "sha256": "ffa9410c4bf3c2c7a7ff550e432cfc2ee0b923a7fe61b54e9eda05ab61dbbc9b",
      "bytes": 4163
     },
     "country-morocco.html": {
-     "sha256": "8df969061bcfa83b1daf2b0a9ff6d019c61198da251001751507091f9d158b7b",
+     "sha256": "f205d36e5b7307b10c8c9bf70de30af12d5585a10d2eca6073ebe1ac527f9fd3",
      "bytes": 4155
     },
     "country-mozambique.html": {
-     "sha256": "6cf5797e25e286a4cf818cdf25bc81b85de4c6f3d99f140499a034c036278d89",
+     "sha256": "94a1a9c7474d04fc3f06bec14eddb54d906e7a392843491f24bea62ce2be4acf",
      "bytes": 4167
     },
     "country-namibia.html": {
-     "sha256": "bd0d78c0973c81bb81c87eb0ed703e08d941d1492c6fc189cfcb88b46b6a1862",
+     "sha256": "09bed4945ecfe1848b4baaafe1b87dd5ba280762a48e73de6541e3656012a58e",
      "bytes": 4155
     },
     "country-niger.html": {
-     "sha256": "c2d590e9baf5908366545ff9b0c54613e5e90de249bb4ebd099eeb26b09ca12f",
+     "sha256": "a2028533bd59b36424d48206c501fd0ab938aa4bd012a1abd28079bdbfc1e7c3",
      "bytes": 4147
     },
     "country-nigeria.html": {
-     "sha256": "690bed6fc9304441643888d45984b0658cbe0b49ccbf6adcf8a4c8ad629e82ab",
+     "sha256": "a1902b096fabfe1c6fc673ea4d402d9505dac2486a18b6e1551e1eadff0ac479",
      "bytes": 4155
     },
     "country-republic-of-the-congo.html": {
-     "sha256": "0fcf0a75ac0816987729cf83c32b56d86760205eea600d4d40a707755c54d0ce",
+     "sha256": "c2322fab99e9607212c010226f7fed2085f32147c1e86c762f256807235871b7",
      "bytes": 4211
     },
     "country-rwanda.html": {
-     "sha256": "0080b800d3c024593dc050aef75000ac8c428abf12530e0288594050f887a2e2",
+     "sha256": "80dfdefd195d02692bbd27f715c0890f9057e4e420841e8f0bbcf79b3c7d3365",
      "bytes": 4151
     },
     "country-sao-tome-and-principe.html": {
-     "sha256": "112bfedc655907dc1e70ba717d4965ac9c8c6f611a9999b5d62e935eb0f1a0c7",
+     "sha256": "465d98ba9ab2c08e13b1b375635d654a67fa24a5d669f147e2b5b68069d76fe8",
      "bytes": 4217
     },
     "country-senegal.html": {
-     "sha256": "dabd611f60d0321c91539f91b6ca59020c5c0d52e50925f383ff5d7088575387",
+     "sha256": "1d63e3f7299258511f7f64fa43fc9422962a924a759c93e0ed0aee19cb2f9823",
      "bytes": 4155
     },
     "country-seychelles.html": {
-     "sha256": "eb75caf24c62cf455c42e4efd2f5dc1fb73ab7a1011d62c882424feef779966b",
+     "sha256": "3d85c577b55622d6f3f33af1ee331a5c205714a807843829aaaad865e81a0f29",
      "bytes": 4167
     },
     "country-sierra-leone.html": {
-     "sha256": "082c5a3d19f60bed82cba4bf8316d3cb498fc80de3d71a678ca679162ea0ed14",
+     "sha256": "2bc5bcd1196c04b8b17e0b2755e217ae4a9df03142ef8eb7798ebf472c3f3fa0",
      "bytes": 4175
     },
     "country-somalia.html": {
-     "sha256": "5443d9a0f97baecb099b225669788d7139ed9e13135f5a4c4ae779d372c69547",
+     "sha256": "538ceec3c11e6342b3c22365b74ad2dd35423781a27a31b2c65024b500d28873",
      "bytes": 4155
     },
     "country-south-africa.html": {
-     "sha256": "cca0f4d5306107e64fae696e4924edf9693d929956b5cddfd5e80537eb3ddd89",
+     "sha256": "ca969a6583fa4fc0033200592ee7ed3ae68883b5ad88481c34f6dddd76774fb4",
      "bytes": 4175
     },
     "country-south-sudan.html": {
-     "sha256": "da6de90666504ab038d537039bc639befc02e691e300e13f8a4bcd3918586be1",
+     "sha256": "ed8a00295e0a06a42b714c737b182faa255a75b8f720112db3a1cc2ade7237ac",
      "bytes": 4171
     },
     "country-sudan.html": {
-     "sha256": "0b33bc2ea35ab9d0a306c3bbf60eb50d0097f5e8c530244f10cc9ca40e593de8",
+     "sha256": "587727110198dd15dec3dff787c75c91e72d3ec99d28e529b386301212f1d593",
      "bytes": 4147
     },
     "country-tanzania.html": {
-     "sha256": "081c9e867f0b014be88aadd08ac260ba3a80b7c47d0c1ea7ee6f9ae407b12a4a",
+     "sha256": "62ec597b67650a91383a652028f61e4b7a761186a51001c191f7bc20a8ac07bd",
      "bytes": 4159
     },
     "country-togo.html": {
-     "sha256": "02c98065e1aee5a79c1523d3c32e06552b165da40e9c850fba4b9eb34e6e1e10",
+     "sha256": "a94d8fe77e7fa437f88a4aea833cf58f4220fce41fec46a0f2e08b1756ede9dd",
      "bytes": 4143
     },
     "country-tunisia.html": {
-     "sha256": "5dc1400bb87b78be4e3f8b78ad8bd150bfff632afd9194987bbbd2bc5d43be91",
+     "sha256": "cb71a8fe7927f9a995d835735ec84bf25af9bd28f1fcf2e16af44326b5eb8b6e",
      "bytes": 4155
     },
     "country-uganda.html": {
-     "sha256": "a485ded9caa161099ac18353f6bc1c87e5d6e7988cf0fdcec04292c1aa7f0c2d",
+     "sha256": "d81963101b0f47e3693a5dcfae20e9b9326db44916f6aaae0d4dd4f937a2f607",
      "bytes": 4151
     },
     "country-zambia.html": {
-     "sha256": "3b1d494e717142c3cf5dfa2d15768bf368e288dc3f51640f7f179bf006481742",
+     "sha256": "26ed354ca3ef82b45506bfe5292e636bfb9d729836da86f30a9c461cd6a2e990",
      "bytes": 4151
     },
     "country-zimbabwe.html": {
-     "sha256": "3e90ab13ce547d7c6de342140df4f1a8984401fe9849960ec64dde8aefb08ea8",
+     "sha256": "fc015f93285cb54a6b1bc5569441a0989e138a12f0fc0b93e0dd15f4db3ae322",
      "bytes": 4159
     },
     "css/ai-talent.css": {
@@ -2779,7 +2779,7 @@
      "bytes": 83716
     },
     "data-explorer.html": {
-     "sha256": "eb11fdf494911eb0ac3bdbb6e3b1d4d10695585767eacf1c67b7dabd02bdc28a",
+     "sha256": "15c2e6ca4fcc5a19f5d200d61c366579eab904cb895929f9e7dd66c15992ee59",
      "bytes": 4164
     },
     "data/affordability.csv": {
@@ -2787,19 +2787,19 @@
      "bytes": 145194
     },
     "data/ai-access-observatory.xlsx": {
-     "sha256": "14291e02e5177524f0b5f39df7068c6c83d727f9f09e8b470efab5ad3f67af58",
-     "bytes": 323142
+     "sha256": "25bc3562309c13da57eb18b6ee7da263520efaa81bafa0cc24a69c4fd9c342c1",
+     "bytes": 326092
     },
     "data/atlas.json": {
-     "sha256": "eb64890215b845876d5c53943f543aff7ec0ad34d06e9b91be052a841aac93e4",
-     "bytes": 5989720
+     "sha256": "b14337019eb49b8a81400446019c5e1e9a06441e61cb76aa13c31a53cbdf9a26",
+     "bytes": 5994035
     },
     "data/availability-register.csv": {
      "sha256": "8d08b703a3f17525ba1ab20c8aa3529f4fd324a2cb1bb3810a7b3aa14c1ad13a",
      "bytes": 24606
     },
     "data/chart-catalog.json": {
-     "sha256": "70f62184c43549cb647317e516c4c53e01c73d48828df64626cbc53f5c7f7816",
+     "sha256": "287b0eefb88f3f3abb9855d318df3ac0bbddb0646f0b02309b8738106536e28e",
      "bytes": 3062298
     },
     "data/component-costs.csv": {
@@ -2823,7 +2823,7 @@
      "bytes": 1878719
     },
     "data/country-cards.json": {
-     "sha256": "a8b281d3dc3ed7c10bb081ecb02b05a75ef03c708e6e49bce805fdef3c64e207",
+     "sha256": "b4f7f8b0a3fb2bcec4b71e868b16e744d44fa6deb43c71ab6940fed610c7266a",
      "bytes": 775449
     },
     "data/country-navigation.json": {
@@ -2879,23 +2879,23 @@
      "bytes": 38126272
     },
     "data/editorial-review.csv": {
-     "sha256": "66ce088f269afb7fbc6605c56718b12d7be762615ff67a378cc199f40c148f0c",
-     "bytes": 320949
+     "sha256": "b8a8d23478ffcf876207cd5ffe46898d963a869ed661531a77a31f203f69a45c",
+     "bytes": 324159
     },
     "data/explorer-views/charts.json": {
-     "sha256": "206da2f9ca044761378ba152fc8e50c12b1a003548bb6aac2f2329eed8c27af7",
+     "sha256": "f48f42cab36d1c5095d3499aa2c53ebb165449ca101e3f837dd246fc92f20b65",
      "bytes": 3387671
     },
     "data/explorer-views/compare.json": {
-     "sha256": "897be55c24fccbb2cea4625ccd4bbede56bd0b348b1c510819d9ca772c367790",
+     "sha256": "9bacea66ee0322a28d1f93546663283e03f1efbcf541233363c04209c6737820",
      "bytes": 2928655
     },
     "data/explorer-views/countries.json": {
-     "sha256": "0003c82254660994feb6a9b2aea484535885aea6a35b775a15222a9f8f3de9e8",
+     "sha256": "897349d8139524bc3dc4861871d13cea52314517d72b48203b6a2f595b1e4ced",
      "bytes": 29340
     },
     "data/explorer-views/downloads.json": {
-     "sha256": "e3705539dcd49f8ac6c8f2eba37df28e03ef7f2eb45e24a776c573fe39abb99c",
+     "sha256": "3ed11bd4dbfff20a0ac9a766bdece2d50a0dc0456a1c1dde6d1430cf6ddb8cd0",
      "bytes": 1224
     },
     "data/explorer-views/facilities.json": {
@@ -2923,11 +2923,11 @@
      "bytes": 34119
     },
     "data/home-facts.json": {
-     "sha256": "b670a3cb197a753845059540ed0401eb5bcbd3c6cf1abc507761f606444d5a84",
+     "sha256": "808c2b0fd50df1cfc2e76440ed1bf38454511ffb9cace18fb60a5cd6b36c3f7c",
      "bytes": 4043
     },
     "data/indicators.json": {
-     "sha256": "c3dde0f5bc669580c8ea1277890caaea98602868168dca383a7497cf697c9033",
+     "sha256": "ed02d07e4cd3dd36b27af913ff524ee366ddf44a7fecb4f28d1d906cfd445b6e",
      "bytes": 139617
     },
     "data/infra-capacity.csv": {
@@ -2943,12 +2943,12 @@
      "bytes": 27952
     },
     "data/items.csv": {
-     "sha256": "fb03f283be29fcc03353a931878e0ef41cf29c47c908c0571c2dda39dfb9e3ff",
-     "bytes": 224965
+     "sha256": "9dcbf747b3fc612be889b358bd72d899cbbf2f6ff27eaf8948f57b90f8901e19",
+     "bytes": 227534
     },
     "data/items.json": {
-     "sha256": "1287fb74fbea57d9fbd7c2a7d4f0f97b56c71c8e46c7299124a13086244fd8a2",
-     "bytes": 314865
+     "sha256": "cd876036f9e295fa4915318ddd89933b868774f02801516f1071bffa1f77164c",
+     "bytes": 318083
     },
     "data/jobs-atlas-exposure.csv": {
      "sha256": "ea830da762c9bad4c3e394f0ac39e67cb5c082c22d70fbfc9eb6454eed13e273",
@@ -2967,8 +2967,8 @@
      "bytes": 26680
     },
     "data/jobs-signals.csv": {
-     "sha256": "ca82f08ff025a0f07d53c5b7128f9acf797d9278c508c00690b2d0751b20c5f0",
-     "bytes": 58980
+     "sha256": "89785ed3affda93164d9b7929f782935a2d15bb9159716528daeb2ac498341a5",
+     "bytes": 59755
     },
     "data/model-prices.csv": {
      "sha256": "0a56607f9c970d9c7a08016bf0e99ddc9f0e32e7ae83348e1d7861fa07fb27c9",
@@ -2987,7 +2987,7 @@
      "bytes": 573405
     },
     "data/published-chart-presets.json": {
-     "sha256": "19fcd483f149ad140cc7aad5f951af2dd69793ba0505589b3d1b18175ef19371",
+     "sha256": "647df02a1cc01ffa3710bddfb1e0361ab74b81f345999beed24e3523675b583d",
      "bytes": 439259
     },
     "data/reference/ai-provider-country-availability-method.md": {
@@ -3043,11 +3043,11 @@
      "bytes": 383810
     },
     "data/reference/chart-export-manifest.json": {
-     "sha256": "16c4e154d8bfa06cd947de03e6d4e362c7b1f5a3c5d746ddef9d4dd2d5aa646a",
+     "sha256": "6a5ff5566ffdb2899ac04f1b80e8d9198fcfed040e7c876cd7d2b99ac128a94a",
      "bytes": 2075
     },
     "data/reference/chart-render-manifest.json": {
-     "sha256": "223987807473c4bda2caae7340b16668c563b4747319c5c0168d486fd2b75fd7",
+     "sha256": "7b1c8a399884caea40f8ba95c611e01715a1bd89775307aadf042eda537b75a4",
      "bytes": 2031
     },
     "data/reference/collection-candidates.md": {
@@ -3055,7 +3055,7 @@
      "bytes": 5768
     },
     "data/reference/consistency-report.json": {
-     "sha256": "0b5c826dfbeb3ef2706ac51258f186fa806316227c6a8794f6b129a35aef2873",
+     "sha256": "695594454c8636a75c886a782f5999c013def9172968a38305f30dcecf768d1d",
      "bytes": 321
     },
     "data/reference/context-history-snapshots/EG.ELC.ACCS.ZS.2026-11-11.json": {
@@ -3251,8 +3251,8 @@
      "bytes": 712445
     },
     "data/reference/editorial-review-report.json": {
-     "sha256": "4801dc800d0dceea44ad5bd2605ab5d51d6a6489e4820d77b1a4f5211e500a52",
-     "bytes": 511120
+     "sha256": "8a5df51b19d4554ae2786f3b319385177a2985c32a9bce744832e3d53f5ded94",
+     "bytes": 515644
     },
     "data/reference/electricity-tariffs.json": {
      "sha256": "9f75815bd4b77da23e03c0ca3e5406ee7959388fc645ff072039156f1a4cafcd",
@@ -3291,7 +3291,7 @@
      "bytes": 8128
     },
     "data/reference/home-figures.json": {
-     "sha256": "0f07c674292539c69afd52532192a7ac56c6bd9ef2859fc9cd494d00a4041afc",
+     "sha256": "bf5b4d2cf24aef942e008af6287050ce3038a2558923641aba95c7f914d2b3fa",
      "bytes": 87210
     },
     "data/reference/itu-2025-reviewed-2026-11-11.xlsx": {
@@ -3387,8 +3387,8 @@
      "bytes": 3434
     },
     "data/reference/revision-log.json": {
-     "sha256": "a0a647ee2ca0aea6605514268feaca9d894af89008e63e583421572a6cd7dc22",
-     "bytes": 47798
+     "sha256": "9806087cc2357f13157d0a4d97bd330fc848861598f4a6df5fc008f3ca37a47b",
+     "bytes": 47893
     },
     "data/reference/row-state.json": {
      "sha256": "c774592bb5ee4dec6323d4e22c8638acc9932d54c445aaf2dd53fb7269a58c85",
@@ -3423,8 +3423,8 @@
      "bytes": 5620
     },
     "data/reference/source-archives.json": {
-     "sha256": "a743faf1688e5b5127baafbfb192d860193af9c571de07c2ca1564de76735515",
-     "bytes": 38566
+     "sha256": "46d54353a3855c680f4d5fe13c0d4498222f146f1ad80dc10bfc2ddd11ecc58d",
+     "bytes": 38578
     },
     "data/reference/status-mapping-log.json": {
      "sha256": "45635764c035ab5908d888fa74d3a7cffade2ecbb6fa887819b0876f83a8007a",
@@ -3439,7 +3439,7 @@
      "bytes": 29792
     },
     "data/reference/validation-report.json": {
-     "sha256": "c933f4ebdc13ef2589d2933e3dc2289a57842c4821c4d43861e81369fe2b7c75",
+     "sha256": "fdba54d8ccd8727c4244d35f555c7264dc91d103ebaf143e1eb4e5b57129d5e7",
      "bytes": 6083
     },
     "data/reference/why-it-matters-review.md": {
@@ -3459,20 +3459,20 @@
      "bytes": 26148
     },
     "data/signal-review.csv": {
-     "sha256": "ef4b0d6a5c6c7aeae9368f4aea8c45fba0738a568d700947018159c4864ea545",
-     "bytes": 459461
+     "sha256": "8215bc58ddad67f81283aef96dd8241d5a427d01770cc10e47266773ed8ca03d",
+     "bytes": 464352
     },
     "data/signal-review.json": {
-     "sha256": "457939b094e07a64a1588101bc3e55fe78166f88f3c8a850d604f91058c407c0",
-     "bytes": 829138
+     "sha256": "c1d59793e7ec2331f1fd148d25a12137ac9929ca23f21f3b7c9635fb43bec43d",
+     "bytes": 836669
     },
     "data/signals.csv": {
-     "sha256": "213e3c0acdc4e89ee0df8c88f94b66fa667111fa45df8d960ac068df0e47dc87",
-     "bytes": 282593
+     "sha256": "949aca2ffa24bb7ab4019b733dc8094bfa0aab69d596631b6ea2270c4e8edce2",
+     "bytes": 285362
     },
     "data/signals.json": {
-     "sha256": "1090a0fb4c1e0e5c9f0491275922d46e1992a6187362659526b66c178d42a4f6",
-     "bytes": 398876
+     "sha256": "a605bb640bee05b65affe2b838c27ff9ceab68280c5f66538df839baea1f6442",
+     "bytes": 402150
     },
     "data/subscription-register.csv": {
      "sha256": "1c99f32bfe594b8faca94e135a755055fd4274f778062618520c4e8220bdb4a8",
@@ -3483,7 +3483,7 @@
      "bytes": 17280
     },
     "essay-nigeria-gaming.html": {
-     "sha256": "7bc1f06cce664b7e7273492524bca7d439ea1c250ccb746fe69614f373ea4523",
+     "sha256": "781dafd24f83061e8559f2256ee3fc8afbe55c11e33227a4d61504dbe8219f8b",
      "bytes": 51249
     },
     "favicon.svg": {
@@ -3491,15 +3491,15 @@
      "bytes": 600
     },
     "index.html": {
-     "sha256": "ab12d706f9fb064166c66f5dcfcad636cd7ba2ad2d8097eda8cb8e4a97df75e2",
+     "sha256": "df6b29fe988a83950abaaed7c82a3281d56527167c616882701a2f61cc24646f",
      "bytes": 4845
     },
     "infrastructure.html": {
-     "sha256": "59102b628f17c163925c4ad28e5dc45a21aadb6d654f0ee19ab740352ac8b894",
+     "sha256": "09cc54ec6b0914f23725ec2323b25c56480c67a83461301dff4ef6cbe4bccfa4",
      "bytes": 4171
     },
     "jobs.html": {
-     "sha256": "57c69c3d8f9857aabd4038138e70bff406f50e1e2381e0a997f73ca0ea809cf3",
+     "sha256": "3911f2a49ed8767c34bd84cf6a58f48aafaa402cad01c4ebbb190b72905298b8",
      "bytes": 4121
     },
     "js/ai-talent-essay.js": {
@@ -3595,7 +3595,7 @@
      "bytes": 280462
     },
     "method.html": {
-     "sha256": "9c66d99e2fcdbfc59ab01c45e3179cbd6417f15ca3fac78c78c5694cb98c6228",
+     "sha256": "2ae370dff0adbab26d3f3a67705acd1a3262cb574fa37c981071e23dc6a8c19a",
      "bytes": 4139
     },
     "og-card.png": {
@@ -3603,255 +3603,255 @@
      "bytes": 31812
     },
     "outlooks.html": {
-     "sha256": "95ed53998dbc4998d820fa93d0f7a3b662a5f73b612de99b4d2cfe60fced4da9",
+     "sha256": "fcff1406c84660b699e7d33abee82a29220241adaf9b0ee0e312f2a7bd9fd739",
      "bytes": 4155
     },
     "record-access.html": {
-     "sha256": "b82b1c2bba8eec00c387b20762fcbd75d730724d3719cc3d7266603e10703671",
-     "bytes": 670277
+     "sha256": "cb33ea340267dbb9fe8d067b9913db020b9a37466e26c95d408a0c44ae421666",
+     "bytes": 670393
     },
     "record-analysis.html": {
-     "sha256": "94d977a5869cb2f1b2153b5fb3f84fcf16d02f8b65e43d3509f2f0f787d90bdc",
+     "sha256": "9ee3dab92c470b49dcd790b795ec254e02a5ae9d446df051941a1af7851ec753",
      "bytes": 7341
     },
     "record-countries.html": {
-     "sha256": "49cdae045907d6dcf56df76416856729498ae3c082fbd759043747c7b0716325",
+     "sha256": "28c767f6f9d5959901bd9233baa90edd7bb82dbb14d0073efbe4a6395a2bfacc",
      "bytes": 49167
     },
     "record-country-algeria.html": {
-     "sha256": "3e10a9ceccac958d42768eb2d1c52a66676c1ae441918be7b0fb69f13175a3f3",
+     "sha256": "4cc9e9969a8c96e485d1462d6ffd546399957475bbba14a4d53610415933b3bf",
      "bytes": 82122
     },
     "record-country-angola.html": {
-     "sha256": "2aa94c51f05339ade11b0ac03d4bcb4826ea6a72ede0b455310b968dd550bf1b",
+     "sha256": "ca980538cbb374439f5c32dbcdeb3fbdbd1e5558e282e962c61f51a6b0896709",
      "bytes": 83280
     },
     "record-country-benin.html": {
-     "sha256": "436ddff743276375586636eb6194f1721abc740e1a39310335e86b7a0d41121c",
+     "sha256": "e2033d079403e8157b7d4f839e71854827a0f850ffd953abc3fb01bd19a7cd21",
      "bytes": 82450
     },
     "record-country-botswana.html": {
-     "sha256": "585e95def9682a2ce61b46ec33985469b4de386dd8a7965a86793435e74f74b7",
+     "sha256": "4b00b1dcabb82c86f06ff01bb6b9edf9d8157ff55aab501abb70fc67feb92717",
      "bytes": 80952
     },
     "record-country-burkina-faso.html": {
-     "sha256": "1d386b4cd86b00c0a7ae7b152013b798e5ec9635c35492ded030db781d2d89df",
+     "sha256": "809bd6f37cc0257ecc6e851daf377749a169304f367b846cbcb588f75e2cb509",
      "bytes": 81391
     },
     "record-country-burundi.html": {
-     "sha256": "4d2bf7a6aec7ace6ed164d13b81010fbe704d95ba044938c4d0c5b6194f8a51d",
+     "sha256": "d8612250df21bd3fd85d519140f6b0c74ab8c887f53f0fd6c0e618a54891c2f3",
      "bytes": 80706
     },
     "record-country-cabo-verde.html": {
-     "sha256": "51b70908d73e63e71e8e37e227fc92d94b39060030e4cf2345fcaeb5a218d471",
+     "sha256": "ad152bf26c57a24a7a624d3f481759e90778b70d8d0d97f0d29868e67b1856d0",
      "bytes": 77388
     },
     "record-country-cameroon.html": {
-     "sha256": "8939e448551a5be10da31ca30b7ba4335d6f8653aee33b7c885ba3ff13b35e50",
+     "sha256": "0a3d4efa676ab818d9ecd735a7ef05f97d12b27a792c5caf1a3f282b64ed0c9a",
      "bytes": 81163
     },
     "record-country-central-african-republic.html": {
-     "sha256": "93279b7bc5c022ccc19cbd43551484f34f054363b4983da90a2840ec568f5855",
+     "sha256": "1c625960d18e863201a7005c1c17f702c3d20f050871ffa6a95ed0116e1507dd",
      "bytes": 78432
     },
     "record-country-chad.html": {
-     "sha256": "33dfcab749716c41fd3d08f843a9a67bd110b7acd02fcb9ed543565250ef55f3",
+     "sha256": "2bfd68fd2097d8c4fc2a502a425b0c6ae5f9257f588c50f71bb4f9a71dc170be",
      "bytes": 78279
     },
     "record-country-comoros.html": {
-     "sha256": "70bb33c3a0bb9687fb7bce67231b7aea9b5c1df625550216dc5ecb0349c8fe25",
+     "sha256": "166e9aee1856dead14a5d71c9f1380bfe84ae36c21d6b7d7aa823b545fd804b8",
      "bytes": 77475
     },
     "record-country-cote-d-ivoire.html": {
-     "sha256": "2d45427fd6ec4f8cf8ef9804c706256c4fea6a86da27d3352171b6a41286a791",
+     "sha256": "d20d95cd74a8adfbbb01cbaf972eaf98cf2aff7608277a3315d265fefa606a23",
      "bytes": 87673
     },
     "record-country-djibouti.html": {
-     "sha256": "a8dbd38819090cc94e9aca68cb33635d9996f1a793537257ac8557fc720bfdb1",
+     "sha256": "66a8c9c7d7b3b9ffdd7f7b6a8b87e549e418f336b66349c80856568c55eceb04",
      "bytes": 77867
     },
     "record-country-dr-congo.html": {
-     "sha256": "eb73a76023ec99d8e6c6d57163df0465c72accbb55e603f56ef92688befdb6fc",
+     "sha256": "6b7850f7ddcb8e9101bcd1862255633abc0518802574eb3cfcb3a04f449f7e21",
      "bytes": 81884
     },
     "record-country-egypt.html": {
-     "sha256": "64aee567c34b6291477eaf72ba296a4fed10ab3e8e136f9a80a4aa210bec5daa",
+     "sha256": "068f794eb128048414b5d95d732327a02e1adf3da95c3515493b3d37b0bafd60",
      "bytes": 93376
     },
     "record-country-equatorial-guinea.html": {
-     "sha256": "a3245022e75eb5f058f26e5b5e0a062ed092d71acaf707d1a163e857b25fdfd0",
+     "sha256": "ec12b73ffd57b3625166ffcc4546afa125a0b7c46c95994bfb436ecde92fb739",
      "bytes": 74425
     },
     "record-country-eritrea.html": {
-     "sha256": "9d40bad1e4597dc71e576d05e894b9a670a0e6867370d6efe60ee6bae650f913",
+     "sha256": "44200ebeee802ddbfe17a537d10c49738df3569c22c9d1e5a8a25e16ca859c13",
      "bytes": 74908
     },
     "record-country-eswatini.html": {
-     "sha256": "378856606fc5e9dbfc98370ba371cfd76d7ae260ba38683f925db2cc78d9bbe4",
+     "sha256": "48fc06a783522b0c8256910dca5192c0e726ce3bfde7eab7d2334df5b4138feb",
      "bytes": 79664
     },
     "record-country-ethiopia.html": {
-     "sha256": "3941762926ac7dfe08ce40e1443ffcf49d33356112ee194541423d07fa903e19",
+     "sha256": "f5d96b4af6788f6828b48b6e4415f2f7237711c3ca37e6bb3459158558b56960",
      "bytes": 82563
     },
     "record-country-gabon.html": {
-     "sha256": "27f220e3f9ccf403c3f05d7cfed68f4c14336317b885791108ce163811710424",
+     "sha256": "397388a6c2c4da4346aa0a91afdbac7bfb706ec93db3106f9de41830f1d82f96",
      "bytes": 79047
     },
     "record-country-gambia.html": {
-     "sha256": "4139f5a23ee5ab40dfff0f4f21d4d1def0c16b5c4edccba8c5ff7260e9deb638",
+     "sha256": "8f8e226b37d8ec28baf614b27bd1a7ab15b42c5a04b2057dbd0c6b4b3fe184ec",
      "bytes": 77329
     },
     "record-country-ghana.html": {
-     "sha256": "8a53a820cff2a84f82f83787a8a93d8f6cd67f6549ed64c73efb85a3e0c25c02",
+     "sha256": "07ecc6d7cfaed58c118582efd0466ad12fe848ed73dc5de853d338ba37a82d68",
      "bytes": 89719
     },
     "record-country-guinea-bissau.html": {
-     "sha256": "9979a069fa15454c9d79d073ee842c4b4c633f10a072721c0e27ced69ba423dc",
+     "sha256": "6b75d7b762e7578f8978cad699bf417ba2abab1706606952c7fa69bb383a7b44",
      "bytes": 78143
     },
     "record-country-guinea.html": {
-     "sha256": "c7d0061aed4fd995c07b26ffb1f845529494c7f268083c7d82c069f0a70d1eb0",
+     "sha256": "80145d5515471f73d3e73c815ace41f63c7987809a1d8f13d1a2ba1518434f6d",
      "bytes": 81627
     },
     "record-country-kenya.html": {
-     "sha256": "7752114d5c104a4e5469b5fbb0d3046b6c7192d07fe31b1e418358b57bb63e05",
-     "bytes": 93423
+     "sha256": "99069e6bb92f1a5d781edc8d60ade138a35fdbee36ffdc86f681503707158b28",
+     "bytes": 93682
     },
     "record-country-lesotho.html": {
-     "sha256": "838f88094c107dac4721c49cae1a46f9255095d32d1281acf00084f523524379",
+     "sha256": "786a3fa86ebecc9f61fe819d99b4e309386702b32512d8a2868c554de4a96954",
      "bytes": 79967
     },
     "record-country-liberia.html": {
-     "sha256": "529e7f49794e9a44c1c1260c8a5bfd3cbf11797541a6ea9733fc0c758a988cf3",
+     "sha256": "c772eb022557e0c9e229b8aaa194708f80df4876eceadf604de48fa960128e54",
      "bytes": 78840
     },
     "record-country-libya.html": {
-     "sha256": "892e13283d24022265cbc4585cc4d675ffa3c875686f87ee2c22e0d5fc5950f1",
+     "sha256": "d0daade8dec19ced1762d43398fbe90bd1b7a912bda37d328a94e6e7c6d0c980",
      "bytes": 79312
     },
     "record-country-madagascar.html": {
-     "sha256": "38c4ca406234bb36eeef6f7834c36e33a901a4512811165950837afc40654184",
+     "sha256": "936488302ce50c276d3832b9f0f108564bd7a9e436f27e1d14e386f8adab4b5b",
      "bytes": 82307
     },
     "record-country-malawi.html": {
-     "sha256": "cebeb3c26263a7bfe887b9229f9b43c62662266da3a4e6f2444a9f1f0a224f0d",
+     "sha256": "a01d64e65cee2b24c85313031108676c48807f98b932767b13ecc5ce49a28bb6",
      "bytes": 82452
     },
     "record-country-mali.html": {
-     "sha256": "4ec3a1bded11e3f5242e67127a58076f5dd2cd7374723733ca41b40dd3293d43",
+     "sha256": "1f8de00a88c348641dd4e39cc718ffe5fc7fffe118e69971a290b4560e8b8396",
      "bytes": 81125
     },
     "record-country-mauritania.html": {
-     "sha256": "29b331af59a00925b73536f2793dcede3571a57650645d033dff682f68f7be22",
+     "sha256": "83d76c4a4c6fed895bfd241b4d8cfb4fe942e056584c3e4b40d908e1b79ba697",
      "bytes": 77276
     },
     "record-country-mauritius.html": {
-     "sha256": "a38b5534076475a2dec1f72446fbd26d20e8c72ad859df6b84267de94023807f",
+     "sha256": "26f11f44f8c2f06970d4601848804dec68baa9eca85fe3b153f155f260ef8d93",
      "bytes": 81778
     },
     "record-country-morocco.html": {
-     "sha256": "9be6aa5f5c14e6534bfc00474107748fc3ac128eea9564ec406cc48508f02600",
+     "sha256": "3292d8cb1fdd444883a98cdfbc3cdbeb3f8ce9e5163f313b259646cd9ff51cdc",
      "bytes": 88435
     },
     "record-country-mozambique.html": {
-     "sha256": "0bd7b9e209d6abc7a5e910cf35ecdc227c08737ffe2b04a70216629277f5e446",
+     "sha256": "fad3d8dc202de7dad439735a7213e6de854b0a90246945513dd936ac1e3858e8",
      "bytes": 83891
     },
     "record-country-namibia.html": {
-     "sha256": "bbe863da57268af2021e0082555dfebdff112d6f5de38834e26817ddcb0467d0",
+     "sha256": "e107749fe88810f814fb82668089a08fa83789528f23331efe5f56b5fb2ececd",
      "bytes": 80569
     },
     "record-country-niger.html": {
-     "sha256": "62689802b8ff702bbcbdcf01ad789744e17a9780a32d4bc8f72274f1a738e299",
+     "sha256": "239c4d9e9814d3d7f0bff6470e57c25d691ef210afa7600d0e1665e58f45cdab",
      "bytes": 80634
     },
     "record-country-nigeria.html": {
-     "sha256": "7fb1f002230cfd2c124a07b99cfb40aec0a7bf4fd63066b39659f1c3b55d9dde",
+     "sha256": "e56e67875a871c6873a3af551680e012d7548be6c189188bf7a3e9e21447a793",
      "bytes": 96641
     },
     "record-country-republic-of-the-congo.html": {
-     "sha256": "daf69aaf4fba247e2bce46439a39f09c67662d283d73a3d7e9048dd5efa0ee9c",
+     "sha256": "6f6225aca7509f63e704a23c2a7810980ac1adb22c20a8968e474d5d5f365fbf",
      "bytes": 81088
     },
     "record-country-rwanda.html": {
-     "sha256": "36ea12e6090cb84719fe193a5d7a45628e0ce62fe1ce5a9a24b93e699fa8bf41",
+     "sha256": "4c7b06a35b317c344bd43a3fb6cc374101bd72380e99e676d1cf34190c987597",
      "bytes": 88815
     },
     "record-country-sao-tome-and-principe.html": {
-     "sha256": "fd1b077f2441c9f742172de5e73ec4ae902c8694499d15aa23ab7aa56820ce65",
+     "sha256": "3b37a5fbb377a670240baa3b3d37835441e848702ad606091af97da6afb79e20",
      "bytes": 77210
     },
     "record-country-senegal.html": {
-     "sha256": "4e50253814d1381797ed01d40d13128feb666959a176f77dff95271781eed581",
+     "sha256": "2abb8a6b30c75e019b9071bb9f1bec344b1beb3261a8e2188f8729e452dcf1e9",
      "bytes": 87695
     },
     "record-country-seychelles.html": {
-     "sha256": "9207981a8d93dfb930fb8d1330e8d790ba1e0502036c470e870eea64a92667b2",
+     "sha256": "a6518e71e3b6756eab07f6b403b2af14379abb2b5f4744a1328175ab0f499d30",
      "bytes": 77825
     },
     "record-country-sierra-leone.html": {
-     "sha256": "e7b6542876826f117a0e913e227fc68acd474516f4aae65cc1c18e98e9cd8785",
+     "sha256": "84e87540c2e6c8ac31c668906281da708127b5b71fc5b8e9bdf8b9af14cf7212",
      "bytes": 81131
     },
     "record-country-somalia.html": {
-     "sha256": "d44f70ba2a80b1e9f1f93c9a5a93dae3f9a15c84212165e595b63e8af6f262ed",
+     "sha256": "43b5b395d005c352bd994c6d70bf10edb73655bc282c20cd28fd4fadfde14053",
      "bytes": 79657
     },
     "record-country-south-africa.html": {
-     "sha256": "5a9eb17fa3e8f54f5c1d3250f09dca6c006487fdf51779d4deecfe428f4d32c1",
+     "sha256": "febf08516ccec841d766123495c48e5d61809dbdfcc6b04b3cb646bf29697d14",
      "bytes": 95282
     },
     "record-country-south-sudan.html": {
-     "sha256": "fd8cb720c0f5e8fbdaf4c7352467f546c95a8cfafac4ae1d9a76ca0822cd2746",
+     "sha256": "04299a79b4e3423c6c5225777e48d5cd54e91a0ffd8638108a35d96cc48e54d9",
      "bytes": 76151
     },
     "record-country-sudan.html": {
-     "sha256": "74b3f562f5989f7938bd3b7aee2bf31744c522208bf55805c7cc22059994cd6e",
+     "sha256": "ce3aad361b3caede77f6af6a10e8b90ff10493f1fc0d9574904726599d3efd68",
      "bytes": 79200
     },
     "record-country-tanzania.html": {
-     "sha256": "d4ebdc0471c8e451a354888688b374b0305e737fd380ca555a476f40d370e9e8",
+     "sha256": "2a9097b23b9343757ca386e8ac4801489c4f1a811801cf51a05c679cf5e20d68",
      "bytes": 84004
     },
     "record-country-togo.html": {
-     "sha256": "1eab087a884f6a09e565222a2ece3e247b85a5253c1a20e88e6fec1970e530f8",
+     "sha256": "72086c56f03ae46f50ccd90bf5d5b4915135bc81874e24dd6b85fb5d4c4d244b",
      "bytes": 84196
     },
     "record-country-tunisia.html": {
-     "sha256": "e46963bd3a6e547c58b3c5f85c7ae09b1ffdd520e9e03fdec8e56a2b177ba8f9",
+     "sha256": "37c8b26667f2ff671d8b834971698573e15a24162e9e880dadaa3250bbd8543b",
      "bytes": 84379
     },
     "record-country-uganda.html": {
-     "sha256": "b503211859833fba0de5fe8ca5f0dadea9d4c44ee341167f04e33e50fa3bb77b",
+     "sha256": "6fb9d92c6b2efed0d5f22758d1aba4cd1612dc29b030abea36d3440dfb961f8c",
      "bytes": 84923
     },
     "record-country-zambia.html": {
-     "sha256": "e36515824c2b516956857acc70e49ea3fd839262dbda92ffa74b819b7ace8f04",
+     "sha256": "b86a1f725c800fa661e8218748446132b157f9d463874c1ed9c475c86c84d351",
      "bytes": 80996
     },
     "record-country-zimbabwe.html": {
-     "sha256": "34cd92daf12c1adef099d4dd15166fcfd8b3897893a36ee161e628633217b834",
+     "sha256": "4e06293b043fb6f1b4a65ec457f8f53cc72fdee3bacb5e95a37b2ff89fb3bc2b",
      "bytes": 81770
     },
     "record-data-explorer.html": {
-     "sha256": "9d0146390155b63cf50e69cff8a43209543a173e9f12a58fdf65e100c5aa4bd1",
+     "sha256": "d562ca897ebbeff25db302ee7fade7fd4afd81707227117309402ffeca398d1c",
      "bytes": 7879
     },
     "record-index.html": {
-     "sha256": "96b7fbdf7ec38b61ddf5074bcc2a154dcc97a58b3e6f4b4ad3aa6d7c40d0a8ba",
+     "sha256": "857ac6a9c71069e27f6b3861492683fa6da357cc35c7df48f43d7488b9e3ce1a",
      "bytes": 123596
     },
     "record-infrastructure.html": {
-     "sha256": "b6a12c5935b6492430c67fa325bc95c6f1b237b7ae9d661be47e859c0541f6df",
-     "bytes": 127438
+     "sha256": "e8fa35d5f47e489920abca373a4ba6044774c8d82a391bdfbb8b00a6cf58997c",
+     "bytes": 127542
     },
     "record-jobs.html": {
-     "sha256": "d497fbcae7953291525d8d0edd3315f5756b628ff73fa9e83d07ff1a9c457066",
-     "bytes": 165962
+     "sha256": "7434bf26ac598224f9503c0dbc5a2e304cc8b47405e369e83ba498a30d587c3c",
+     "bytes": 166342
     },
     "record-method.html": {
-     "sha256": "f91b2386bcb674718c553ab6e2014a142969f74808046b819721648d1ebe49d2",
+     "sha256": "a65b3bc2a6a863cdfa4de507443969a29fa0e28b9a67fc4c4439f18d4dc66b80",
      "bytes": 337793
     },
     "record-outlooks.html": {
@@ -3859,19 +3859,19 @@
      "bytes": 5018
     },
     "record-research.html": {
-     "sha256": "733858bd96e454d63eb418230e5d1107a84ff4042e7a2b3db5fe14983d875195",
+     "sha256": "99568af55c01a7483803be8c3ef6129f354453b7166e279c24b7be4a7cae0555",
      "bytes": 133110
     },
     "record-signals.html": {
-     "sha256": "210b02a8ef90c5c8f1cb553881a562a1d24a4af6cff7dc797957dc2d5596c76f",
-     "bytes": 1143387
+     "sha256": "e9e6884f88789c3468768b62d9ad469059e607528b53654f6f62f230ad42f987",
+     "bytes": 1152830
     },
     "record-watchlist.html": {
      "sha256": "3e9c334cf67b2066375c309be75ce12a029022eb48ac281caedb755b47b63114",
      "bytes": 175
     },
     "research.html": {
-     "sha256": "876a300bbd7e72d3f0f9a98e426a3c9ab7e6227f75c691bbdce936c4040cab7d",
+     "sha256": "84e853b88a009e4a7f23acc84fe3ac0d26f14a4a16144508256c7c0cd3ca7214",
      "bytes": 4141
     },
     "robots.txt": {
@@ -3879,20 +3879,20 @@
      "bytes": 77
     },
     "signals.html": {
-     "sha256": "3d12813b72ecb8508253ff83e65e11bce9b6cda61af4fd3646e40f2649db8c95",
+     "sha256": "6b3d4603d57775436daf27c4d4d4273d4a9008c5ce34bb2b2a6fdcaba5025cae",
      "bytes": 4285
     },
     "sitemap.xml": {
-     "sha256": "fdd07e2018375fa42835776a38d9452f059c8a6569ca947e77d0ef0d24bb5dc2",
+     "sha256": "e283bd53a6720cffa03779b1dcbcd6ca6549ca5ecd512955ef28d15bb3511386",
      "bytes": 8556
     },
     "watchlist.html": {
-     "sha256": "a5946638d805d363ea292a14a59dbfe4e13db1215d6415caf51c41bf64825c42",
+     "sha256": "ea447fcddb69368b5d76a403b76ae97b0c5aeaef3db290a988fc280740b8a814",
      "bytes": 4156
     }
    }
   }
  ],
  "latest": "v2026.11",
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

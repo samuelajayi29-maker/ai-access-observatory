@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -20,9 +20,23 @@
      "dot": "dot-jobs"
     },
     {
+     "t": "CBN deputy governor Lamido Yuguda says AI and cybersecurity risk are raising demand for new skills and continuous learning across financial services, as the FITC sets up AI, Technology and Future of Work academies",
+     "u": "https://nairametrics.com/2026/12/20/cbn-says-ai-cyber-security-risks-are-raising-demand-for-new-skills-in-financial-sector/",
+     "s": "Nairametrics",
+     "d": "Dec 20",
+     "dot": "dot-jobs"
+    },
+    {
      "t": "Young people fear AI is taking their jobs, and entry-level hiring data from the US, France and South Korea suggests they are right",
      "u": "https://www.news24.com/business/economy/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right-20261219/",
      "s": "News24 (Reuters)",
+     "d": "Dec 19",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Central Bank of Kenya CEO survey finds 56.5% of firms use AI but only 6.4% have it embedded across most functions, 12.9% are still piloting, a fifth have no plans to adopt within 12 months and 80.8% spend under 10% of business expenditure, with staff AI skills named a leading barrier",
+     "u": "https://www.the-star.co.ke/news/2026-12-19-cbk-report-only-6-of-kenyan-firms-have-fully-integrated-ai",
+     "s": "The Star (Kenya)",
      "d": "Dec 19",
      "dot": "dot-jobs"
     },
@@ -2433,6 +2447,20 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "NCC says more than nine million devices have been onboarded to its verification database at no cost, disowning phone dealers who told buyers the regulator had imposed a ₦3,750 per-IMEI levy",
+     "u": "https://businessday.ng/technology/article/ncc-onboards-nine-million-phones-free-disowns-vendors-over-viral-n3750-imei-levy/",
+     "s": "BusinessDay NG",
+     "d": "Dec 21",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Daily price log for 21 December records 6 API price drops against 8 increases and 1 new model",
+     "u": "https://infkey.com/changes/2026-12-21",
+     "s": "InfKey",
+     "d": "Dec 21",
+     "dot": "dot-price"
+    },
+    {
      "t": "Daily price log for 20 December records 2 API price drops against 3 increases and 2 new models",
      "u": "https://infkey.com/changes/2026-12-20",
      "s": "InfKey",
@@ -2445,6 +2473,13 @@
      "s": "InfKey",
      "d": "Dec 19",
      "dot": "dot-price"
+    },
+    {
+     "t": "Starlink adds 1,064 subscriptions in Kenya to reach 28,680, about 1.0% of the country's 2,999,438 fixed internet connections, as wired broadband rises 6.1% to 1,889,467",
+     "u": "https://techtrendske.co.ke/2026/12/19/starlink-subscriptions-in-kenya-q1-fy-2026-2027/",
+     "s": "TechTrendsKE",
+     "d": "Dec 19",
+     "dot": "dot-access"
     },
     {
      "t": "Daily price log for 18 December records 8 API price drops against 13 increases and 3 new models, led by a 67% cut on Inkling 2 Mini, 58% on Beam 1.0 and 50% on Gemma 4 26B A4B",
@@ -2485,6 +2520,13 @@
      "t": "Nigerian phone dealers say the NCC told them to collect ₦3,750 per IMEI on high-end handsets and ₦600+ on low-end ones, up to ₦11,250 for a three-IMEI phone, as the commission denies imposing the charge and says talks with dealers continue",
      "u": "https://technext24.com/news/ncc-denies-imposing-imei-tax-new-phone-buyers/",
      "s": "Technext",
+     "d": "Dec 17",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Opera's State of the Mobile Web Africa 2026 finds 67% of connected users in Nigeria, Kenya and South Africa use AI daily against 54% in the US, but data costs, power cuts and device prices limit how far adoption spreads",
+     "u": "https://weetracker.com/2026/12/17/africa-ai-adoption-data-costs-old-phones/",
+     "s": "WeeTracker",
      "d": "Dec 17",
      "dot": "dot-access"
     },
@@ -5908,6 +5950,13 @@
      "dot": "dot-infra"
     },
     {
+     "t": "Kenya's utilised international internet bandwidth rises 10.2% to 21,417 Gbps while available capacity grows 4.2% to 30,162 Gbps, lifting utilisation to about 71% as undersea cable capacity is added",
+     "u": "https://techtrendske.co.ke/2026/12/19/kenya-international-internet-bandwidth-q1-fy-2026-2027/",
+     "s": "TechTrendsKE",
+     "d": "Dec 19",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Kasi Cloud's $250m, 100MW Lagos campus enters phased commissioning with 5.2-5.4MW live in its first hall, backed by NSIA, and first customers due in January 2027",
      "u": "https://technext24.com/reviews/kasi-cloud-100mw-lagos-data-centre/",
      "s": "Technext",
@@ -5925,6 +5974,13 @@
      "t": "Gabon puts a draft national AI strategy for 2026-2030 to validation in Libreville, alongside a 2026-2030 roadmap and a draft AI framework law, with the digital economy ministry and UNDP",
      "u": "https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-soumise-a-validation/",
      "s": "Agence Gabonaise de Presse",
+     "d": "Dec 18",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Nvidia begins laying out terms for leasing Vera Rubin compute systems to regional cloud providers outside the US, taking the first $5 per hour of customer revenue with providers charging up to $8, after it stopped selling GPUs to them",
+     "u": "https://www.datacenterdynamics.com/en/news/nvidia-begins-to-lay-out-terms-for-regional-cloud-providers/",
+     "s": "DCD",
      "d": "Dec 18",
      "dot": "dot-infra"
     },
@@ -9207,7 +9263,7 @@
    ]
   }
  },
- "tracker_updated": "2026-12-20",
+ "tracker_updated": "2026-12-21",
  "backfill_updated": "2026-10-22",
  "scope": "Combined signal feed: tracker plus reviewed historical additions. Signals are not verified numerical observations."
 }
