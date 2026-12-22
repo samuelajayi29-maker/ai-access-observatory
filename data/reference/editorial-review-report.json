@@ -1,14 +1,34 @@
 {
- "generated_at": "2026-12-21",
- "count": 1157,
+ "generated_at": "2026-12-22",
+ "count": 1164,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1075,
-  "african_relevance_not_recorded": 417,
+  "source_review_outstanding": 1082,
+  "african_relevance_not_recorded": 419,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "NITDA trains 5,000 women across five Nigerian states under its SheCan initiative to close the digital skills gap and widen participation in the digital economy",
+   "url": "https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/",
+   "pillar": "jobs",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Nigeria ranks 45th and Egypt 46th among 51 countries in Digitain's 2026 tech layoff ranking, with no qualifying announced cuts recorded in Nigeria, while the report notes incomplete African labour data may hide contractor, remote and outsourcing job losses",
+   "url": "https://technext24.com/reviews/digitain-tech-layoff-ranking-nigeria/",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "Microsoft's Nairobi engineers mark their last days on LinkedIn two months after the Africa Development Centre wind-down",
    "url": "https://tech-ish.com/2026/12/20/microsoft-nairobi-engineers-last-days/",
@@ -2980,6 +3000,16 @@
    "source_checked": true
   },
   {
+   "headline": "Daily price log for 22 December records 3 API price drops against 9 increases and 6 new models, including Claude Sonnet 5.6 at $2 and $10 per million tokens, Claude Opus 5.6 at $4 and $20, and GLM 5.3 Flash up 214%",
+   "url": "https://infkey.com/changes/2026-12-22",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "NCC says more than nine million devices have been onboarded to its verification database at no cost, disowning phone dealers who told buyers the regulator had imposed a ₦3,750 per-IMEI levy",
    "url": "https://businessday.ng/technology/article/ncc-onboards-nine-million-phones-free-disowns-vendors-over-viral-n3750-imei-levy/",
    "pillar": "access",
@@ -2995,6 +3025,16 @@
    "pillar": "access",
    "current_topic": "Pricing and affordability",
    "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "NCC provisionally approves transfer of unused Mafab and NATCOM spectrum to MTN and Airtel, giving MTN Mafab's 100 MHz block in the 3.5 GHz band plus 2.1 GHz licences to ease network congestion, after an earlier direct assignment to Globacom",
+   "url": "https://technext24.com/news/ncc-allocates-unused-spectrum-to-mtn-airtel/",
+   "pillar": "access",
+   "current_topic": "Connectivity and bandwidth",
+   "suggested_topic": "Connectivity and bandwidth",
    "country": "",
    "flags": "african_relevance_not_recorded; source_review_outstanding",
    "source_checked": false
@@ -6998,6 +7038,36 @@
    "country": "TUN",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Senegal urges African states to move from technology consumption to ownership at WAICO's executive council in Shanghai, with ambassador to China Ibrahima Sylla setting out the telecoms ministry's position",
+   "url": "https://cajnewsafrica.com/2026/12/22/senegal-advocates-for-african-tech-sovereignty/",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "SEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "At a Cape Town infrastructure forum roundtable, African officials and investors argue for cross-border shared AI infrastructure corridors that interconnect fibre, aggregate regional demand and preserve data sovereignty",
+   "url": "https://techcabal.com/2026/12/21/africa-needs-regional-corridors-scale-ai/",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "TechCabal op-ed argues the CBN's June 2026 payment data localisation circular, which sets a 1 January 2027 deadline for storing payment data inside Nigeria, can anchor a West African cloud hub on existing data centres and the 2023 Data Protection Act",
+   "url": "https://techcabal.com/2026/12/21/how-nigeria-can-build-west-africas-premier-cloud-hub-from-home/",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "Kenya takes four AI asks, skills, computing power, standards and public services, to China-led WAICO's first council meeting",
