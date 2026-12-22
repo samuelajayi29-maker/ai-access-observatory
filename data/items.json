@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "schema": 1,
  "buckets": {
   "jobs": {
@@ -10,6 +10,20 @@
      "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
      "s": "Deric Cheng, AI Frontiers",
      "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "NITDA trains 5,000 women across five Nigerian states under its SheCan initiative to close the digital skills gap and widen participation in the digital economy",
+     "u": "https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/",
+     "s": "TechAfrica News",
+     "d": "Dec 22",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Nigeria ranks 45th and Egypt 46th among 51 countries in Digitain's 2026 tech layoff ranking, with no qualifying announced cuts recorded in Nigeria, while the report notes incomplete African labour data may hide contractor, remote and outsourcing job losses",
+     "u": "https://technext24.com/reviews/digitain-tech-layoff-ranking-nigeria/",
+     "s": "TechNext",
+     "d": "Dec 21",
      "dot": "dot-jobs"
     },
     {
@@ -1978,6 +1992,13 @@
    "label": "Access & Pricing",
    "items": [
     {
+     "t": "Daily price log for 22 December records 3 API price drops against 9 increases and 6 new models, including Claude Sonnet 5.6 at $2 and $10 per million tokens, Claude Opus 5.6 at $4 and $20, and GLM 5.3 Flash up 214%",
+     "u": "https://infkey.com/changes/2026-12-22",
+     "s": "InfKey",
+     "d": "Dec 22",
+     "dot": "dot-price"
+    },
+    {
      "t": "NCC says more than nine million devices have been onboarded to its verification database at no cost, disowning phone dealers who told buyers the regulator had imposed a ₦3,750 per-IMEI levy",
      "u": "https://businessday.ng/technology/article/ncc-onboards-nine-million-phones-free-disowns-vendors-over-viral-n3750-imei-levy/",
      "s": "BusinessDay NG",
@@ -1990,6 +2011,13 @@
      "s": "InfKey",
      "d": "Dec 21",
      "dot": "dot-price"
+    },
+    {
+     "t": "NCC provisionally approves transfer of unused Mafab and NATCOM spectrum to MTN and Airtel, giving MTN Mafab's 100 MHz block in the 3.5 GHz band plus 2.1 GHz licences to ease network congestion, after an earlier direct assignment to Globacom",
+     "u": "https://technext24.com/news/ncc-allocates-unused-spectrum-to-mtn-airtel/",
+     "s": "TechNext",
+     "d": "Dec 21",
+     "dot": "dot-access"
     },
     {
      "t": "Daily price log for 20 December records 2 API price drops against 3 increases and 2 new models",
@@ -4558,6 +4586,27 @@
   "infra": {
    "label": "Infrastructure",
    "items": [
+    {
+     "t": "Senegal urges African states to move from technology consumption to ownership at WAICO's executive council in Shanghai, with ambassador to China Ibrahima Sylla setting out the telecoms ministry's position",
+     "u": "https://cajnewsafrica.com/2026/12/22/senegal-advocates-for-african-tech-sovereignty/",
+     "s": "CAJ News Africa",
+     "d": "Dec 22",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "At a Cape Town infrastructure forum roundtable, African officials and investors argue for cross-border shared AI infrastructure corridors that interconnect fibre, aggregate regional demand and preserve data sovereignty",
+     "u": "https://techcabal.com/2026/12/21/africa-needs-regional-corridors-scale-ai/",
+     "s": "TechCabal",
+     "d": "Dec 21",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "TechCabal op-ed argues the CBN's June 2026 payment data localisation circular, which sets a 1 January 2027 deadline for storing payment data inside Nigeria, can anchor a West African cloud hub on existing data centres and the 2023 Data Protection Act",
+     "u": "https://techcabal.com/2026/12/21/how-nigeria-can-build-west-africas-premier-cloud-hub-from-home/",
+     "s": "TechCabal",
+     "d": "Dec 21",
+     "dot": "dot-infra"
+    },
     {
      "t": "Kenya takes four AI asks, skills, computing power, standards and public services, to China-led WAICO's first council meeting",
      "u": "https://iafrica.com/kenya-takes-four-ai-requests-to-china-led-waicos-first-council-meeting/",
