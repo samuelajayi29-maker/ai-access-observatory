@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22",
- "count": 1164,
+ "generated_at": "2026-12-23",
+ "count": 1170,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1082,
-  "african_relevance_not_recorded": 419,
+  "source_review_outstanding": 1088,
+  "african_relevance_not_recorded": 421,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
@@ -26,6 +26,16 @@
    "current_topic": "Employment and outsourcing",
    "suggested_topic": "Employment and outsourcing",
    "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "The Central Bank of Kenya bars payment providers from approving customers or merchants on AI decisions alone, requiring human review of high-risk, rejected and disputed cases, independently validated models, deepfake-detecting liveness checks and 24-hour incident reporting under the National Payment System Act",
+   "url": "https://techafricanews.com/2026/12/21/kenyas-central-bank-puts-limits-on-ai-only-customer-and-merchant-onboarding/",
+   "pillar": "jobs",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "KEN",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
@@ -2998,6 +3008,26 @@
    "country": "UGA",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Daily price log for 23 December records 3 API price drops against 3 increases and 3 new models, with GLM 5.3 Flash down 54% to $0.075 and $0.25 per million tokens, GPT-5.6 Sol up 10% to $5.50 and $33, and batch versions of Claude Sonnet 5.6 and Claude Opus 5.6 added at $1 and $5, and $2 and $10",
+   "url": "https://infkey.com/changes/2026-12-23",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "US Congress approves the Export Controls Modernization Act of 2026, tightening AI chip export licensing, location verification and cloud access rules, a package China, the EU and the Netherlands warn will fragment supply chains and raise costs",
+   "url": "https://cajnewsafrica.com/2026/12/23/chip-bill-sparks-global-technology-tensions/",
+   "pillar": "access",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "Daily price log for 22 December records 3 API price drops against 9 increases and 6 new models, including Claude Sonnet 5.6 at $2 and $10 per million tokens, Claude Opus 5.6 at $4 and $20, and GLM 5.3 Flash up 214%",
@@ -7046,6 +7076,36 @@
    "current_topic": "Policy and regulation",
    "suggested_topic": "Policy and regulation",
    "country": "SEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "The EBRD completes its first loan syndication in sub-Saharan Africa, mobilising 50 million euros from ILX, Legal & General and BCP Bank for Yas's 4G and 5G rollout in Senegal and fibre build in Kenya as part of a 270 million euro package agreed in July 2026",
+   "url": "https://techafricanews.com/2026/12/22/ebrd-mobilises-50-million-digital-infrastructure-senegal-kenya/",
+   "pillar": "infra",
+   "current_topic": "Connectivity and bandwidth",
+   "suggested_topic": "Connectivity and bandwidth",
+   "country": "SEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "NITDA and the National Library of Nigeria agree to digitise national collections into AI-ready datasets and revive e-library services, with Director-General Kashifu Inuwa arguing Nigeria risks being left out of AI systems if its history and languages stay digitally invisible",
+   "url": "https://techafricanews.com/2026/12/22/nigeria-national-library-digitise-heritage-ai-development/",
+   "pillar": "infra",
+   "current_topic": "Models and capability",
+   "suggested_topic": "Models and capability",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "NCC data shows Lagos, Ogun and Abuja hold 27.61% of Nigeria's 52,001 telecom towers and 18.35% of its 101,148 km of fibre, leaving 34 states with nearly four-fifths of sites as right-of-way fees slow rollout",
+   "url": "https://technext24.com/reviews/lagos-ogun-abuja-telecom-towers/",
+   "pillar": "infra",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "NGA",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
