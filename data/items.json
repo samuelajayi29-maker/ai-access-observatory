@@ -1,15 +1,43 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "schema": 1,
  "buckets": {
   "jobs": {
    "label": "Jobs",
    "items": [
     {
+     "t": "Review of nine African tech companies that cut jobs in 2026 finds Zap Africa and Jumia cited AI and automation while others blamed costs, licensing or a pivot from retail trading",
+     "u": "https://techacrossafrica.com/2026/12/27/what-nine-african-tech-companies-told-staff-about-job-cuts-in-2026/",
+     "s": "Tech Across Africa",
+     "d": "Dec 27",
+     "dot": "dot-jobs"
+    },
+    {
      "t": "AI Could Undermine Emerging Economies",
      "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
      "s": "Deric Cheng, AI Frontiers",
      "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Nigeria's 3MTT programme adds 100,000 fully funded Google Career Certificate scholarships from January 2027, with N4bn in provider payments tied to verified job placement",
+     "u": "https://tldrafrica.com/articles/startups-funding/nigerias-3mtt-programme-expands-google-partnership-to-distribute-100000-digital-skills-scholarships-from-january-2027-QvSgLK",
+     "s": "TLDR Africa",
+     "d": "Dec 24",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Anambra opens 5,000 free places in its Code Anambra programme, with AI and machine learning among 12 specialisations and laptops for top performers",
+     "u": "https://www.nigeriastartupact.ng/soludo-rolls-out-free-%e2%82%a64-million-digital-skills-training-for-5000-youths-across-anambra/",
+     "s": "Nigeria Startup News",
+     "d": "Dec 24",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Microsoft offers voluntary exit packages to about 60,000 staff, more than a quarter of its global workforce, as Nairobi, Lagos and Johannesburg roles go",
+     "u": "https://tanzaniatimes.net/kenya-nigeria-and-south-africa-lose-jobs-as-microsoft-swaps-workers-with-artificial-intelligence/",
+     "s": "Tanzania Times",
+     "d": "Dec 23",
      "dot": "dot-jobs"
     },
     {
@@ -1998,6 +2026,48 @@
   "access": {
    "label": "Access & Pricing",
    "items": [
+    {
+     "t": "Daily price log for 27 December records 3 API price drops against 4 increases and 7 new models, with Kimi K3.1 Pro halved",
+     "u": "https://infkey.com/changes/2026-12-27",
+     "s": "InfKey",
+     "d": "Dec 27",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Daily price log for 26 December records 4 API price drops against 5 increases and 1 new model",
+     "u": "https://infkey.com/changes/2026-12-26",
+     "s": "InfKey",
+     "d": "Dec 26",
+     "dot": "dot-price"
+    },
+    {
+     "t": "OpenAI and Anthropic are reserving their most capable models for vetted partners, with the US government helping decide who qualifies, and no African names on the list",
+     "u": "https://africa.hyperscalers.news/analysis/washingtons-gatekeeping-of-frontier-ai-puts-african-users-at-the-back-of-the-queue/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 26",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Washington's chip crackdown has stranded billions of dollars of Nvidia hardware, much of which will be offered to African buyers",
+     "u": "https://africa.hyperscalers.news/analysis/gray-silicon-africas-next-gpus-may-come-with-a-criminal-record/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 26",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Daily price log for 25 December records 4 API price drops against 4 increases",
+     "u": "https://infkey.com/changes/2026-12-25",
+     "s": "InfKey",
+     "d": "Dec 25",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Daily price log for 24 December records 7 API price drops against 3 increases and 2 new models",
+     "u": "https://infkey.com/changes/2026-12-24",
+     "s": "InfKey",
+     "d": "Dec 24",
+     "dot": "dot-price"
+    },
     {
      "t": "Daily price log for 23 December records 3 API price drops against 3 increases and 3 new models, with GLM 5.3 Flash down 54% to $0.075 and $0.25 per million tokens, GPT-5.6 Sol up 10% to $5.50 and $33, and batch versions of Claude Sonnet 5.6 and Claude Opus 5.6 added at $1 and $5, and $2 and $10",
      "u": "https://infkey.com/changes/2026-12-23",
@@ -4607,6 +4677,27 @@
   "infra": {
    "label": "Infrastructure",
    "items": [
+    {
+     "t": "Digital Parks Africa and Master Power Technologies activate the connectivity platform and meet-me rooms at Lagos NDC1 on Christmas Day, with first phase ready for service in February 2027",
+     "u": "https://africa.hyperscalers.news/analysis/nigerias-ndc1-activates-connectivity-platform-on-christmas-day-first-phase-rfs-february-27/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 26",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Morocco's 500MW Dakhla campus (Igoudar Numerique) moves from signature to feasibility under two ministers, but still has no price tag, timetable or named tenant",
+     "u": "https://africa.hyperscalers.news/news/moroccos-500mw-dakhla-campus-moves-from-signature-to-feasibility-as-rabat-drafts-a-national-data-center-offer/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 26",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Year-end review puts Africa at 0.6% of global data centre capacity, with power outages, scarce chips and funding gaps limiting AI startups in Nigeria, South Africa and Kenya",
+     "u": "https://impactnews-wire.com/the-state-of-african-ai-in-2026-big-ambitions-little-computing-power/",
+     "s": "Impact Newswire",
+     "d": "Dec 24",
+     "dot": "dot-infra"
+    },
     {
      "t": "Senegal urges African states to move from technology consumption to ownership at WAICO's executive council in Shanghai, with ambassador to China Ibrahima Sylla setting out the telecoms ministry's position",
      "u": "https://cajnewsafrica.com/2026/12/22/senegal-advocates-for-african-tech-sovereignty/",
