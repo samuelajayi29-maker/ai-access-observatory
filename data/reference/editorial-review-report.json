@@ -1,14 +1,94 @@
 {
- "generated_at": "2026-12-23",
- "count": 1170,
+ "generated_at": "2026-12-29",
+ "count": 1195,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1088,
-  "african_relevance_not_recorded": 421,
+  "source_review_outstanding": 1113,
+  "african_relevance_not_recorded": 429,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "Botlhale AI releases Vela 4.0 voice agents that answer customers in South African languages, moving its contact-centre speech tool from reviewing recorded calls to handling live conversations",
+   "url": "https://techacrossafrica.com/2026/12/29/botlhale-ai-expands-vela-from-analysing-calls-to-answering-customers-in-south-african-languages/",
+   "pillar": "jobs",
+   "current_topic": "Models and capability",
+   "suggested_topic": "Models and capability",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Techsense Developers partners AWS re/Start to offer tuition-free cloud training to unemployed and underemployed Nigerians aged 18 and above, covering Linux, networking, cybersecurity, Python and core AWS services with Cloud Practitioner exam preparation",
+   "url": "https://www.vanguardngr.com/2026/12/techsense-developers-partners-aws-to-train-nigerian-cloud-engineers/",
+   "pillar": "jobs",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Sightsavers and the Mastercard Foundation open Digital Futures to more than 12,000 young people with disabilities in Ghana, Kenya, Nigeria, Senegal, Tanzania, Zambia and Zimbabwe over four and a half years, with AI skills built into the curriculum in four markets",
+   "url": "https://techacrossafrica.com/2026/12/29/sightsavers-targets-12000-young-people-with-disabilities-in-seven-country-digital-jobs-programme/",
+   "pillar": "jobs",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "GHA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Review of nine African tech companies that cut jobs in 2026 finds Zap Africa and Jumia cited AI and automation while others blamed costs, licensing or a pivot from retail trading",
+   "url": "https://techacrossafrica.com/2026/12/27/what-nine-african-tech-companies-told-staff-about-job-cuts-in-2026/",
+   "pillar": "jobs",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "AI Could Undermine Emerging Economies",
+   "url": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Nigeria's 3MTT programme adds 100,000 fully funded Google Career Certificate scholarships from January 2027, with N4bn in provider payments tied to verified job placement",
+   "url": "https://tldrafrica.com/articles/startups-funding/nigerias-3mtt-programme-expands-google-partnership-to-distribute-100000-digital-skills-scholarships-from-january-2027-QvSgLK",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Anambra opens 5,000 free places in its Code Anambra programme, with AI and machine learning among 12 specialisations and laptops for top performers",
+   "url": "https://www.nigeriastartupact.ng/soludo-rolls-out-free-%e2%82%a64-million-digital-skills-training-for-5000-youths-across-anambra/",
+   "pillar": "jobs",
+   "current_topic": "Devices and hardware",
+   "suggested_topic": "Devices and hardware",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Microsoft offers voluntary exit packages to about 60,000 staff, more than a quarter of its global workforce, as Nairobi, Lagos and Johannesburg roles go",
+   "url": "https://tanzaniatimes.net/kenya-nigeria-and-south-africa-lose-jobs-as-microsoft-swaps-workers-with-artificial-intelligence/",
+   "pillar": "jobs",
+   "current_topic": "Employment and outsourcing",
+   "suggested_topic": "Employment and outsourcing",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "NITDA trains 5,000 women across five Nigerian states under its SheCan initiative to close the digital skills gap and widen participation in the digital economy",
    "url": "https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/",
@@ -2930,16 +3010,6 @@
    "source_checked": false
   },
   {
-   "headline": "AI Could Undermine Emerging Economies",
-   "url": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
-   "pillar": "jobs",
-   "current_topic": "Employment and outsourcing",
-   "suggested_topic": "Employment and outsourcing",
-   "country": "",
-   "flags": "african_relevance_not_recorded; source_review_outstanding",
-   "source_checked": false
-  },
-  {
    "headline": "UNESCO reports AI education framework work in four African pilot countries",
    "url": "https://www.unesco.org/en/articles/unesco-and-partners-pioneer-national-ai-competency-frameworks-and-local-language-learning-africa",
    "pillar": "jobs",
@@ -3008,6 +3078,96 @@
    "country": "UGA",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "MTN group CEO Ralph Mupita says AI data centres are competing with smartphones for chips and pushing device prices up as the GSMA reports 63% of Africans live within mobile internet coverage but are not connected, with the entry-level smartphone once hoped for at $20 to $30 now costing about $80",
+   "url": "https://www.itweb.co.za/article/ai-hogs-chips-africa-needs-for-cheap-phones/raYAyqorLdyMJ38N",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Daily price log for 28 December records 6 API price drops against 11 increases and 1 new model, with Gemma 4 31B cut 78% to $0.05 and $0.083 per million tokens and DeepSeek V3.2 (TEE) up 800% to $1.42 and $4.70",
+   "url": "https://infkey.com/changes/2026-12-28",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Trump declines to sign or veto the Export Controls Modernization Act, letting it become law unsigned after Congress passed it unanimously, clearing the way for chip tracking on every foreign AI shipment",
+   "url": "https://africa.hyperscalers.news/article/trump-lets-the-chip-export-bill-pass-unsigned-and-washingtons-ai-rulebook-hardens/",
+   "pillar": "access",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Daily price log for 27 December records 3 API price drops against 4 increases and 7 new models, with Kimi K3.1 Pro halved",
+   "url": "https://infkey.com/changes/2026-12-27",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Daily price log for 26 December records 4 API price drops against 5 increases and 1 new model",
+   "url": "https://infkey.com/changes/2026-12-26",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "OpenAI and Anthropic are reserving their most capable models for vetted partners, with the US government helping decide who qualifies, and no African names on the list",
+   "url": "https://africa.hyperscalers.news/analysis/washingtons-gatekeeping-of-frontier-ai-puts-african-users-at-the-back-of-the-queue/",
+   "pillar": "access",
+   "current_topic": "Models and capability",
+   "suggested_topic": "Models and capability",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Washington's chip crackdown has stranded billions of dollars of Nvidia hardware, much of which will be offered to African buyers",
+   "url": "https://africa.hyperscalers.news/analysis/gray-silicon-africas-next-gpus-may-come-with-a-criminal-record/",
+   "pillar": "access",
+   "current_topic": "Devices and hardware",
+   "suggested_topic": "Devices and hardware",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Daily price log for 25 December records 4 API price drops against 4 increases",
+   "url": "https://infkey.com/changes/2026-12-25",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Daily price log for 24 December records 7 API price drops against 3 increases and 2 new models",
+   "url": "https://infkey.com/changes/2026-12-24",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "Daily price log for 23 December records 3 API price drops against 3 increases and 3 new models, with GLM 5.3 Flash down 54% to $0.075 and $0.25 per million tokens, GPT-5.6 Sol up 10% to $5.50 and $33, and batch versions of Claude Sonnet 5.6 and Claude Opus 5.6 added at $1 and $5, and $2 and $10",
@@ -7068,6 +7228,96 @@
    "country": "TUN",
    "flags": "topic_needs_review",
    "source_checked": true
+  },
+  {
+   "headline": "Nigeria's data centre operators, cloud providers and other digital infrastructure firms form the Nigeria Digital Infrastructure Coalition to reassure banks ahead of the CBN's 1 January 2027 payment data localisation deadline, after an alignment meeting convened by Africa Hyperscalers on 27 December",
+   "url": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Chad validates its first National AI Strategy with ECA support, a 2035 vision built on seven initiatives including local languages, offline and voice-based access, targeting one million beneficiaries and 30,000 direct jobs for young people by 2030",
+   "url": "https://www.uneca.org/stories/chad-validates-its-first-national-artificial-intelligence-ai-strategy-eca-support",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "TCD",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Algeria commissions a national AI computing facility at CERIST in Algiers starting with 16 GPUs and scaling to hundreds in the coming months, inaugurated by higher education minister Kamel Baddari on 24 December and supporting 150 student entrepreneurs",
+   "url": "https://cioafrica.co/algerias-ai-ambitions-start-with-16-gpus-and-150-young-founders/",
+   "pillar": "infra",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "DZA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Cybastion and Endeavor Energy sign a memorandum to pair data centres with dedicated generation, a model already taking shape in Cote d'Ivoire, Gabon and Cameroon, with no host country, capacity or investment figure disclosed",
+   "url": "https://africa.hyperscalers.news/article/two-american-firms-team-up-to-build-the-power-plants-africas-data-centers-cannot-get-from-the-grid/",
+   "pillar": "infra",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "CIV",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Gulf sovereign funds led by the UAE anchor AI and data centre expansion across Africa as McKinsey puts the top five markets at under half a gigawatt of installed capacity, against up to 2.2 gigawatts of demand by 2030 needing $10 billion to $20 billion in investment",
+   "url": "https://gfmag.com/technology/uae-leads-middle-east-push-for-ai-in-africa/",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Botswana's BOCRA replaces its 2011 infrastructure sharing guidelines from 1 January 2027, extending sharing to active equipment, radio access networks and transmission infrastructure with published reference offers and five-day acknowledgement deadlines",
+   "url": "https://africa.hyperscalers.news/article/botswana-rewrites-its-network-sharing-rules-and-extends-them-to-active-equipment/",
+   "pillar": "infra",
+   "current_topic": "Infrastructure and compute",
+   "suggested_topic": "Infrastructure and compute",
+   "country": "BWA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Digital Parks Africa and Master Power Technologies activate the connectivity platform and meet-me rooms at Lagos NDC1 on Christmas Day, with first phase ready for service in February 2027",
+   "url": "https://africa.hyperscalers.news/analysis/nigerias-ndc1-activates-connectivity-platform-on-christmas-day-first-phase-rfs-february-27/",
+   "pillar": "infra",
+   "current_topic": "Connectivity and bandwidth",
+   "suggested_topic": "Connectivity and bandwidth",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Morocco's 500MW Dakhla campus (Igoudar Numerique) moves from signature to feasibility under two ministers, but still has no price tag, timetable or named tenant",
+   "url": "https://africa.hyperscalers.news/news/moroccos-500mw-dakhla-campus-moves-from-signature-to-feasibility-as-rabat-drafts-a-national-data-center-offer/",
+   "pillar": "infra",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "MAR",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Year-end review puts Africa at 0.6% of global data centre capacity, with power outages, scarce chips and funding gaps limiting AI startups in Nigeria, South Africa and Kenya",
+   "url": "https://impactnews-wire.com/the-state-of-african-ai-in-2026-big-ambitions-little-computing-power/",
+   "pillar": "infra",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
   },
   {
    "headline": "Senegal urges African states to move from technology consumption to ownership at WAICO's executive council in Shanghai, with ambassador to China Ibrahima Sylla setting out the telecoms ministry's position",

@@ -1,10 +1,66 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-29",
  "schema": 1,
  "buckets": {
   "jobs": {
    "label": "Jobs",
    "items": [
+    {
+     "t": "Botlhale AI releases Vela 4.0 voice agents that answer customers in South African languages, moving its contact-centre speech tool from reviewing recorded calls to handling live conversations",
+     "u": "https://techacrossafrica.com/2026/12/29/botlhale-ai-expands-vela-from-analysing-calls-to-answering-customers-in-south-african-languages/",
+     "s": "Tech Across Africa",
+     "d": "Dec 29",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Techsense Developers partners AWS re/Start to offer tuition-free cloud training to unemployed and underemployed Nigerians aged 18 and above, covering Linux, networking, cybersecurity, Python and core AWS services with Cloud Practitioner exam preparation",
+     "u": "https://www.vanguardngr.com/2026/12/techsense-developers-partners-aws-to-train-nigerian-cloud-engineers/",
+     "s": "Vanguard",
+     "d": "Dec 29",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Sightsavers and the Mastercard Foundation open Digital Futures to more than 12,000 young people with disabilities in Ghana, Kenya, Nigeria, Senegal, Tanzania, Zambia and Zimbabwe over four and a half years, with AI skills built into the curriculum in four markets",
+     "u": "https://techacrossafrica.com/2026/12/29/sightsavers-targets-12000-young-people-with-disabilities-in-seven-country-digital-jobs-programme/",
+     "s": "Tech Across Africa",
+     "d": "Dec 29",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Review of nine African tech companies that cut jobs in 2026 finds Zap Africa and Jumia cited AI and automation while others blamed costs, licensing or a pivot from retail trading",
+     "u": "https://techacrossafrica.com/2026/12/27/what-nine-african-tech-companies-told-staff-about-job-cuts-in-2026/",
+     "s": "Tech Across Africa",
+     "d": "Dec 27",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "AI Could Undermine Emerging Economies",
+     "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
+     "s": "Deric Cheng, AI Frontiers",
+     "d": "Dec 25",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Nigeria's 3MTT programme adds 100,000 fully funded Google Career Certificate scholarships from January 2027, with N4bn in provider payments tied to verified job placement",
+     "u": "https://tldrafrica.com/articles/startups-funding/nigerias-3mtt-programme-expands-google-partnership-to-distribute-100000-digital-skills-scholarships-from-january-2027-QvSgLK",
+     "s": "TLDR Africa",
+     "d": "Dec 24",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Anambra opens 5,000 free places in its Code Anambra programme, with AI and machine learning among 12 specialisations and laptops for top performers",
+     "u": "https://www.nigeriastartupact.ng/soludo-rolls-out-free-%e2%82%a64-million-digital-skills-training-for-5000-youths-across-anambra/",
+     "s": "Nigeria Startup News",
+     "d": "Dec 24",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Microsoft offers voluntary exit packages to about 60,000 staff, more than a quarter of its global workforce, as Nairobi, Lagos and Johannesburg roles go",
+     "u": "https://tanzaniatimes.net/kenya-nigeria-and-south-africa-lose-jobs-as-microsoft-swaps-workers-with-artificial-intelligence/",
+     "s": "Tanzania Times",
+     "d": "Dec 23",
+     "dot": "dot-jobs"
+    },
     {
      "t": "NITDA trains 5,000 women across five Nigerian states under its SheCan initiative to close the digital skills gap and widen participation in the digital economy",
      "u": "https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/",
@@ -2225,13 +2281,6 @@
      "dot": "dot-jobs"
     },
     {
-     "t": "AI Could Undermine Emerging Economies",
-     "u": "https://ai-frontiers.org/articles/ai-could-undermine-emerging-economies",
-     "s": "Deric Cheng, AI Frontiers",
-     "d": "Dec 25",
-     "dot": "dot-jobs"
-    },
-    {
      "id": "history-civ-education-workshop-2025",
      "pillar": "jobs",
      "t": "UNESCO reports AI education framework work in four African pilot countries",
@@ -2467,6 +2516,69 @@
   "access": {
    "label": "Access & Pricing",
    "items": [
+    {
+     "t": "MTN group CEO Ralph Mupita says AI data centres are competing with smartphones for chips and pushing device prices up as the GSMA reports 63% of Africans live within mobile internet coverage but are not connected, with the entry-level smartphone once hoped for at $20 to $30 now costing about $80",
+     "u": "https://www.itweb.co.za/article/ai-hogs-chips-africa-needs-for-cheap-phones/raYAyqorLdyMJ38N",
+     "s": "ITWeb",
+     "d": "Dec 29",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Daily price log for 28 December records 6 API price drops against 11 increases and 1 new model, with Gemma 4 31B cut 78% to $0.05 and $0.083 per million tokens and DeepSeek V3.2 (TEE) up 800% to $1.42 and $4.70",
+     "u": "https://infkey.com/changes/2026-12-28",
+     "s": "InfKey",
+     "d": "Dec 28",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Trump declines to sign or veto the Export Controls Modernization Act, letting it become law unsigned after Congress passed it unanimously, clearing the way for chip tracking on every foreign AI shipment",
+     "u": "https://africa.hyperscalers.news/article/trump-lets-the-chip-export-bill-pass-unsigned-and-washingtons-ai-rulebook-hardens/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 28",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Daily price log for 27 December records 3 API price drops against 4 increases and 7 new models, with Kimi K3.1 Pro halved",
+     "u": "https://infkey.com/changes/2026-12-27",
+     "s": "InfKey",
+     "d": "Dec 27",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Daily price log for 26 December records 4 API price drops against 5 increases and 1 new model",
+     "u": "https://infkey.com/changes/2026-12-26",
+     "s": "InfKey",
+     "d": "Dec 26",
+     "dot": "dot-price"
+    },
+    {
+     "t": "OpenAI and Anthropic are reserving their most capable models for vetted partners, with the US government helping decide who qualifies, and no African names on the list",
+     "u": "https://africa.hyperscalers.news/analysis/washingtons-gatekeeping-of-frontier-ai-puts-african-users-at-the-back-of-the-queue/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 26",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Washington's chip crackdown has stranded billions of dollars of Nvidia hardware, much of which will be offered to African buyers",
+     "u": "https://africa.hyperscalers.news/analysis/gray-silicon-africas-next-gpus-may-come-with-a-criminal-record/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 26",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Daily price log for 25 December records 4 API price drops against 4 increases",
+     "u": "https://infkey.com/changes/2026-12-25",
+     "s": "InfKey",
+     "d": "Dec 25",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Daily price log for 24 December records 7 API price drops against 3 increases and 2 new models",
+     "u": "https://infkey.com/changes/2026-12-24",
+     "s": "InfKey",
+     "d": "Dec 24",
+     "dot": "dot-price"
+    },
     {
      "t": "Daily price log for 23 December records 3 API price drops against 3 increases and 3 new models, with GLM 5.3 Flash down 54% to $0.075 and $0.25 per million tokens, GPT-5.6 Sol up 10% to $5.50 and $33, and batch versions of Claude Sonnet 5.6 and Claude Opus 5.6 added at $1 and $5, and $2 and $10",
      "u": "https://infkey.com/changes/2026-12-23",
@@ -5978,6 +6090,69 @@
    "label": "Infrastructure",
    "items": [
     {
+     "t": "Nigeria's data centre operators, cloud providers and other digital infrastructure firms form the Nigeria Digital Infrastructure Coalition to reassure banks ahead of the CBN's 1 January 2027 payment data localisation deadline, after an alignment meeting convened by Africa Hyperscalers on 27 December",
+     "u": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
+     "s": "TechCabal",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Chad validates its first National AI Strategy with ECA support, a 2035 vision built on seven initiatives including local languages, offline and voice-based access, targeting one million beneficiaries and 30,000 direct jobs for young people by 2030",
+     "u": "https://www.uneca.org/stories/chad-validates-its-first-national-artificial-intelligence-ai-strategy-eca-support",
+     "s": "UNECA",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Algeria commissions a national AI computing facility at CERIST in Algiers starting with 16 GPUs and scaling to hundreds in the coming months, inaugurated by higher education minister Kamel Baddari on 24 December and supporting 150 student entrepreneurs",
+     "u": "https://cioafrica.co/algerias-ai-ambitions-start-with-16-gpus-and-150-young-founders/",
+     "s": "CIO Africa",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Cybastion and Endeavor Energy sign a memorandum to pair data centres with dedicated generation, a model already taking shape in Cote d'Ivoire, Gabon and Cameroon, with no host country, capacity or investment figure disclosed",
+     "u": "https://africa.hyperscalers.news/article/two-american-firms-team-up-to-build-the-power-plants-africas-data-centers-cannot-get-from-the-grid/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Gulf sovereign funds led by the UAE anchor AI and data centre expansion across Africa as McKinsey puts the top five markets at under half a gigawatt of installed capacity, against up to 2.2 gigawatts of demand by 2030 needing $10 billion to $20 billion in investment",
+     "u": "https://gfmag.com/technology/uae-leads-middle-east-push-for-ai-in-africa/",
+     "s": "Global Finance",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Botswana's BOCRA replaces its 2011 infrastructure sharing guidelines from 1 January 2027, extending sharing to active equipment, radio access networks and transmission infrastructure with published reference offers and five-day acknowledgement deadlines",
+     "u": "https://africa.hyperscalers.news/article/botswana-rewrites-its-network-sharing-rules-and-extends-them-to-active-equipment/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Digital Parks Africa and Master Power Technologies activate the connectivity platform and meet-me rooms at Lagos NDC1 on Christmas Day, with first phase ready for service in February 2027",
+     "u": "https://africa.hyperscalers.news/analysis/nigerias-ndc1-activates-connectivity-platform-on-christmas-day-first-phase-rfs-february-27/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 26",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Morocco's 500MW Dakhla campus (Igoudar Numerique) moves from signature to feasibility under two ministers, but still has no price tag, timetable or named tenant",
+     "u": "https://africa.hyperscalers.news/news/moroccos-500mw-dakhla-campus-moves-from-signature-to-feasibility-as-rabat-drafts-a-national-data-center-offer/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 26",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Year-end review puts Africa at 0.6% of global data centre capacity, with power outages, scarce chips and funding gaps limiting AI startups in Nigeria, South Africa and Kenya",
+     "u": "https://impactnews-wire.com/the-state-of-african-ai-in-2026-big-ambitions-little-computing-power/",
+     "s": "Impact Newswire",
+     "d": "Dec 24",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Senegal urges African states to move from technology consumption to ownership at WAICO's executive council in Shanghai, with ambassador to China Ibrahima Sylla setting out the telecoms ministry's position",
      "u": "https://cajnewsafrica.com/2026/12/22/senegal-advocates-for-african-tech-sovereignty/",
      "s": "CAJ News Africa",
@@ -9354,7 +9529,7 @@
    ]
   }
  },
- "tracker_updated": "2026-12-23",
+ "tracker_updated": "2026-12-29",
  "backfill_updated": "2026-10-22",
  "scope": "Combined signal feed: tracker plus reviewed historical additions. Signals are not verified numerical observations."
 }
