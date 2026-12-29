@@ -1,10 +1,31 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "schema": 1,
  "buckets": {
   "jobs": {
    "label": "Jobs",
    "items": [
+    {
+     "t": "Botlhale AI releases Vela 4.0 voice agents that answer customers in South African languages, moving its contact-centre speech tool from reviewing recorded calls to handling live conversations",
+     "u": "https://techacrossafrica.com/2026/12/29/botlhale-ai-expands-vela-from-analysing-calls-to-answering-customers-in-south-african-languages/",
+     "s": "Tech Across Africa",
+     "d": "Dec 29",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Techsense Developers partners AWS re/Start to offer tuition-free cloud training to unemployed and underemployed Nigerians aged 18 and above, covering Linux, networking, cybersecurity, Python and core AWS services with Cloud Practitioner exam preparation",
+     "u": "https://www.vanguardngr.com/2026/12/techsense-developers-partners-aws-to-train-nigerian-cloud-engineers/",
+     "s": "Vanguard",
+     "d": "Dec 29",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Sightsavers and the Mastercard Foundation open Digital Futures to more than 12,000 young people with disabilities in Ghana, Kenya, Nigeria, Senegal, Tanzania, Zambia and Zimbabwe over four and a half years, with AI skills built into the curriculum in four markets",
+     "u": "https://techacrossafrica.com/2026/12/29/sightsavers-targets-12000-young-people-with-disabilities-in-seven-country-digital-jobs-programme/",
+     "s": "Tech Across Africa",
+     "d": "Dec 29",
+     "dot": "dot-jobs"
+    },
     {
      "t": "Review of nine African tech companies that cut jobs in 2026 finds Zap Africa and Jumia cited AI and automation while others blamed costs, licensing or a pivot from retail trading",
      "u": "https://techacrossafrica.com/2026/12/27/what-nine-african-tech-companies-told-staff-about-job-cuts-in-2026/",
@@ -2026,6 +2047,27 @@
   "access": {
    "label": "Access & Pricing",
    "items": [
+    {
+     "t": "MTN group CEO Ralph Mupita says AI data centres are competing with smartphones for chips and pushing device prices up as the GSMA reports 63% of Africans live within mobile internet coverage but are not connected, with the entry-level smartphone once hoped for at $20 to $30 now costing about $80",
+     "u": "https://www.itweb.co.za/article/ai-hogs-chips-africa-needs-for-cheap-phones/raYAyqorLdyMJ38N",
+     "s": "ITWeb",
+     "d": "Dec 29",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Daily price log for 28 December records 6 API price drops against 11 increases and 1 new model, with Gemma 4 31B cut 78% to $0.05 and $0.083 per million tokens and DeepSeek V3.2 (TEE) up 800% to $1.42 and $4.70",
+     "u": "https://infkey.com/changes/2026-12-28",
+     "s": "InfKey",
+     "d": "Dec 28",
+     "dot": "dot-price"
+    },
+    {
+     "t": "Trump declines to sign or veto the Export Controls Modernization Act, letting it become law unsigned after Congress passed it unanimously, clearing the way for chip tracking on every foreign AI shipment",
+     "u": "https://africa.hyperscalers.news/article/trump-lets-the-chip-export-bill-pass-unsigned-and-washingtons-ai-rulebook-hardens/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 28",
+     "dot": "dot-access"
+    },
     {
      "t": "Daily price log for 27 December records 3 API price drops against 4 increases and 7 new models, with Kimi K3.1 Pro halved",
      "u": "https://infkey.com/changes/2026-12-27",
@@ -4677,6 +4719,48 @@
   "infra": {
    "label": "Infrastructure",
    "items": [
+    {
+     "t": "Nigeria's data centre operators, cloud providers and other digital infrastructure firms form the Nigeria Digital Infrastructure Coalition to reassure banks ahead of the CBN's 1 January 2027 payment data localisation deadline, after an alignment meeting convened by Africa Hyperscalers on 27 December",
+     "u": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
+     "s": "TechCabal",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Chad validates its first National AI Strategy with ECA support, a 2035 vision built on seven initiatives including local languages, offline and voice-based access, targeting one million beneficiaries and 30,000 direct jobs for young people by 2030",
+     "u": "https://www.uneca.org/stories/chad-validates-its-first-national-artificial-intelligence-ai-strategy-eca-support",
+     "s": "UNECA",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Algeria commissions a national AI computing facility at CERIST in Algiers starting with 16 GPUs and scaling to hundreds in the coming months, inaugurated by higher education minister Kamel Baddari on 24 December and supporting 150 student entrepreneurs",
+     "u": "https://cioafrica.co/algerias-ai-ambitions-start-with-16-gpus-and-150-young-founders/",
+     "s": "CIO Africa",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Cybastion and Endeavor Energy sign a memorandum to pair data centres with dedicated generation, a model already taking shape in Cote d'Ivoire, Gabon and Cameroon, with no host country, capacity or investment figure disclosed",
+     "u": "https://africa.hyperscalers.news/article/two-american-firms-team-up-to-build-the-power-plants-africas-data-centers-cannot-get-from-the-grid/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Gulf sovereign funds led by the UAE anchor AI and data centre expansion across Africa as McKinsey puts the top five markets at under half a gigawatt of installed capacity, against up to 2.2 gigawatts of demand by 2030 needing $10 billion to $20 billion in investment",
+     "u": "https://gfmag.com/technology/uae-leads-middle-east-push-for-ai-in-africa/",
+     "s": "Global Finance",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "Botswana's BOCRA replaces its 2011 infrastructure sharing guidelines from 1 January 2027, extending sharing to active equipment, radio access networks and transmission infrastructure with published reference offers and five-day acknowledgement deadlines",
+     "u": "https://africa.hyperscalers.news/article/botswana-rewrites-its-network-sharing-rules-and-extends-them-to-active-equipment/",
+     "s": "Africa Hyperscalers",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
     {
      "t": "Digital Parks Africa and Master Power Technologies activate the connectivity platform and meet-me rooms at Lagos NDC1 on Christmas Day, with first phase ready for service in February 2027",
      "u": "https://africa.hyperscalers.news/analysis/nigerias-ndc1-activates-connectivity-platform-on-christmas-day-first-phase-rfs-february-27/",
