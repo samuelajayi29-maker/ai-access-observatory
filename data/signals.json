@@ -1,10 +1,17 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "schema": 1,
  "buckets": {
   "jobs": {
    "label": "Jobs",
    "items": [
+    {
+     "t": "Sierra Business Technology Solutions and the Digital Bridge Institute graduate two cohorts under a capacity-building model targeting the training and placement of 50,000 Nigerians in digital jobs, covering BPO, cybersecurity, AI, software development and cloud computing, with the programme running in Enugu and Abuja ahead of a 2027 national rollout",
+     "u": "https://realnewsmagazine.net/group-dbi-graduate-digital-skill-trainees-target-50000-jobs/",
+     "s": "Realnews",
+     "d": "Dec 30",
+     "dot": "dot-jobs"
+    },
     {
      "t": "Botlhale AI releases Vela 4.0 voice agents that answer customers in South African languages, moving its contact-centre speech tool from reviewing recorded calls to handling live conversations",
      "u": "https://techacrossafrica.com/2026/12/29/botlhale-ai-expands-vela-from-analysing-calls-to-answering-customers-in-south-african-languages/",
@@ -27,9 +34,23 @@
      "dot": "dot-jobs"
     },
     {
+     "t": "Technext lists five skills Nigerians can learn in 2027 to stay employable, citing a World Economic Forum finding that employers expect 40% of workers' core skills to change within five years, a PwC estimate of a 62% wage premium for jobs asking for AI skills, and local AI and machine learning freelance pay of 500,000 to 2,000,000 naira a month",
+     "u": "https://technext24.com/reviews/5-tech-skills-to-survive-ai-in-2027/",
+     "s": "Technext",
+     "d": "Dec 29",
+     "dot": "dot-jobs"
+    },
+    {
      "t": "Review of nine African tech companies that cut jobs in 2026 finds Zap Africa and Jumia cited AI and automation while others blamed costs, licensing or a pivot from retail trading",
      "u": "https://techacrossafrica.com/2026/12/27/what-nine-african-tech-companies-told-staff-about-job-cuts-in-2026/",
      "s": "Tech Across Africa",
+     "d": "Dec 27",
+     "dot": "dot-jobs"
+    },
+    {
+     "t": "Nigeria ranks 38th of 135 countries and first in Africa on the Global Index on Responsible AI with 45.93 points but places 62nd in labour and skills at 40.85, as AI Design in Africa trains 3,500 National Youth Service Corps members and about 1,066 join its WhatsApp community",
+     "u": "https://techeconomy.ng/aida-reaches-3500-young-graduates",
+     "s": "Techeconomy",
      "d": "Dec 27",
      "dot": "dot-jobs"
     },
@@ -2524,6 +2545,27 @@
      "dot": "dot-access"
     },
     {
+     "t": "Starlink becomes Nigeria's largest internet service provider with 108,072 active customers in the third quarter of 2026, about 26% of the 418,358-customer ISP market, after Spectranet fell from 111,384 to 83,615 subscribers, according to Nigerian Communications Commission data",
+     "u": "https://nairametrics.com/2026/12/29/starlink-becomes-the-largest-isp-in-nigeria-displaces-spectranet/",
+     "s": "Nairametrics",
+     "d": "Dec 29",
+     "dot": "dot-access"
+    },
+    {
+     "t": "MTN Nigeria's 754 billion naira ($540 million) acquisition of Mafab's 100MHz in the 3.5GHz band and 20MHz in the 2.1GHz band, given final NCC approval on 28 December, pays about 226 billion naira in 2026 and 528 billion naira in instalments in 2027, with proceeds split between Mafab, the federal government and the regulator",
+     "u": "https://techcabal.com/2026/12/29/the-math-behind-mtns-%e2%82%a6754bn-mafab-deal/",
+     "s": "TechCabal",
+     "d": "Dec 29",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Moonshot AI opens the Kimi K3.2 Flash API at $0.30 per million input tokens and $1.20 per million output tokens, with cached input at $0.006, a 98% discount, and a 1 million token context window, six days after launching its first Flash model",
+     "u": "https://technode.com/2026/12/29/moonshot-ai-opens-kimi-k3-2-flash-api-with-output-pricing-of-1-20-per-million-tokens/",
+     "s": "TechNode",
+     "d": "Dec 29",
+     "dot": "dot-price"
+    },
+    {
      "t": "Daily price log for 28 December records 6 API price drops against 11 increases and 1 new model, with Gemma 4 31B cut 78% to $0.05 and $0.083 per million tokens and DeepSeek V3.2 (TEE) up 800% to $1.42 and $4.70",
      "u": "https://infkey.com/changes/2026-12-28",
      "s": "InfKey",
@@ -2534,6 +2576,13 @@
      "t": "Trump declines to sign or veto the Export Controls Modernization Act, letting it become law unsigned after Congress passed it unanimously, clearing the way for chip tracking on every foreign AI shipment",
      "u": "https://africa.hyperscalers.news/article/trump-lets-the-chip-export-bill-pass-unsigned-and-washingtons-ai-rulebook-hardens/",
      "s": "Africa Hyperscalers",
+     "d": "Dec 28",
+     "dot": "dot-access"
+    },
+    {
+     "t": "Kenyan operators sold 9.2% more internet capacity across borders in the three months to September 2026 after Airtel Kenya and Telkom Kenya switched on new undersea cable capacity, with more than one sixth of the undersea capacity used through Kenyan operators sold to neighbouring countries as monthly mobile data use per subscription edged down",
+     "u": "https://techcabal.com/2026/12/28/kenyan-telcos-sell-bulk-internet-abroad/",
+     "s": "TechCabal",
      "d": "Dec 28",
      "dot": "dot-access"
     },
@@ -6090,6 +6139,13 @@
    "label": "Infrastructure",
    "items": [
     {
+     "t": "UniCloud Africa, a pan-African cloud infrastructure provider, launches naira-denominated hosting and a 12-hour migration offer for banks as it positions itself against foreign cloud providers in Nigeria",
+     "u": "https://businessday.ng/technology/article/unicloud-africa-challenges-foreign-cloud-providers-with-naira-hosting-12-hour-migration-for-banks/",
+     "s": "BusinessDay",
+     "d": "Dec 30",
+     "dot": "dot-infra"
+    },
+    {
      "t": "Nigeria's data centre operators, cloud providers and other digital infrastructure firms form the Nigeria Digital Infrastructure Coalition to reassure banks ahead of the CBN's 1 January 2027 payment data localisation deadline, after an alignment meeting convened by Africa Hyperscalers on 27 December",
      "u": "https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/",
      "s": "TechCabal",
@@ -6128,6 +6184,13 @@
      "t": "Botswana's BOCRA replaces its 2011 infrastructure sharing guidelines from 1 January 2027, extending sharing to active equipment, radio access networks and transmission infrastructure with published reference offers and five-day acknowledgement deadlines",
      "u": "https://africa.hyperscalers.news/article/botswana-rewrites-its-network-sharing-rules-and-extends-them-to-active-equipment/",
      "s": "Africa Hyperscalers",
+     "d": "Dec 28",
+     "dot": "dot-infra"
+    },
+    {
+     "t": "ORF Middle East argues foreign investment in African AI infrastructure creates bargaining leverage for governments on energy, local content and data centre terms, citing Kenya's refusal of the Microsoft and G42 package after capacity demands grew from 60MW to 1,000MW against 3,000MW of installed national capacity",
+     "u": "https://orfme.org/expert-speak/africas-leverage-in-the-race-to-build-its-ai-infrastructure/",
+     "s": "ORF Middle East",
      "d": "Dec 28",
      "dot": "dot-infra"
     },
@@ -9529,7 +9592,7 @@
    ]
   }
  },
- "tracker_updated": "2026-12-29",
+ "tracker_updated": "2026-12-30",
  "backfill_updated": "2026-10-22",
  "scope": "Combined signal feed: tracker plus reviewed historical additions. Signals are not verified numerical observations."
 }
