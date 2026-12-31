@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30",
- "count": 1204,
+ "generated_at": "2026-12-31",
+ "count": 1213,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1122,
-  "african_relevance_not_recorded": 430,
+  "source_review_outstanding": 1131,
+  "african_relevance_not_recorded": 433,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
@@ -16,6 +16,36 @@
    "current_topic": "Skills and talent",
    "suggested_topic": "Skills and talent",
    "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "South Africa and OpenAI will hold technical talks on public services and AI training after a December 11 virtual meeting between Ramaphosa and Sam Altman, with a working team taking the discussions forward on OpenAI Academy training and AI in health, education and citizen services; Ramaphosa pointed to the country's data centres as a base for supplying computing power across Africa",
+   "url": "https://techacrossafrica.com/2026/12/30/south-africa-and-openai-plan-technical-talks-on-public-services-and-ai-training/",
+   "pillar": "jobs",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "ZAF",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "University of Zambia and UNDP open an AI University Innovation Pod (AI UniPod) that puts researchers, entrepreneurs and organisations with practical problems in one workspace, with Technology Minister Felix Mutati and Education Minister Douglas Syakalima stressing training for people able to supervise AI systems",
+   "url": "https://techacrossafrica.com/2026/12/30/university-of-zambia-opens-ai-innovation-hub-with-undp/",
+   "pillar": "jobs",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "ZMB",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "ITU and Kazakhstan allocate 100 digital-skills places to African member states across QazCoders (50), Tech Orda (45) and Tomorrow School (5), with online courses starting January 2027 and applications closed on December 15 2026",
+   "url": "https://techacrossafrica.com/2026/12/30/itu-and-kazakhstan-schedule-100-digital-training-places-for-african-participants/",
+   "pillar": "jobs",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
@@ -3110,6 +3140,36 @@
    "source_checked": true
   },
   {
+   "headline": "Daily price log for 31 December records 4 API price drops against 6 increases, as DeepSeek V4.1 Flash 1214 rises 900% back to $0.15 input and $0.60 output per million tokens, reversing the previous day's cut",
+   "url": "https://infkey.com/changes/2026-12-31",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "AI ambitions, harsh realities: Punch reports a Lagos founder paid about 7 million naira for an NVIDIA DGX Spark, 10-15 million with supporting equipment, as Nigerian AI startups face costly computing power, token-based API bills and 15 data centres with 62.5% electricity access",
+   "url": "https://punchng.com/ai-ambitions-harsh-realities-nigerias-struggle-to-catch-up/",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Daily price log for 30 December records 4 API price drops against 5 increases, as DeepSeek V4.1 Flash 1214 falls 38% to $0.015 input and Qwen4 35B A3B rises 147% to $0.06",
+   "url": "https://infkey.com/changes/2026-12-30",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "MTN group CEO Ralph Mupita says AI data centres are competing with smartphones for chips and pushing device prices up as the GSMA reports 63% of Africans live within mobile internet coverage but are not connected, with the entry-level smartphone once hoped for at $20 to $30 now costing about $80",
    "url": "https://www.itweb.co.za/article/ai-hogs-chips-africa-needs-for-cheap-phones/raYAyqorLdyMJ38N",
    "pillar": "access",
@@ -3145,6 +3205,16 @@
    "pillar": "access",
    "current_topic": "Models and capability",
    "suggested_topic": "Models and capability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Daily price log for 29 December records 4 API price drops against 4 increases, led by Qwen4 35B A3B down 60% and Ling 3.1 Flash up 433% to $0.40 input",
+   "url": "https://infkey.com/changes/2026-12-29",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
    "country": "",
    "flags": "african_relevance_not_recorded; source_review_outstanding",
    "source_checked": false
@@ -7306,6 +7376,26 @@
    "current_topic": "Infrastructure and compute",
    "suggested_topic": "Infrastructure and compute",
    "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Fastly joins Nigeria's Internet Exchange Point, with membership records showing a December 21 start and two 100 Gbps ports in Lagos giving 200 Gbps of installed capacity and open peering for Nigerian operators, after earlier appearances at INX-ZA and NAPAfrica exchanges",
+   "url": "https://techacrossafrica.com/2026/12/30/fastly-connects-to-nigerias-internet-exchange-with-two-100-gbps-ports-in-lagos/",
+   "pillar": "infra",
+   "current_topic": "Infrastructure and compute",
+   "suggested_topic": "Infrastructure and compute",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Tivaterra proposes a $15.18 billion, 500MW data centre campus on 405 acres at Kilifi Creek in Kenya, with a $4 billion first phase, construction from July 2027 and the first building due online in August 2030",
+   "url": "https://developingtelecoms.com/telecom-technology/data-centres-networks/21347-tivaterra-unveils-grand-plans-for-500mw-data-centre-in-kenya.html",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "KEN",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
