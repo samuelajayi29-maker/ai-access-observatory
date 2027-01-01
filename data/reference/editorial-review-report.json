@@ -1,14 +1,44 @@
 {
- "generated_at": "2026-12-31",
- "count": 1213,
+ "generated_at": "2027-01-01",
+ "count": 1225,
  "source_checked": 82,
  "flag_counts": {
-  "source_review_outstanding": 1131,
-  "african_relevance_not_recorded": 433,
+  "source_review_outstanding": 1143,
+  "african_relevance_not_recorded": 434,
   "topic_needs_review": 56
  },
  "limits": "Catalogue and metadata audit only. Suggestions are not verified classifications. No new numerical finding or relevance summary has been invented.",
  "rows": [
+  {
+   "headline": "Nairametrics profiles Iyanu Odebode's experience-based estimates of everyday AI savings for Nigerian small businesses: a 100-lead outreach task falls from 15 to 20 hours to 2 to 3 hours, and one hour saved per working day across 22 working days at an illustrative 5,000 naira an hour is 110,000 naira a month or 1,320,000 naira a year, with reliable internet, a laptop or suitable device and practical training named as the barriers",
+   "url": "https://nairametrics.com/2026/12/31/hours-back-naira-saved-how-everyday-ai-is-changing-the-economics-of-work-in-nigeria/",
+   "pillar": "jobs",
+   "current_topic": "Skills and talent",
+   "suggested_topic": "Skills and talent",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "TechCabal's 2026 review finds adoption outrunning returns: a May 2026 PwC study found more than 82% of African organisations running AI pilots and 64% of workers already using AI, average AI investment of 2% of revenue against 5% among global leaders with only 32% calling their spend sufficient, and Africa holding 1 to 3% of global AI talent and under 1% of data centre capacity",
+   "url": "https://techcabal.com/2026/12/31/2026-in-review-what-did-africa-do-with-ai/",
+   "pillar": "jobs",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Nigeria's education ministry earmarks up to 50 million naira per venture for 13 student AI projects, a 650 million naira ceiling paid against milestones with founders keeping equity, covering malaria and intestinal parasite detection at Ahmadu Bello University, pharmacy stock forecasting at the University of Lagos and dyslexia reading support at Veritas University",
+   "url": "https://techacrossafrica.com/2026/12/31/nigeria-earmarks-up-to-%e2%82%a6650-million-for-13-student-ai-ventures/",
+   "pillar": "jobs",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
   {
    "headline": "Sierra Business Technology Solutions and the Digital Bridge Institute graduate two cohorts under a capacity-building model targeting the training and placement of 50,000 Nigerians in digital jobs, covering BPO, cybersecurity, AI, software development and cloud computing, with the programme running in Enugu and Abuja ahead of a 2027 national rollout",
    "url": "https://realnewsmagazine.net/group-dbi-graduate-digital-skill-trainees-target-50000-jobs/",
@@ -3140,6 +3170,16 @@
    "source_checked": true
   },
   {
+   "headline": "Daily price log for 1 January records 5 API price drops against 3 increases and 1 new model, with Qwen4 35B A3B down 60% to $0.020 per million input tokens and Gemma 4 31B down 26%, Beam 1.0 501B A23B up 140% to $0.260 input and $1.00 output, and GLM 5.4 (TEE) launched at $1.40 input and $4.40 output",
+   "url": "https://infkey.com/changes/2027-01-01",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Daily price log for 31 December records 4 API price drops against 6 increases, as DeepSeek V4.1 Flash 1214 rises 900% back to $0.15 input and $0.60 output per million tokens, reversing the previous day's cut",
    "url": "https://infkey.com/changes/2026-12-31",
    "pillar": "access",
@@ -3160,6 +3200,16 @@
    "source_checked": false
   },
   {
+   "headline": "TechCabal argues African-language AI demand is being misread, citing Wema Bank voice banking in Yoruba, Igbo, Hausa and English, Spotify streams of indigenous Nigerian language songs up 554% in 2024 and a further 87% in 2025, Swahili's more than 200 million speakers and M-Pesa's start as a 960,000 pound UK government grant pilot",
+   "url": "https://techcabal.com/2026/12/31/african-language-ai-market-value-scale/",
+   "pillar": "access",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Daily price log for 30 December records 4 API price drops against 5 increases, as DeepSeek V4.1 Flash 1214 falls 38% to $0.015 input and Qwen4 35B A3B rises 147% to $0.06",
    "url": "https://infkey.com/changes/2026-12-30",
    "pillar": "access",
@@ -3167,6 +3217,26 @@
    "suggested_topic": "Pricing and affordability",
    "country": "",
    "flags": "african_relevance_not_recorded; source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "MTN group CEO Ralph Mupita says the entry-level smartphone the operator was working toward at $20 to $30 now costs about $80 after chipset prices doubled, as AI data centres outbid phone makers for memory, with Deloitte expecting DRAM contract prices to end 2026 at more than seven times their first-quarter 2025 level; Omdia data shows African smartphone shipments fell 7% year on year in the second quarter of 2026 and shipments of phones under $100 fell 34%",
+   "url": "https://africa.hyperscalers.news/news/ais-hunger-for-memory-chips-is-pricing-africas-next-billion-users-out-of-a-smartphone/",
+   "pillar": "access",
+   "current_topic": "Pricing and affordability",
+   "suggested_topic": "Pricing and affordability",
+   "country": "",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Africa Hyperscalers' analysis of spectrum hoarding finds roughly a third of Africa's low-band spectrum and about 40% of the lower mid-band is unassigned, more than 30 countries have not assigned 700MHz and only 24 of 54 have assigned 3.5GHz, as Nigeria's utilisation deadline falls and Mafab's $273.6m 2021 licence is valued at about $540m, roughly twice the original outlay in dollar terms",
+   "url": "https://africa.hyperscalers.news/analysis/africas-spectrum-flippers-how-idle-airwaves-became-an-asset-class/",
+   "pillar": "access",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
    "source_checked": false
   },
   {
@@ -7370,6 +7440,36 @@
    "source_checked": true
   },
   {
+   "headline": "Africa Hyperscalers reads Nigeria's nine-month data localisation extension as locking in the direction: from 1 January 2027 no regulated institution may enter a new arrangement or launch a product that hosts payment transaction data abroad, board-approved assessments are due 31 January, domestic contracts by 31 March and every offshore copy gone by 30 September, after a joint CBN and NITDA survey found 26 of 44 institutions, about 59%, ready for the original deadline",
+   "url": "https://africa.hyperscalers.news/analysis/nine-more-months-no-way-back-why-nigerias-payment-data-has-already-come-home/",
+   "pillar": "infra",
+   "current_topic": "Policy and regulation",
+   "suggested_topic": "Policy and regulation",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Namibia's MTC replaces conventional satellite links at remote cell sites with Eutelsat OneWeb low Earth orbit capacity delivered by Q-KON, reaching up to 100Mbps per site and under 50 milliseconds latency for 2G, 3G and 4G traffic, as Airtel Africa adds Seychelles as its third Starlink direct-to-cell market after the DRC and Uganda",
+   "url": "https://africa.hyperscalers.news/news/namibias-mtc-moves-remote-cell-sites-onto-low-orbit-satellites-as-operators-turn-orbit-into-a-supplier/",
+   "pillar": "infra",
+   "current_topic": "Connectivity and bandwidth",
+   "suggested_topic": "Connectivity and bandwidth",
+   "country": "NAM",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "The Central Bank of Nigeria extends by nine months the deadline for banks and payment service providers to store and manage payment transaction data in Nigeria, moving compliance from 1 January to 30 September 2027 on a one-off basis under Circular No. PSS/DIR/PUB/CIR/001/005, with verification and sanctions from 1 October 2027 and the ultimate beneficial ownership and market structure deadlines unchanged",
+   "url": "https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/",
+   "pillar": "infra",
+   "current_topic": "Infrastructure and compute",
+   "suggested_topic": "Infrastructure and compute",
+   "country": "NGA",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "UniCloud Africa, a pan-African cloud infrastructure provider, launches naira-denominated hosting and a 12-hour migration offer for banks as it positions itself against foreign cloud providers in Nigeria",
    "url": "https://businessday.ng/technology/article/unicloud-africa-challenges-foreign-cloud-providers-with-naira-hosting-12-hour-migration-for-banks/",
    "pillar": "infra",
@@ -7390,12 +7490,32 @@
    "source_checked": false
   },
   {
+   "headline": "Chad begins a 1,028km cross-border fiber route from Amdjarass to Koufra in southern Libya, 540km of it on the Chadian side financed by Safitel Chad, to reach the EIG, Italy-Libya and Medusa cable landings and reduce dependence on its one working international link through Cameroon; only about 13% of Chadians used the internet in 2024 even though 4G reached about 60% of the population",
+   "url": "https://africa.hyperscalers.news/news/chad-starts-digging-a-1028km-fiber-route-to-libyas-cable-landings/",
+   "pillar": "infra",
+   "current_topic": "Investment and funding",
+   "suggested_topic": "Investment and funding",
+   "country": "TCD",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
    "headline": "Tivaterra proposes a $15.18 billion, 500MW data centre campus on 405 acres at Kilifi Creek in Kenya, with a $4 billion first phase, construction from July 2027 and the first building due online in August 2030",
    "url": "https://developingtelecoms.com/telecom-technology/data-centres-networks/21347-tivaterra-unveils-grand-plans-for-500mw-data-centre-in-kenya.html",
    "pillar": "infra",
    "current_topic": "Data centres and compute",
    "suggested_topic": "Data centres and compute",
    "country": "KEN",
+   "flags": "source_review_outstanding",
+   "source_checked": false
+  },
+  {
+   "headline": "Africa Hyperscalers' review of data centre consolidation cites the African Interconnection Report counting 23 planned carrier-neutral data centres across sub-Saharan Africa, down from 38 a year earlier, existing facilities slipping from 75 to 72 and country coverage stalled at 21 markets, alongside AIIM's purchase of Vantage's 16MW JNB11 facility and GPX's $145m sale of its Egyptian business to Raya Data Center",
+   "url": "https://africa.hyperscalers.news/analysis/the-shakeout-africas-data-center-market-is-passing-from-pioneers-to-consolidators/",
+   "pillar": "infra",
+   "current_topic": "Data centres and compute",
+   "suggested_topic": "Data centres and compute",
+   "country": "EGY",
    "flags": "source_review_outstanding",
    "source_checked": false
   },
